@@ -1,0 +1,49 @@
+{
+  "cases": {
+    "phase1": {
+      "crack_extension_nm": 74.8333333333,
+      "critical_membrane_energy_density_eV_per_angstrom2": 625.0,
+      "fixed_h_eff_over_thickness": 0.7071067811865476,
+      "fracture_energy_numerator_fJ": 555.8416083078416,
+      "measured_g_balance_j_m2": 7427.7275052305895,
+      "measured_reference_ratio": 1.0490122252534384,
+      "phase": 1,
+      "reference_g_delete_j_m2": 7080.687266000233,
+      "reported_ratio_3dp": 1.049,
+      "strength_2d_native": 25000.0,
+      "strength_3d_gpa": 0.25,
+      "youngs_2d_native": 500000.0,
+      "youngs_3d_gpa": 5.0
+    },
+    "phase2": {
+      "crack_extension_nm": 74.8333333333,
+      "critical_membrane_energy_density_eV_per_angstrom2": 2250.0,
+      "fixed_h_eff_over_thickness": 0.7071067811865476,
+      "fracture_energy_numerator_fJ": 1798.5409396746359,
+      "measured_g_balance_j_m2": 24033.954650451273,
+      "measured_reference_ratio": 0.9428602426873548,
+      "phase": 2,
+      "reference_g_delete_j_m2": 25490.47415760084,
+      "reported_ratio_3dp": 0.943,
+      "strength_2d_native": 150000.0,
+      "strength_3d_gpa": 1.5,
+      "youngs_2d_native": 5000000.0,
+      "youngs_3d_gpa": 50.0
+    }
+  },
+  "equations": {
+    "E_2d": "E_3d_GPa * 1e4 * thickness_A",
+    "G0_2d": "strength_2d^2 / (2 * E_2d)",
+    "G_balance": "1000 * fracture_energy_numerator_fJ / crack_extension_nm",
+    "G_delete": "G0_2d * (h_eff / thickness) * 16.02176634",
+    "h_eff": "sqrt(2) / 2 * mesh_a",
+    "measured_reference_ratio": "G_balance / G_delete",
+    "strength_2d": "strength_3d_GPa * 1e4 * thickness_A"
+  },
+  "shared_inputs": {
+    "eV_per_angstrom2_to_J_per_m2": 16.02176634,
+    "fixed_h_eff_angstrom": 7.0710678118654755,
+    "mesh_a_angstrom": 10.0,
+    "thickness_angstrom": 10.0
+  }
+}

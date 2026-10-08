@@ -1,0 +1,88 @@
+{
+  "batch": "b2",
+  "campaign": "c003",
+  "crack_path_design_grid": {
+    "combined_material_crack_ascii": [
+      "11111111xxx2222s1111",
+      "111111xxx222222ss111",
+      "11111xxx22222211ssss",
+      "1111xx22222222111111",
+      "----x222222221111111",
+      "11112122222211111111",
+      "11112222222111111111",
+      "11112222221111111111",
+      "11111111111111111111"
+    ],
+    "row_order": "top_to_bottom",
+    "summary": {
+      "active_cell_count": 19,
+      "all_activity_bbox": {
+        "ix_max": 19,
+        "ix_min": 4,
+        "iy_max": 8,
+        "iy_min": 4
+      },
+      "edge_crack_cell_count": 2,
+      "initial_crack_cell_count": 5,
+      "main_crack_bbox": {
+        "ix_max": 10,
+        "ix_min": 4,
+        "iy_max": 8,
+        "iy_min": 4
+      },
+      "main_crack_cell_count": 12,
+      "secondary_or_off_path_cell_count": 7,
+      "surface_length_nm_total": 228.61403698811304
+    }
+  },
+  "cycle": "s001",
+  "design_id": "left_entry_ladder_deflector_recenter_repair_v003_tetris52",
+  "failure_mode": "functional_bypass_fracture",
+  "feedback_text": "Projected crack surfaces nearly cover the effective ligament and residual reaction force is small (F_final/F_peak=0.0869); this is treated as mechanically failed even though the connected-crack terminal criterion was not reached. Branch-aware classification marks this as functional bypass fracture: projected crack coverage is 1.01, but seed-connected forward progress is only 0.426 of target. Edge damage is high: 30.62% of damaged/status-tracked points are within 4 nm of the top or bottom edge. Secondary disconnected crack components detected: 1.",
+  "metrics": {
+    "final_to_peak_force_ratio": 0.08686102960115144,
+    "largest_snap_nm": 9.666666666700003
+  },
+  "phase": "phase1",
+  "score": 0.47957045015148525,
+  "score_protocol": "design_v4",
+  "score_terms": {
+    "branch_reliability": 0.5518670909667439,
+    "contained_branching_score": 0.46732139937739575,
+    "crack_surface_creation": 0.786492374727669,
+    "daughter_crack_score": 0.7976190476190477,
+    "delayed_damage_onset": 0.0,
+    "designable_crack_surface_fraction": 0.6924467313703824,
+    "edge_artifact_score": 0.49603174603174605,
+    "edge_failure_penalty": 0.11904761904761904,
+    "energy_balance_effective_75nm": 0.4382170441346131,
+    "energy_per_designable_deleted_element": 0.8528553860132889,
+    "growth_increment_score": 0.35135135135135137,
+    "instability_penalty": 0.13809523809571433,
+    "interface_penalty": 0.1148036253776435,
+    "manufacturing_complexity": 0.0688821752265861,
+    "manufacturing_simplicity": 0.9311178247734139,
+    "off_path_penalty": 0.35714285714285715,
+    "peak_force_reference": 3000000.0,
+    "peak_reaction_force": 0.5491823911299412,
+    "phase2_cluster_count": 1,
+    "phase2_cluster_norm": 0.0,
+    "projected_fracture_progress": 1.0,
+    "residual_final_force_curvature": 0.35,
+    "residual_final_force_reference_nN": 3000000.0,
+    "residual_final_force_score": 0.40731177137379015,
+    "residual_load_capacity": 0.3489698376161852,
+    "residual_load_capacity_raw": 0.08686102960115144,
+    "residual_ratio_curvature": 0.25,
+    "residual_ratio_score": 0.29898460129233334,
+    "stable_crack_growth": 0.6066280566278185,
+    "target_progress": 0.42619047618999994,
+    "total_crack_surface": 0.786492374727669,
+    "work_to_target_extension": 0.08398703694695858
+  },
+  "source_feedback_path": "backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c003_s001_fem_b2/round_000/tetris_fem_feedback.json",
+  "source_run": "tetris52_paper_v2_learning_contract_gpt54_v2_c003_s001",
+  "source_variant_index": 3,
+  "status": "ok",
+  "variant_id": "left_entry_ladder_deflector_recenter_repair_v003"
+}

@@ -1,0 +1,720 @@
+{
+  "block_label_ascii_preview": [
+    "....................",
+    "........FCHH.J......",
+    "........FCCHHJJ.....",
+    "........FFCBBJE.K...",
+    "........LLGGBEEKK...",
+    "........LLGGBEAAK...",
+    "..........MMIAADD...",
+    "..........MMIIIDD...",
+    "...................."
+  ],
+  "blocks": [
+    {
+      "anchor": [
+        13,
+        5
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B00",
+      "canonical_region_pattern": "diagonal_chain",
+      "cells": [
+        [
+          13,
+          6
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          15,
+          5
+        ]
+      ],
+      "region_name": "right_terminal_hook_zone",
+      "region_pattern": "diagonal_chain",
+      "role": "Primary downstream crack-interaction region intended to induce a late on-path hook or kink in the right half of the specimen after relatively cleaner early advance through the left/mid interior.",
+      "rotation": 180,
+      "shape": "S"
+    },
+    {
+      "anchor": [
+        11,
+        3
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B01",
+      "canonical_region_pattern": "diagonal_chain",
+      "cells": [
+        [
+          11,
+          3
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          5
+        ]
+      ],
+      "region_name": "right_terminal_hook_zone",
+      "region_pattern": "diagonal_chain",
+      "role": "Primary downstream crack-interaction region intended to induce a late on-path hook or kink in the right half of the specimen after relatively cleaner early advance through the left/mid interior.",
+      "rotation": 180,
+      "shape": "L"
+    },
+    {
+      "anchor": [
+        9,
+        1
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B02",
+      "canonical_region_pattern": "diagonal_chain",
+      "cells": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "region_name": "right_terminal_hook_zone",
+      "region_pattern": "diagonal_chain",
+      "role": "Primary downstream crack-interaction region intended to induce a late on-path hook or kink in the right half of the specimen after relatively cleaner early advance through the left/mid interior.",
+      "rotation": 270,
+      "shape": "S"
+    },
+    {
+      "anchor": [
+        15,
+        6
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B03",
+      "canonical_region_pattern": "diagonal_chain",
+      "cells": [
+        [
+          15,
+          6
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          16,
+          7
+        ]
+      ],
+      "region_name": "right_terminal_hook_zone",
+      "region_pattern": "diagonal_chain",
+      "role": "Primary downstream crack-interaction region intended to induce a late on-path hook or kink in the right half of the specimen after relatively cleaner early advance through the left/mid interior.",
+      "rotation": 270,
+      "shape": "O"
+    },
+    {
+      "anchor": [
+        13,
+        3
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B04",
+      "canonical_region_pattern": "diagonal_chain",
+      "cells": [
+        [
+          13,
+          4
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          14,
+          3
+        ],
+        [
+          14,
+          4
+        ]
+      ],
+      "region_name": "right_terminal_hook_zone",
+      "region_pattern": "diagonal_chain",
+      "role": "Primary downstream crack-interaction region intended to induce a late on-path hook or kink in the right half of the specimen after relatively cleaner early advance through the left/mid interior.",
+      "rotation": 90,
+      "shape": "Z"
+    },
+    {
+      "anchor": [
+        8,
+        1
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B05",
+      "canonical_region_pattern": "diagonal_chain",
+      "cells": [
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ]
+      ],
+      "region_name": "right_terminal_hook_zone",
+      "region_pattern": "diagonal_chain",
+      "role": "Primary downstream crack-interaction region intended to induce a late on-path hook or kink in the right half of the specimen after relatively cleaner early advance through the left/mid interior.",
+      "rotation": 0,
+      "shape": "L"
+    },
+    {
+      "anchor": [
+        10,
+        4
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B06",
+      "canonical_region_pattern": "diagonal_chain",
+      "cells": [
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          5
+        ]
+      ],
+      "region_name": "right_terminal_hook_zone",
+      "region_pattern": "diagonal_chain",
+      "role": "Primary downstream crack-interaction region intended to induce a late on-path hook or kink in the right half of the specimen after relatively cleaner early advance through the left/mid interior.",
+      "rotation": 180,
+      "shape": "O"
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B07",
+      "canonical_region_pattern": "diagonal_chain",
+      "cells": [
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          2
+        ]
+      ],
+      "region_name": "right_terminal_hook_zone",
+      "region_pattern": "diagonal_chain",
+      "role": "Primary downstream crack-interaction region intended to induce a late on-path hook or kink in the right half of the specimen after relatively cleaner early advance through the left/mid interior.",
+      "rotation": 0,
+      "shape": "Z"
+    },
+    {
+      "anchor": [
+        12,
+        6
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B08",
+      "canonical_region_pattern": "diagonal_chain",
+      "cells": [
+        [
+          12,
+          6
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          7
+        ]
+      ],
+      "region_name": "right_terminal_hook_zone",
+      "region_pattern": "diagonal_chain",
+      "role": "Primary downstream crack-interaction region intended to induce a late on-path hook or kink in the right half of the specimen after relatively cleaner early advance through the left/mid interior.",
+      "rotation": 270,
+      "shape": "J"
+    },
+    {
+      "anchor": [
+        13,
+        1
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B09",
+      "canonical_region_pattern": "diagonal_chain",
+      "cells": [
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          14,
+          2
+        ]
+      ],
+      "region_name": "right_terminal_hook_zone",
+      "region_pattern": "diagonal_chain",
+      "role": "Primary downstream crack-interaction region intended to induce a late on-path hook or kink in the right half of the specimen after relatively cleaner early advance through the left/mid interior.",
+      "rotation": 90,
+      "shape": "T"
+    },
+    {
+      "anchor": [
+        15,
+        3
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B10",
+      "canonical_region_pattern": "diagonal_chain",
+      "cells": [
+        [
+          15,
+          4
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          16,
+          5
+        ]
+      ],
+      "region_name": "right_terminal_hook_zone",
+      "region_pattern": "diagonal_chain",
+      "role": "Primary downstream crack-interaction region intended to induce a late on-path hook or kink in the right half of the specimen after relatively cleaner early advance through the left/mid interior.",
+      "rotation": 270,
+      "shape": "T"
+    },
+    {
+      "anchor": [
+        8,
+        4
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B11",
+      "canonical_region_pattern": "diagonal_chain",
+      "cells": [
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "region_name": "right_terminal_hook_zone",
+      "region_pattern": "diagonal_chain",
+      "role": "Primary downstream crack-interaction region intended to induce a late on-path hook or kink in the right half of the specimen after relatively cleaner early advance through the left/mid interior.",
+      "rotation": 0,
+      "shape": "O"
+    },
+    {
+      "anchor": [
+        10,
+        6
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B12",
+      "canonical_region_pattern": "diagonal_chain",
+      "cells": [
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          7
+        ]
+      ],
+      "region_name": "right_terminal_hook_zone",
+      "region_pattern": "diagonal_chain",
+      "role": "Primary downstream crack-interaction region intended to induce a late on-path hook or kink in the right half of the specimen after relatively cleaner early advance through the left/mid interior.",
+      "rotation": 0,
+      "shape": "O"
+    }
+  ],
+  "dof_state": {
+    "hook_zone_density_tuning": {
+      "parameter": "density_bias",
+      "region_names": [
+        "right_terminal_hook_zone"
+      ],
+      "value": -1
+    },
+    "hook_zone_x_recentering": {
+      "parameter": "x_shift",
+      "region_names": [
+        "right_terminal_hook_zone"
+      ],
+      "value": -1
+    }
+  },
+  "phase2_cells": [
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      9,
+      3
+    ],
+    [
+      9,
+      4
+    ],
+    [
+      9,
+      5
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      10,
+      3
+    ],
+    [
+      10,
+      4
+    ],
+    [
+      10,
+      5
+    ],
+    [
+      10,
+      6
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      11,
+      2
+    ],
+    [
+      11,
+      3
+    ],
+    [
+      11,
+      4
+    ],
+    [
+      11,
+      5
+    ],
+    [
+      11,
+      6
+    ],
+    [
+      11,
+      7
+    ],
+    [
+      12,
+      2
+    ],
+    [
+      12,
+      3
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      12,
+      5
+    ],
+    [
+      12,
+      6
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      13,
+      1
+    ],
+    [
+      13,
+      2
+    ],
+    [
+      13,
+      3
+    ],
+    [
+      13,
+      4
+    ],
+    [
+      13,
+      5
+    ],
+    [
+      13,
+      6
+    ],
+    [
+      13,
+      7
+    ],
+    [
+      14,
+      2
+    ],
+    [
+      14,
+      3
+    ],
+    [
+      14,
+      4
+    ],
+    [
+      14,
+      5
+    ],
+    [
+      14,
+      6
+    ],
+    [
+      14,
+      7
+    ],
+    [
+      15,
+      4
+    ],
+    [
+      15,
+      5
+    ],
+    [
+      15,
+      6
+    ],
+    [
+      15,
+      7
+    ],
+    [
+      16,
+      3
+    ],
+    [
+      16,
+      4
+    ],
+    [
+      16,
+      5
+    ],
+    [
+      16,
+      6
+    ],
+    [
+      16,
+      7
+    ]
+  ],
+  "protocol": "archived_tetromino_membership_v1",
+  "region_allocation": [
+    {
+      "canonical_pattern": "diagonal_chain",
+      "pattern": "diagonal_chain",
+      "placed_blocks": 13,
+      "region": "right_terminal_hook_zone",
+      "requested_blocks": 13
+    }
+  ],
+  "source_compiled_variants_path": "backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c002_s000/round_000/compiled_variants.json",
+  "validation": {
+    "compiled_phase2_cell_count": 52,
+    "design_phase2_cell_count": 52,
+    "each_block_has_four_cells": true,
+    "membership_matches_compiled_phase2_cells": true,
+    "membership_matches_exported_design": true,
+    "membership_row_count": 52,
+    "no_overlapping_block_cells": true,
+    "tetromino_count": 13,
+    "unique_membership_cell_count": 52
+  },
+  "variant_id": "terminal_right_hook_process_zone_v009",
+  "variant_index": 9
+}

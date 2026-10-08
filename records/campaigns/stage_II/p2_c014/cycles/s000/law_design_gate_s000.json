@@ -1,0 +1,51 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c010",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-13T19:03:32.466638+00:00",
+  "cycle_id": "s000",
+  "protocol": "tetris52_paper_v2_phase2_law_design_gate_v1",
+  "reasons": [],
+  "required_tests": [
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "Primary probe outperforms its ablation with better balance of score, crack surface, and forward progress, indicating useful guided interaction rather than simple obstruction.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": false,
+      "purpose": "The better-overlap realization shows higher score and cleaner crack interception than the shifted comparator without requiring a topology change.",
+      "test_role": "diagnostic_control"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": true,
+      "purpose": "Chosen lead variant is supported by validity, fracture-path interpretation, objective value, and corroborating submetrics together.",
+      "test_role": "ablation"
+    }
+  ],
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only if FEM shows a hard boundary/support/protected-region fracture or explicit rule violation.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "neutral_secondary_fracture",
+    "productive_if": "Secondary cracking is productive if FEM shows it extends useful load-bearing interaction, keeps projected_fracture_progress near 1, preserves moderate target_progress or better, and improves full score rather than merely adding off-path surface."
+  },
+  "status": "pass",
+  "warnings": []
+}

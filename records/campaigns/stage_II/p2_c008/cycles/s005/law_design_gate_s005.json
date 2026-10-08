@@ -1,0 +1,58 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c008",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-13T01:22:10.479793+00:00",
+  "cycle_id": "s005",
+  "protocol": "tetris52_paper_v2_phase2_law_design_gate_v1",
+  "reasons": [],
+  "required_tests": [
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "The control and successful probe both preserve high residual_load_capacity and avoid the single-cluster low-support pattern that dominated the regressed batches.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": false,
+      "purpose": "A primary_law_probe beats 0.604642 on score, or stays within 0.005 while showing a documented reduction in edge_artifact_score or instability_penalty and preserving strong residual support.",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": false,
+      "purpose": "Selection does not reward lower edge_artifact_score or lower instability_penalty alone when score and residual support regress.",
+      "test_role": "diagnostic_control"
+    },
+    {
+      "design_role": "validity",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": true,
+      "purpose": "Selection does not reward lower edge_artifact_score or lower instability_penalty alone when score and residual support regress.",
+      "test_role": "ablation"
+    }
+  ],
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only if FEM shows a hard boundary/support/rule event or an explicit invalid protected/support/boundary-region fracture.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "neutral_secondary_fracture",
+    "productive_if": "If FEM shows the preserved or improved score remains tied to strong residual support, admissible crack advance, and no hard boundary/support/rule event, then secondary fracture remains a valid productive-or-neutral tradeoff rather than something to remove by default."
+  },
+  "status": "pass",
+  "warnings": []
+}

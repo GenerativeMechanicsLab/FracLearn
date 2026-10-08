@@ -1,0 +1,51 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c014",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-09-24T03:14:54.944027+00:00",
+  "cycle_id": "s006",
+  "protocol": "tetris52_paper_v2_phase2_law_design_gate_v1",
+  "reasons": [],
+  "required_tests": [
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "Higher score, or near-equal score with clearly lower edge_artifact_score or instability_penalty, without losing the champion clean-path signature and residual/work support.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": true,
+      "purpose": "Score parity or improvement with better edge/path quality and no major residual/work collapse.",
+      "test_role": "ablation"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": false,
+      "purpose": "The selected next champion improves score or qualifies under the within-0.005 cleaner-near-equal rule.",
+      "test_role": "diagnostic_control"
+    }
+  ],
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only a hard protected/support/boundary-region fracture or explicit rule violation would make secondary fracture an artifact.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "none",
+    "productive_if": "Secondary fracture would be considered useful only if a branch-bearing descendant matches or beats the champion on score while preserving or improving residual/work support without severe bypass signature in target_progress, off_path_penalty, and daughter_crack_score."
+  },
+  "status": "pass",
+  "warnings": []
+}

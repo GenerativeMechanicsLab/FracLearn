@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="34" text-anchor="middle" font-size="22" font-family="Arial">Expert: Incremental Energy-Release Proxy</text>
+<line x1="105" y1="472" x2="870" y2="472" stroke="black"/>
+<line x1="105" y1="60" x2="105" y2="472" stroke="black"/>
+<line x1="105.000" y1="60" x2="105.000" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="105.000" y1="472" x2="105.000" y2="478" stroke="black"/>
+<text x="105.000" y="495" text-anchor="middle" font-size="12" font-family="Arial">0.000</text>
+<line x1="296.250" y1="60" x2="296.250" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="296.250" y1="472" x2="296.250" y2="478" stroke="black"/>
+<text x="296.250" y="495" text-anchor="middle" font-size="12" font-family="Arial">15.2</text>
+<line x1="487.500" y1="60" x2="487.500" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="487.500" y1="472" x2="487.500" y2="478" stroke="black"/>
+<text x="487.500" y="495" text-anchor="middle" font-size="12" font-family="Arial">30.5</text>
+<line x1="678.750" y1="60" x2="678.750" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="678.750" y1="472" x2="678.750" y2="478" stroke="black"/>
+<text x="678.750" y="495" text-anchor="middle" font-size="12" font-family="Arial">45.8</text>
+<line x1="870.000" y1="60" x2="870.000" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="870.000" y1="472" x2="870.000" y2="478" stroke="black"/>
+<text x="870.000" y="495" text-anchor="middle" font-size="12" font-family="Arial">61.0</text>
+<line x1="105" y1="472.000" x2="870" y2="472.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="472.000" x2="105" y2="472.000" stroke="black"/>
+<text x="95" y="476.000" text-anchor="end" font-size="12" font-family="Arial">-7526</text>
+<line x1="105" y1="369.000" x2="870" y2="369.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="369.000" x2="105" y2="369.000" stroke="black"/>
+<text x="95" y="373.000" text-anchor="end" font-size="12" font-family="Arial">3.79e+04</text>
+<line x1="105" y1="266.000" x2="870" y2="266.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="266.000" x2="105" y2="266.000" stroke="black"/>
+<text x="95" y="270.000" text-anchor="end" font-size="12" font-family="Arial">8.33e+04</text>
+<line x1="105" y1="163.000" x2="870" y2="163.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="163.000" x2="105" y2="163.000" stroke="black"/>
+<text x="95" y="167.000" text-anchor="end" font-size="12" font-family="Arial">1.29e+05</text>
+<line x1="105" y1="60.000" x2="870" y2="60.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="60.000" x2="105" y2="60.000" stroke="black"/>
+<text x="95" y="64.000" text-anchor="end" font-size="12" font-family="Arial">1.74e+05</text>
+<polyline fill="none" stroke="#16a34a" stroke-width="2.4" points="255.492,361.542 293.115,423.625 305.656,424.360 330.738,433.188 343.279,423.625 355.820,436.959 380.902,438.844 393.443,356.579 405.984,376.664 431.066,398.320 443.607,390.806 456.148,392.589 481.230,445.875 493.770,427.782 506.311,418.585 518.852,418.308 531.393,428.510 543.934,439.735 569.016,373.336 581.557,379.586 619.180,398.253 631.721,408.511 656.803,445.851 681.885,447.312 719.508,435.908 744.590,442.151 757.131,432.041 769.672,449.929"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.4" points="255.492,446.408 293.115,437.750 305.656,437.577 330.738,435.025 343.279,436.239 355.820,428.317 380.902,418.662 393.443,438.695 405.984,430.820 431.066,434.801 443.607,435.230 456.148,432.502 481.230,430.320 493.770,435.842 506.311,440.009 518.852,433.495 531.393,434.752 543.934,433.952 569.016,385.564 581.557,415.845 619.180,404.016 631.721,377.303 656.803,82.071 681.885,438.063 719.508,431.262 744.590,435.744 757.131,435.451 769.672,428.416"/>
+<text x="450.0" y="536" text-anchor="middle" font-size="16" font-family="Arial">accepted load index</text>
+<g transform="translate(26 280.0) rotate(-90)"><text text-anchor="middle" font-size="16" font-family="Arial">energy release proxy [J/m^2]</text></g>
+<line x1="119" y1="78" x2="145" y2="78" stroke="#16a34a" stroke-width="3"/>
+<text x="153" y="83" font-size="13" font-family="Arial">dWext/(t da)</text>
+<line x1="119" y1="100" x2="145" y2="100" stroke="#dc2626" stroke-width="3"/>
+<text x="153" y="105" font-size="13" font-family="Arial">-dPi/(t da)</text>
+</svg>

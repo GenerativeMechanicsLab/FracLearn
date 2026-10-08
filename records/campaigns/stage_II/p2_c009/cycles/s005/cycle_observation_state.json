@@ -1,0 +1,1321 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "agent",
+  "batch_best_scores": [
+    0.45857180765858446,
+    0.5384612525058505,
+    0.4845528276854749
+  ],
+  "batch_records": [
+    {
+      "batch_id": "b0",
+      "best_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          ".......2222.222.....",
+          "......2222.22222222.",
+          ".......222222222.22.",
+          ".........222222222..",
+          ".........22222222...",
+          "..........22222.....",
+          "...................."
+        ],
+        "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v000_tetris52",
+        "dof_state": {
+          "ladder_vertical_engagement": {
+            "parameter": "y_shift",
+            "region_names": [
+              "interior_stagger_ladder_band"
+            ],
+            "value": -1
+          },
+          "throat_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "primary_right_exit_field"
+            ],
+            "value": 2
+          }
+        },
+        "objective_value": 0.45857180765858446,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 8,
+            "region": "primary_right_exit_field",
+            "requested_blocks": 8
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 5,
+            "region": "interior_stagger_ladder_band",
+            "requested_blocks": 5
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3257328990228013,
+          "energy_balance_effective_75nm": 0.37314572327796225,
+          "instability_penalty": 0.2952380952385715,
+          "largest_snap_nm": 20.666666666700003,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.3612121102048894,
+          "score": 0.45857180765858446,
+          "stable_crack_growth": 0.6123809523807142,
+          "total_crack_surface": 0.6688453159041368,
+          "work_to_target_extension": 0.07401631700807955
+        },
+        "source_variant_index": 0,
+        "status": "ok",
+        "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v000"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s005_fem_b0/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          "........2222.222....",
+          "........222222222...",
+          "........222222222.2.",
+          "........222222222.2.",
+          ".........222222.222.",
+          ".........2222222....",
+          "...................."
+        ],
+        "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v022_tetris52",
+        "dof_state": {
+          "ladder_vertical_engagement": {
+            "parameter": "y_shift",
+            "region_names": [
+              "interior_stagger_ladder_band"
+            ],
+            "value": 0
+          },
+          "throat_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "primary_right_exit_field"
+            ],
+            "value": 2
+          }
+        },
+        "objective_value": 0.3789732942521165,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 8,
+            "region": "primary_right_exit_field",
+            "requested_blocks": 8
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 5,
+            "region": "interior_stagger_ladder_band",
+            "requested_blocks": 5
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3731343283582089,
+          "energy_balance_effective_75nm": 0.32915081445243244,
+          "instability_penalty": 0.15714285714285714,
+          "largest_snap_nm": 11.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.0422846763996381,
+          "score": 0.3789732942521165,
+          "stable_crack_growth": 0.6906593406593406,
+          "total_crack_surface": 0.5838779956427037,
+          "work_to_target_extension": 0.0508059856649316
+        },
+        "source_variant_index": 22,
+        "status": "ok",
+        "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v022"
+      }
+    },
+    {
+      "batch_id": "b1",
+      "best_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          ".........22..2.2.22.",
+          "........222222222.2.",
+          "........222222222.2.",
+          ".........222222222..",
+          ".........222222222..",
+          "........2222222.2...",
+          "...................."
+        ],
+        "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v008_tetris52",
+        "dof_state": {
+          "ladder_vertical_engagement": {
+            "parameter": "y_shift",
+            "region_names": [
+              "interior_stagger_ladder_band"
+            ],
+            "value": -1
+          },
+          "throat_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "primary_right_exit_field"
+            ],
+            "value": 2
+          }
+        },
+        "objective_value": 0.5384612525058505,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 8,
+            "region": "primary_right_exit_field",
+            "requested_blocks": 8
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 5,
+            "region": "interior_stagger_ladder_band",
+            "requested_blocks": 5
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3194888178913738,
+          "energy_balance_effective_75nm": 0.4432962201053658,
+          "instability_penalty": 0.14285714285714285,
+          "largest_snap_nm": 10.0,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.7039901316260182,
+          "score": 0.5384612525058505,
+          "stable_crack_growth": 0.6836734693877551,
+          "total_crack_surface": 0.6819172113289804,
+          "work_to_target_extension": 0.08216396059006524
+        },
+        "source_variant_index": 8,
+        "status": "ok",
+        "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v008"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s005_fem_b1/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          "............22......",
+          "........2222222.222.",
+          "......222222222.222.",
+          ".......22222222.222.",
+          "..........222222222.",
+          "..........22222222..",
+          "...................."
+        ],
+        "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v011_tetris52",
+        "dof_state": {
+          "ladder_vertical_engagement": {
+            "parameter": "y_shift",
+            "region_names": [
+              "interior_stagger_ladder_band"
+            ],
+            "value": 0
+          },
+          "throat_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "primary_right_exit_field"
+            ],
+            "value": 3
+          }
+        },
+        "objective_value": 0.382448292881567,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 8,
+            "region": "primary_right_exit_field",
+            "requested_blocks": 8
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 5,
+            "region": "interior_stagger_ladder_band",
+            "requested_blocks": 5
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.35714285714285715,
+          "energy_balance_effective_75nm": 0.3330406216460209,
+          "instability_penalty": 0.19047619047571435,
+          "largest_snap_nm": 13.333333333300004,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.08263588330992293,
+          "score": 0.382448292881567,
+          "stable_crack_growth": 0.6739926739929121,
+          "total_crack_surface": 0.6100217864923758,
+          "work_to_target_extension": 0.053404366661354404
+        },
+        "source_variant_index": 11,
+        "status": "ok",
+        "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v011"
+      }
+    },
+    {
+      "batch_id": "b2",
+      "best_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          "........2222..222...",
+          "........22.2222222..",
+          ".........222222222..",
+          ".........222222222..",
+          ".........222222222..",
+          ".........222222222..",
+          "...................."
+        ],
+        "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v012_tetris52",
+        "dof_state": {
+          "ladder_vertical_engagement": {
+            "parameter": "y_shift",
+            "region_names": [
+              "interior_stagger_ladder_band"
+            ],
+            "value": -1
+          },
+          "throat_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "primary_right_exit_field"
+            ],
+            "value": 2
+          }
+        },
+        "objective_value": 0.4845528276854749,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 8,
+            "region": "primary_right_exit_field",
+            "requested_blocks": 8
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 5,
+            "region": "interior_stagger_ladder_band",
+            "requested_blocks": 5
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.25641025641025644,
+          "energy_balance_effective_75nm": 0.42330564907345586,
+          "instability_penalty": 0.20952380952428576,
+          "largest_snap_nm": 14.666666666700003,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.0429771419278424,
+          "score": 0.4845528276854749,
+          "stable_crack_growth": 0.6599439775907983,
+          "total_crack_surface": 0.8496732026143808,
+          "work_to_target_extension": 0.07015964025681519
+        },
+        "source_variant_index": 12,
+        "status": "ok",
+        "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v012"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s005_fem_b2/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          ".............222222.",
+          "........2222222.22..",
+          "......222222222.222.",
+          ".......22222222.222.",
+          ".........222222.222.",
+          "..........22.22...2.",
+          "...................."
+        ],
+        "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v015_tetris52",
+        "dof_state": {
+          "ladder_vertical_engagement": {
+            "parameter": "y_shift",
+            "region_names": [
+              "interior_stagger_ladder_band"
+            ],
+            "value": 0
+          },
+          "throat_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "primary_right_exit_field"
+            ],
+            "value": 3
+          }
+        },
+        "objective_value": 0.3696324744168799,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 8,
+            "region": "primary_right_exit_field",
+            "requested_blocks": 8
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 5,
+            "region": "interior_stagger_ladder_band",
+            "requested_blocks": 5
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.4057428214731586,
+          "energy_balance_effective_75nm": 0.32393439522167405,
+          "instability_penalty": 0.2,
+          "largest_snap_nm": 14.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.10480223393322642,
+          "score": 0.3696324744168799,
+          "stable_crack_growth": 0.6818181818181819,
+          "total_crack_surface": 0.5816993464052321,
+          "work_to_target_extension": 0.05001222265181109
+        },
+        "source_variant_index": 15,
+        "status": "ok",
+        "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v015"
+      }
+    }
+  ],
+  "can_feed_agent": true,
+  "confirmed_useful_features": [
+    "champion edge_artifact_score=0.3195",
+    "champion DOF ladder_vertical_engagement:y_shift=-1",
+    "champion DOF throat_width:corridor_width=2"
+  ],
+  "current_cycle_champion": {
+    "batch_id": "b1",
+    "design_ascii_preview": [
+      "....................",
+      "....................",
+      ".........22..2.2.22.",
+      "........222222222.2.",
+      "........222222222.2.",
+      ".........222222222..",
+      ".........222222222..",
+      "........2222222.2...",
+      "...................."
+    ],
+    "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v008_tetris52",
+    "dof_state": {
+      "ladder_vertical_engagement": {
+        "parameter": "y_shift",
+        "region_names": [
+          "interior_stagger_ladder_band"
+        ],
+        "value": -1
+      },
+      "throat_width": {
+        "parameter": "corridor_width",
+        "region_names": [
+          "primary_right_exit_field"
+        ],
+        "value": 2
+      }
+    },
+    "objective_value": 0.5384612525058505,
+    "region_allocation": [
+      {
+        "canonical_pattern": "compact_cluster",
+        "pattern": "compact_cluster",
+        "placed_blocks": 8,
+        "region": "primary_right_exit_field",
+        "requested_blocks": 8
+      },
+      {
+        "canonical_pattern": "horizontal_stagger",
+        "pattern": "horizontal_stagger",
+        "placed_blocks": 5,
+        "region": "interior_stagger_ladder_band",
+        "requested_blocks": 5
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.3194888178913738,
+      "energy_balance_effective_75nm": 0.4432962201053658,
+      "instability_penalty": 0.14285714285714285,
+      "largest_snap_nm": 10.0,
+      "phase2_cluster_count": 2,
+      "residual_load_capacity": 0.7039901316260182,
+      "score": 0.5384612525058505,
+      "stable_crack_growth": 0.6836734693877551,
+      "total_crack_surface": 0.6819172113289804,
+      "work_to_target_extension": 0.08216396059006524
+    },
+    "source_variant_index": 8,
+    "status": "ok",
+    "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v008"
+  },
+  "current_cycle_worst_case": {
+    "batch_id": "b2",
+    "design_ascii_preview": [
+      "....................",
+      "....................",
+      ".............222222.",
+      "........2222222.22..",
+      "......222222222.222.",
+      ".......22222222.222.",
+      ".........222222.222.",
+      "..........22.22...2.",
+      "...................."
+    ],
+    "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v015_tetris52",
+    "dof_state": {
+      "ladder_vertical_engagement": {
+        "parameter": "y_shift",
+        "region_names": [
+          "interior_stagger_ladder_band"
+        ],
+        "value": 0
+      },
+      "throat_width": {
+        "parameter": "corridor_width",
+        "region_names": [
+          "primary_right_exit_field"
+        ],
+        "value": 3
+      }
+    },
+    "objective_value": 0.3696324744168799,
+    "region_allocation": [
+      {
+        "canonical_pattern": "compact_cluster",
+        "pattern": "compact_cluster",
+        "placed_blocks": 8,
+        "region": "primary_right_exit_field",
+        "requested_blocks": 8
+      },
+      {
+        "canonical_pattern": "horizontal_stagger",
+        "pattern": "horizontal_stagger",
+        "placed_blocks": 5,
+        "region": "interior_stagger_ladder_band",
+        "requested_blocks": 5
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.4057428214731586,
+      "energy_balance_effective_75nm": 0.32393439522167405,
+      "instability_penalty": 0.2,
+      "largest_snap_nm": 14.0,
+      "phase2_cluster_count": 1,
+      "residual_load_capacity": 0.10480223393322642,
+      "score": 0.3696324744168799,
+      "stable_crack_growth": 0.6818181818181819,
+      "total_crack_surface": 0.5816993464052321,
+      "work_to_target_extension": 0.05001222265181109
+    },
+    "source_variant_index": 15,
+    "status": "ok",
+    "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v015"
+  },
+  "evaluated_representatives": [
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".........22..2.2.22.",
+        "........222222222.2.",
+        "........222222222.2.",
+        ".........222222222..",
+        ".........222222222..",
+        "........2222222.2...",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v008_tetris52",
+      "dof_state": {
+        "ladder_vertical_engagement": {
+          "parameter": "y_shift",
+          "region_names": [
+            "interior_stagger_ladder_band"
+          ],
+          "value": -1
+        },
+        "throat_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.5384612525058505,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 8,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 5,
+          "region": "interior_stagger_ladder_band",
+          "requested_blocks": 5
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3194888178913738,
+        "energy_balance_effective_75nm": 0.4432962201053658,
+        "instability_penalty": 0.14285714285714285,
+        "largest_snap_nm": 10.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.7039901316260182,
+        "score": 0.5384612525058505,
+        "stable_crack_growth": 0.6836734693877551,
+        "total_crack_surface": 0.6819172113289804,
+        "work_to_target_extension": 0.08216396059006524
+      },
+      "source_variant_index": 8,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v008"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "........2222..222...",
+        "........22.2222222..",
+        ".........222222222..",
+        ".........222222222..",
+        ".........222222222..",
+        ".........222222222..",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v012_tetris52",
+      "dof_state": {
+        "ladder_vertical_engagement": {
+          "parameter": "y_shift",
+          "region_names": [
+            "interior_stagger_ladder_band"
+          ],
+          "value": -1
+        },
+        "throat_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.4845528276854749,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 8,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 5,
+          "region": "interior_stagger_ladder_band",
+          "requested_blocks": 5
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.25641025641025644,
+        "energy_balance_effective_75nm": 0.42330564907345586,
+        "instability_penalty": 0.20952380952428576,
+        "largest_snap_nm": 14.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.0429771419278424,
+        "score": 0.4845528276854749,
+        "stable_crack_growth": 0.6599439775907983,
+        "total_crack_surface": 0.8496732026143808,
+        "work_to_target_extension": 0.07015964025681519
+      },
+      "source_variant_index": 12,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v012"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".........22..2222...",
+        "........22222222..2.",
+        "........222222222.2.",
+        "..........222222222.",
+        "........2.222222222.",
+        "........2222222.2...",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v004_tetris52",
+      "dof_state": {
+        "ladder_vertical_engagement": {
+          "parameter": "y_shift",
+          "region_names": [
+            "interior_stagger_ladder_band"
+          ],
+          "value": -1
+        },
+        "throat_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.47604407557894185,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 8,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 5,
+          "region": "interior_stagger_ladder_band",
+          "requested_blocks": 5
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.37453183520599254,
+        "energy_balance_effective_75nm": 0.5291307811974756,
+        "instability_penalty": 0.12857142857142856,
+        "largest_snap_nm": 9.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.0869123936949325,
+        "score": 0.47604407557894185,
+        "stable_crack_growth": 0.7092991913746631,
+        "total_crack_surface": 0.6644880174291984,
+        "work_to_target_extension": 0.1014771756414115
+      },
+      "source_variant_index": 4,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v004"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".......2222.222.....",
+        "......2222.22222222.",
+        ".......222222222.22.",
+        ".........222222222..",
+        ".........22222222...",
+        "..........22222.....",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v000_tetris52",
+      "dof_state": {
+        "ladder_vertical_engagement": {
+          "parameter": "y_shift",
+          "region_names": [
+            "interior_stagger_ladder_band"
+          ],
+          "value": -1
+        },
+        "throat_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.45857180765858446,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 8,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 5,
+          "region": "interior_stagger_ladder_band",
+          "requested_blocks": 5
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3257328990228013,
+        "energy_balance_effective_75nm": 0.37314572327796225,
+        "instability_penalty": 0.2952380952385715,
+        "largest_snap_nm": 20.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.3612121102048894,
+        "score": 0.45857180765858446,
+        "stable_crack_growth": 0.6123809523807142,
+        "total_crack_surface": 0.6688453159041368,
+        "work_to_target_extension": 0.07401631700807955
+      },
+      "source_variant_index": 0,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v000"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "........2222.222.22.",
+        "........22222222.22.",
+        ".........222222222..",
+        ".........222222222..",
+        ".........222222222..",
+        "............222222..",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v020_tetris52",
+      "dof_state": {
+        "ladder_vertical_engagement": {
+          "parameter": "y_shift",
+          "region_names": [
+            "interior_stagger_ladder_band"
+          ],
+          "value": -1
+        },
+        "throat_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.45675351651053786,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 8,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 5,
+          "region": "interior_stagger_ladder_band",
+          "requested_blocks": 5
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.32679738562091504,
+        "energy_balance_effective_75nm": 0.3984012838456702,
+        "instability_penalty": 0.08095238095285719,
+        "largest_snap_nm": 5.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.1547870700872759,
+        "score": 0.45675351651053786,
+        "stable_crack_growth": 0.6867965367962987,
+        "total_crack_surface": 0.666666666666666,
+        "work_to_target_extension": 0.06829641357759461
+      },
+      "source_variant_index": 20,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v020"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "........2222..22222.",
+        ".......222.2222222..",
+        "......222222222.22..",
+        ".........222222222..",
+        "........22222222.2..",
+        "...........2222.....",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v016_tetris52",
+      "dof_state": {
+        "ladder_vertical_engagement": {
+          "parameter": "y_shift",
+          "region_names": [
+            "interior_stagger_ladder_band"
+          ],
+          "value": -1
+        },
+        "throat_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.4458737743391129,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 8,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 5,
+          "region": "interior_stagger_ladder_band",
+          "requested_blocks": 5
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3246753246753247,
+        "energy_balance_effective_75nm": 0.38064677502953076,
+        "instability_penalty": 0.07142857142857142,
+        "largest_snap_nm": 5.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.15672988655472914,
+        "score": 0.4458737743391129,
+        "stable_crack_growth": 0.6642857142857144,
+        "total_crack_surface": 0.6710239651416116,
+        "work_to_target_extension": 0.06461742298306646
+      },
+      "source_variant_index": 16,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v016"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "........222.22222...",
+        ".......22222222.222.",
+        "......222222222.222.",
+        "........222222222.2.",
+        ".........2.22222..2.",
+        "............2222....",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v009_tetris52",
+      "dof_state": {
+        "ladder_vertical_engagement": {
+          "parameter": "y_shift",
+          "region_names": [
+            "interior_stagger_ladder_band"
+          ],
+          "value": -1
+        },
+        "throat_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.4449558552349037,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 8,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 5,
+          "region": "interior_stagger_ladder_band",
+          "requested_blocks": 5
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3246753246753247,
+        "energy_balance_effective_75nm": 0.39015120005696147,
+        "instability_penalty": 0.11428571428571428,
+        "largest_snap_nm": 8.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.18097725785016056,
+        "score": 0.4449558552349037,
+        "stable_crack_growth": 0.6501742160278745,
+        "total_crack_surface": 0.6710239651416116,
+        "work_to_target_extension": 0.06656780644242678
+      },
+      "source_variant_index": 9,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v009"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "........22222222....",
+        ".......222222222....",
+        "......2222.2222222..",
+        "..........222222222.",
+        "..........222222222.",
+        "..........2.2.2222..",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v021_tetris52",
+      "dof_state": {
+        "ladder_vertical_engagement": {
+          "parameter": "y_shift",
+          "region_names": [
+            "interior_stagger_ladder_band"
+          ],
+          "value": -1
+        },
+        "throat_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.4242658705303533,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 8,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 5,
+          "region": "interior_stagger_ladder_band",
+          "requested_blocks": 5
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3861003861003861,
+        "energy_balance_effective_75nm": 0.4804365933346378,
+        "instability_penalty": 0.1,
+        "largest_snap_nm": 7.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 7.691626554093832e-10,
+        "score": 0.4242658705303533,
+        "stable_crack_growth": 0.7318181818181818,
+        "total_crack_surface": 0.5642701525054445,
+        "work_to_target_extension": 0.08504609980163917
+      },
+      "source_variant_index": 21,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v021"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "............22222...",
+        "........222222222...",
+        ".......222222222.22.",
+        "......2222.22222222.",
+        "........222222222.2.",
+        "..........2222....2.",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v018_tetris52",
+      "dof_state": {
+        "ladder_vertical_engagement": {
+          "parameter": "y_shift",
+          "region_names": [
+            "interior_stagger_ladder_band"
+          ],
+          "value": 0
+        },
+        "throat_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.38647286804544295,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 8,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 5,
+          "region": "interior_stagger_ladder_band",
+          "requested_blocks": 5
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3731343283582089,
+        "energy_balance_effective_75nm": 0.3487179642158592,
+        "instability_penalty": 0.17142857142857143,
+        "largest_snap_nm": 12.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.10876385191719048,
+        "score": 0.38647286804544295,
+        "stable_crack_growth": 0.692063492063492,
+        "total_crack_surface": 0.5838779956427035,
+        "work_to_target_extension": 0.05920300362072519
+      },
+      "source_variant_index": 18,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v018"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "............22......",
+        "........2222222.222.",
+        "......222222222.222.",
+        ".......22222222.222.",
+        "..........222222222.",
+        "..........22222222..",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v011_tetris52",
+      "dof_state": {
+        "ladder_vertical_engagement": {
+          "parameter": "y_shift",
+          "region_names": [
+            "interior_stagger_ladder_band"
+          ],
+          "value": 0
+        },
+        "throat_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.382448292881567,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 8,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 5,
+          "region": "interior_stagger_ladder_band",
+          "requested_blocks": 5
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.35714285714285715,
+        "energy_balance_effective_75nm": 0.3330406216460209,
+        "instability_penalty": 0.19047619047571435,
+        "largest_snap_nm": 13.333333333300004,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.08263588330992293,
+        "score": 0.382448292881567,
+        "stable_crack_growth": 0.6739926739929121,
+        "total_crack_surface": 0.6100217864923758,
+        "work_to_target_extension": 0.053404366661354404
+      },
+      "source_variant_index": 11,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v011"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "............22222...",
+        "........22222.22.2..",
+        "......222222222.222.",
+        ".......2222.2222222.",
+        ".........22222.2.22.",
+        ".........2222222..2.",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v003_tetris52",
+      "dof_state": {
+        "ladder_vertical_engagement": {
+          "parameter": "y_shift",
+          "region_names": [
+            "interior_stagger_ladder_band"
+          ],
+          "value": 0
+        },
+        "throat_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.3812783957579916,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 8,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 5,
+          "region": "interior_stagger_ladder_band",
+          "requested_blocks": 5
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.36630036630036633,
+        "energy_balance_effective_75nm": 0.3278118717190824,
+        "instability_penalty": 0.18571428571428572,
+        "largest_snap_nm": 13.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.11091011996920486,
+        "score": 0.3812783957579916,
+        "stable_crack_growth": 0.6807277628032344,
+        "total_crack_surface": 0.5947712418300686,
+        "work_to_target_extension": 0.054522286672109094
+      },
+      "source_variant_index": 3,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v003"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".............22222..",
+        ".......222222222.22.",
+        ".......222222222.22.",
+        "......2222.22222222.",
+        "..........222222.22.",
+        "..........22222.....",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v023_tetris52",
+      "dof_state": {
+        "ladder_vertical_engagement": {
+          "parameter": "y_shift",
+          "region_names": [
+            "interior_stagger_ladder_band"
+          ],
+          "value": 0
+        },
+        "throat_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.37944578742413293,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 8,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 5,
+          "region": "interior_stagger_ladder_band",
+          "requested_blocks": 5
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.37593984962406013,
+        "energy_balance_effective_75nm": 0.32515467349103633,
+        "instability_penalty": 0.21428571428571427,
+        "largest_snap_nm": 15.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.13953018966787054,
+        "score": 0.37944578742413293,
+        "stable_crack_growth": 0.6746753246753247,
+        "total_crack_surface": 0.5795206971677577,
+        "work_to_target_extension": 0.053968533124099806
+      },
+      "source_variant_index": 23,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_buttress_with_interior_stagger_ladder_v023"
+    }
+  ],
+  "protocol": "tetris52_paper_v2_cycle_observation_state_v1",
+  "purpose": "Cumulative within-cycle observation record. It may inform later reflections and next-cycle memory, but it does not authorize geometry redesign inside the current cycle.",
+  "role_boundary": {
+    "agent_design": "cycle_boundary_only",
+    "no_within_cycle_redesign": true,
+    "optimizer_action": "select_batches_inside_fixed_compiled_subspace",
+    "reflection_action": "record_and_interpret_evidence_only"
+  },
+  "suspect_or_harmful_features": [
+    "worst-case instability_penalty=0.2",
+    "worst-case edge_artifact_score=0.4057"
+  ],
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  }
+}

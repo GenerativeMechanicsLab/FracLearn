@@ -1,0 +1,1320 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "agent",
+  "batch_best_scores": [
+    0.5158482376994933,
+    0.5146269987099782,
+    0.5297457121625103
+  ],
+  "batch_records": [
+    {
+      "batch_id": "b0",
+      "best_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          ".............22.....",
+          "...22222....222.2...",
+          "...2.222....22222...",
+          "...22222....22222...",
+          "...22222....22222...",
+          ".....22.....2222....",
+          ".....222....222.....",
+          "...................."
+        ],
+        "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v000_tetris52",
+        "dof_state": {
+          "protected_channel_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "central_crack_channel"
+            ],
+            "value": 3
+          }
+        },
+        "objective_value": 0.5158482376994933,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 6,
+            "region": "left_flank_lobe",
+            "requested_blocks": 6
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "central_crack_channel",
+            "requested_blocks": 0
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 7,
+            "region": "right_flank_lobe",
+            "requested_blocks": 7
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3289473684210526,
+          "energy_balance_effective_75nm": 0.45576899114813946,
+          "instability_penalty": 0.17142857142857143,
+          "largest_snap_nm": 12.0,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.5557019334153472,
+          "score": 0.5158482376994933,
+          "stable_crack_growth": 0.6789915966386555,
+          "total_crack_surface": 0.6623093681917221,
+          "work_to_target_extension": 0.09519841422072489
+        },
+        "source_variant_index": 0,
+        "status": "ok",
+        "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v000"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c001_s001_fem_b0/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "....22222...........",
+          "....2222....2222....",
+          "....2222...22222....",
+          "...22222...222222...",
+          "....2222...222222...",
+          "....2.2.....2222....",
+          "............222.....",
+          "...................."
+        ],
+        "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v004_tetris52",
+        "dof_state": {
+          "protected_channel_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "central_crack_channel"
+            ],
+            "value": 3
+          }
+        },
+        "objective_value": 0.38370592897503575,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 6,
+            "region": "left_flank_lobe",
+            "requested_blocks": 6
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "central_crack_channel",
+            "requested_blocks": 0
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 7,
+            "region": "right_flank_lobe",
+            "requested_blocks": 7
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3968253968253968,
+          "energy_balance_effective_75nm": 0.389588046639415,
+          "instability_penalty": 0.17142857142857143,
+          "largest_snap_nm": 12.0,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 3.0889254543887915e-10,
+          "score": 0.38370592897503575,
+          "stable_crack_growth": 0.6878706199460916,
+          "total_crack_surface": 0.549019607843139,
+          "work_to_target_extension": 0.06177699055709948
+        },
+        "source_variant_index": 4,
+        "status": "ok",
+        "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v004"
+      }
+    },
+    {
+      "batch_id": "b1",
+      "best_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          ".....22.............",
+          "....222.....22222...",
+          "...22222....22222...",
+          "...22222....22222...",
+          "...22222....22222...",
+          ".....222....2222....",
+          "......2.....2222....",
+          "...................."
+        ],
+        "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v008_tetris52",
+        "dof_state": {
+          "protected_channel_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "central_crack_channel"
+            ],
+            "value": 3
+          }
+        },
+        "objective_value": 0.5146269987099782,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 6,
+            "region": "left_flank_lobe",
+            "requested_blocks": 6
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "central_crack_channel",
+            "requested_blocks": 0
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 7,
+            "region": "right_flank_lobe",
+            "requested_blocks": 7
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.31645569620253167,
+          "energy_balance_effective_75nm": 0.43190749697094444,
+          "instability_penalty": 0.13809523809571433,
+          "largest_snap_nm": 9.666666666700003,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.47859607318500036,
+          "score": 0.5146269987099782,
+          "stable_crack_growth": 0.7166666666664285,
+          "total_crack_surface": 0.6884531590413984,
+          "work_to_target_extension": 0.08710841587512527
+        },
+        "source_variant_index": 8,
+        "status": "ok",
+        "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v008"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c001_s001_fem_b1/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "......2......22.....",
+          "...2222.....2222....",
+          "...22222...222222...",
+          "...22222...222222...",
+          "....2222...222222...",
+          ".....222...2.22.2...",
+          "......22............",
+          "...................."
+        ],
+        "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v014_tetris52",
+        "dof_state": {
+          "protected_channel_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "central_crack_channel"
+            ],
+            "value": 3
+          }
+        },
+        "objective_value": 0.4444696616076172,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 6,
+            "region": "left_flank_lobe",
+            "requested_blocks": 6
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "central_crack_channel",
+            "requested_blocks": 0
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 7,
+            "region": "right_flank_lobe",
+            "requested_blocks": 7
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.31645569620253167,
+          "energy_balance_effective_75nm": 0.43656110220899214,
+          "instability_penalty": 0.10476190476142863,
+          "largest_snap_nm": 7.333333333300004,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.013178894041228805,
+          "score": 0.4444696616076172,
+          "stable_crack_growth": 0.7333333333335714,
+          "total_crack_surface": 0.6884531590413943,
+          "work_to_target_extension": 0.06838445690817474
+        },
+        "source_variant_index": 14,
+        "status": "ok",
+        "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v014"
+      }
+    },
+    {
+      "batch_id": "b2",
+      "best_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          "...........2222.....",
+          "....2222....222.2...",
+          "....2222....22222...",
+          "....2222....22222...",
+          "....2222....22222...",
+          "....2222.....222....",
+          "....2222.....22.....",
+          "...................."
+        ],
+        "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v009_tetris52",
+        "dof_state": {
+          "protected_channel_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "central_crack_channel"
+            ],
+            "value": 3
+          }
+        },
+        "objective_value": 0.5297457121625103,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 6,
+            "region": "left_flank_lobe",
+            "requested_blocks": 6
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "central_crack_channel",
+            "requested_blocks": 0
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 7,
+            "region": "right_flank_lobe",
+            "requested_blocks": 7
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.24813895781637718,
+          "energy_balance_effective_75nm": 0.5137222021165208,
+          "instability_penalty": 0.11428571428571428,
+          "largest_snap_nm": 8.0,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.1220686803838433,
+          "score": 0.5297457121625103,
+          "stable_crack_growth": 0.6571428571428571,
+          "total_crack_surface": 0.8779956427015293,
+          "work_to_target_extension": 0.0971838893419918
+        },
+        "source_variant_index": 9,
+        "status": "ok",
+        "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v009"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c001_s001_fem_b2/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          ".....222............",
+          "....2222...22222....",
+          "...22222...22222....",
+          "....2222...22222....",
+          "....222....22222....",
+          ".....222.....2222...",
+          ".....22.....2222....",
+          "...................."
+        ],
+        "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v013_tetris52",
+        "dof_state": {
+          "protected_channel_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "central_crack_channel"
+            ],
+            "value": 3
+          }
+        },
+        "objective_value": 0.45794897338290547,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 6,
+            "region": "left_flank_lobe",
+            "requested_blocks": 6
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "central_crack_channel",
+            "requested_blocks": 0
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 7,
+            "region": "right_flank_lobe",
+            "requested_blocks": 7
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.34843205574912894,
+          "energy_balance_effective_75nm": 0.4118597663984609,
+          "instability_penalty": 0.08571428571428572,
+          "largest_snap_nm": 6.0,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.25503400222930855,
+          "score": 0.45794897338290547,
+          "stable_crack_growth": 0.734920634920635,
+          "total_crack_surface": 0.6252723311546864,
+          "work_to_target_extension": 0.07564202968845964
+        },
+        "source_variant_index": 13,
+        "status": "ok",
+        "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v013"
+      }
+    }
+  ],
+  "can_feed_agent": true,
+  "confirmed_useful_features": [
+    "champion edge_artifact_score=0.2481",
+    "champion DOF protected_channel_width:corridor_width=3"
+  ],
+  "current_cycle_champion": {
+    "batch_id": "b2",
+    "design_ascii_preview": [
+      "....................",
+      "...........2222.....",
+      "....2222....222.2...",
+      "....2222....22222...",
+      "....2222....22222...",
+      "....2222....22222...",
+      "....2222.....222....",
+      "....2222.....22.....",
+      "...................."
+    ],
+    "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v009_tetris52",
+    "dof_state": {
+      "protected_channel_width": {
+        "parameter": "corridor_width",
+        "region_names": [
+          "central_crack_channel"
+        ],
+        "value": 3
+      }
+    },
+    "objective_value": 0.5297457121625103,
+    "region_allocation": [
+      {
+        "canonical_pattern": "compact_cluster",
+        "pattern": "compact_cluster",
+        "placed_blocks": 6,
+        "region": "left_flank_lobe",
+        "requested_blocks": 6
+      },
+      {
+        "canonical_pattern": "empty_cluster",
+        "pattern": "empty_cluster",
+        "placed_blocks": 0,
+        "region": "central_crack_channel",
+        "requested_blocks": 0
+      },
+      {
+        "canonical_pattern": "compact_cluster",
+        "pattern": "compact_cluster",
+        "placed_blocks": 7,
+        "region": "right_flank_lobe",
+        "requested_blocks": 7
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.24813895781637718,
+      "energy_balance_effective_75nm": 0.5137222021165208,
+      "instability_penalty": 0.11428571428571428,
+      "largest_snap_nm": 8.0,
+      "phase2_cluster_count": 2,
+      "residual_load_capacity": 0.1220686803838433,
+      "score": 0.5297457121625103,
+      "stable_crack_growth": 0.6571428571428571,
+      "total_crack_surface": 0.8779956427015293,
+      "work_to_target_extension": 0.0971838893419918
+    },
+    "source_variant_index": 9,
+    "status": "ok",
+    "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v009"
+  },
+  "current_cycle_worst_case": {
+    "batch_id": "b0",
+    "design_ascii_preview": [
+      "....................",
+      "....22222...........",
+      "....2222....2222....",
+      "....2222...22222....",
+      "...22222...222222...",
+      "....2222...222222...",
+      "....2.2.....2222....",
+      "............222.....",
+      "...................."
+    ],
+    "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v004_tetris52",
+    "dof_state": {
+      "protected_channel_width": {
+        "parameter": "corridor_width",
+        "region_names": [
+          "central_crack_channel"
+        ],
+        "value": 3
+      }
+    },
+    "objective_value": 0.38370592897503575,
+    "region_allocation": [
+      {
+        "canonical_pattern": "compact_cluster",
+        "pattern": "compact_cluster",
+        "placed_blocks": 6,
+        "region": "left_flank_lobe",
+        "requested_blocks": 6
+      },
+      {
+        "canonical_pattern": "empty_cluster",
+        "pattern": "empty_cluster",
+        "placed_blocks": 0,
+        "region": "central_crack_channel",
+        "requested_blocks": 0
+      },
+      {
+        "canonical_pattern": "compact_cluster",
+        "pattern": "compact_cluster",
+        "placed_blocks": 7,
+        "region": "right_flank_lobe",
+        "requested_blocks": 7
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.3968253968253968,
+      "energy_balance_effective_75nm": 0.389588046639415,
+      "instability_penalty": 0.17142857142857143,
+      "largest_snap_nm": 12.0,
+      "phase2_cluster_count": 2,
+      "residual_load_capacity": 3.0889254543887915e-10,
+      "score": 0.38370592897503575,
+      "stable_crack_growth": 0.6878706199460916,
+      "total_crack_surface": 0.549019607843139,
+      "work_to_target_extension": 0.06177699055709948
+    },
+    "source_variant_index": 4,
+    "status": "ok",
+    "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v004"
+  },
+  "evaluated_representatives": [
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "...........2222.....",
+        "....2222....222.2...",
+        "....2222....22222...",
+        "....2222....22222...",
+        "....2222....22222...",
+        "....2222.....222....",
+        "....2222.....22.....",
+        "...................."
+      ],
+      "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v009_tetris52",
+      "dof_state": {
+        "protected_channel_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_crack_channel"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.5297457121625103,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 6,
+          "region": "left_flank_lobe",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_crack_channel",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 7,
+          "region": "right_flank_lobe",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.24813895781637718,
+        "energy_balance_effective_75nm": 0.5137222021165208,
+        "instability_penalty": 0.11428571428571428,
+        "largest_snap_nm": 8.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.1220686803838433,
+        "score": 0.5297457121625103,
+        "stable_crack_growth": 0.6571428571428571,
+        "total_crack_surface": 0.8779956427015293,
+        "work_to_target_extension": 0.0971838893419918
+      },
+      "source_variant_index": 9,
+      "status": "ok",
+      "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v009"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        ".............22.....",
+        "...22222....222.2...",
+        "...2.222....22222...",
+        "...22222....22222...",
+        "...22222....22222...",
+        ".....22.....2222....",
+        ".....222....222.....",
+        "...................."
+      ],
+      "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v000_tetris52",
+      "dof_state": {
+        "protected_channel_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_crack_channel"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.5158482376994933,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 6,
+          "region": "left_flank_lobe",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_crack_channel",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 7,
+          "region": "right_flank_lobe",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3289473684210526,
+        "energy_balance_effective_75nm": 0.45576899114813946,
+        "instability_penalty": 0.17142857142857143,
+        "largest_snap_nm": 12.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.5557019334153472,
+        "score": 0.5158482376994933,
+        "stable_crack_growth": 0.6789915966386555,
+        "total_crack_surface": 0.6623093681917221,
+        "work_to_target_extension": 0.09519841422072489
+      },
+      "source_variant_index": 0,
+      "status": "ok",
+      "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v000"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".....22.............",
+        "....222.....22222...",
+        "...22222....22222...",
+        "...22222....22222...",
+        "...22222....22222...",
+        ".....222....2222....",
+        "......2.....2222....",
+        "...................."
+      ],
+      "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v008_tetris52",
+      "dof_state": {
+        "protected_channel_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_crack_channel"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.5146269987099782,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 6,
+          "region": "left_flank_lobe",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_crack_channel",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 7,
+          "region": "right_flank_lobe",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.31645569620253167,
+        "energy_balance_effective_75nm": 0.43190749697094444,
+        "instability_penalty": 0.13809523809571433,
+        "largest_snap_nm": 9.666666666700003,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.47859607318500036,
+        "score": 0.5146269987099782,
+        "stable_crack_growth": 0.7166666666664285,
+        "total_crack_surface": 0.6884531590413984,
+        "work_to_target_extension": 0.08710841587512527
+      },
+      "source_variant_index": 8,
+      "status": "ok",
+      "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v008"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "............2222....",
+        "....2222....222.2...",
+        "...2222....222222...",
+        "...22222...222222...",
+        "...22222....2222....",
+        "...2..22.....222....",
+        ".....222......2.....",
+        "...................."
+      ],
+      "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v015_tetris52",
+      "dof_state": {
+        "protected_channel_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_crack_channel"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.5122094987844291,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 6,
+          "region": "left_flank_lobe",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_crack_channel",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 7,
+          "region": "right_flank_lobe",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2932551319648094,
+        "energy_balance_effective_75nm": 0.4789100828460445,
+        "instability_penalty": 0.1,
+        "largest_snap_nm": 7.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.32468281596755044,
+        "score": 0.5122094987844291,
+        "stable_crack_growth": 0.6772727272727272,
+        "total_crack_surface": 0.7429193899782162,
+        "work_to_target_extension": 0.09255782556834743
+      },
+      "source_variant_index": 15,
+      "status": "ok",
+      "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v015"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".............2222...",
+        "....2222....2222....",
+        "...22222....2222....",
+        "...22222....2222....",
+        "...22222....2222....",
+        "...2222....222222...",
+        "......2.....22......",
+        "...................."
+      ],
+      "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v007_tetris52",
+      "dof_state": {
+        "protected_channel_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_crack_channel"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.49890655957115104,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 6,
+          "region": "left_flank_lobe",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_crack_channel",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 7,
+          "region": "right_flank_lobe",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3367003367003367,
+        "energy_balance_effective_75nm": 0.429765728018965,
+        "instability_penalty": 0.3047619047614286,
+        "largest_snap_nm": 21.333333333300004,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.6104079236956998,
+        "score": 0.49890655957115104,
+        "stable_crack_growth": 0.6123249299722269,
+        "total_crack_surface": 0.6470588235294117,
+        "work_to_target_extension": 0.09106054083819187
+      },
+      "source_variant_index": 7,
+      "status": "ok",
+      "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v007"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        ".............22.....",
+        "....2222...2222.....",
+        "...22222...22222....",
+        "...22222...22222....",
+        "...22222...22222....",
+        ".....222...22222....",
+        ".....22.....22......",
+        "...................."
+      ],
+      "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v011_tetris52",
+      "dof_state": {
+        "protected_channel_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_crack_channel"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.49381147754817667,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 6,
+          "region": "left_flank_lobe",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_crack_channel",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 7,
+          "region": "right_flank_lobe",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2583979328165375,
+        "energy_balance_effective_75nm": 0.47207439145825614,
+        "instability_penalty": 0.1,
+        "largest_snap_nm": 7.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 5.494085144664938e-10,
+        "score": 0.49381147754817667,
+        "stable_crack_growth": 0.7277777777777779,
+        "total_crack_surface": 0.8431372549019636,
+        "work_to_target_extension": 0.07801564941426506
+      },
+      "source_variant_index": 11,
+      "status": "ok",
+      "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v011"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        ".....2......2222....",
+        "...2.222....2222....",
+        "...22222....2222....",
+        "...22222....2222....",
+        "...22222....2222....",
+        "....2222....2222....",
+        "............2222....",
+        "...................."
+      ],
+      "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v005_tetris52",
+      "dof_state": {
+        "protected_channel_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_crack_channel"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.48351441416180035,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 6,
+          "region": "left_flank_lobe",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_crack_channel",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 7,
+          "region": "right_flank_lobe",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2777777777777778,
+        "energy_balance_effective_75nm": 0.498529739396648,
+        "instability_penalty": 0.19523809523857147,
+        "largest_snap_nm": 13.666666666700003,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 1.921076530323551e-10,
+        "score": 0.48351441416180035,
+        "stable_crack_growth": 0.684199134198896,
+        "total_crack_surface": 0.7843137254901974,
+        "work_to_target_extension": 0.0857843209992353
+      },
+      "source_variant_index": 5,
+      "status": "ok",
+      "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v005"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "..............2.....",
+        "....2222...2.222....",
+        "....2222...22222....",
+        "...22222...222222...",
+        "...22222...222222...",
+        "....2222...2222.....",
+        ".....22.....22......",
+        "...................."
+      ],
+      "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v001_tetris52",
+      "dof_state": {
+        "protected_channel_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_crack_channel"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.4801970891851674,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 6,
+          "region": "left_flank_lobe",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_crack_channel",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 7,
+          "region": "right_flank_lobe",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.30303030303030304,
+        "energy_balance_effective_75nm": 0.4550535720908256,
+        "instability_penalty": 0.1,
+        "largest_snap_nm": 7.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 5.361401581170629e-10,
+        "score": 0.4801970891851674,
+        "stable_crack_growth": 0.7357142857142858,
+        "total_crack_surface": 0.8387799564270182,
+        "work_to_target_extension": 0.07332764747090403
+      },
+      "source_variant_index": 1,
+      "status": "ok",
+      "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v001"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".............222....",
+        "....222.....222.....",
+        "...22222....2222....",
+        "...22222...222222...",
+        "....2222....22222...",
+        ".....222.....222....",
+        "....2222....2222....",
+        "...................."
+      ],
+      "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v016_tetris52",
+      "dof_state": {
+        "protected_channel_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_crack_channel"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.4684089634854267,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 6,
+          "region": "left_flank_lobe",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_crack_channel",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 7,
+          "region": "right_flank_lobe",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3831417624521073,
+        "energy_balance_effective_75nm": 0.5013165875111115,
+        "instability_penalty": 0.1809523809528571,
+        "largest_snap_nm": 12.666666666699996,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.25970616788173767,
+        "score": 0.4684089634854267,
+        "stable_crack_growth": 0.6742296918765127,
+        "total_crack_surface": 0.5686274509803898,
+        "work_to_target_extension": 0.09945886865029911
+      },
+      "source_variant_index": 16,
+      "status": "ok",
+      "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v016"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "...2.22.....2222....",
+        "...22222...22222....",
+        "...2222....22222....",
+        "....2222...22222....",
+        "...22222...22222....",
+        "....222.....2222....",
+        "...................."
+      ],
+      "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v003_tetris52",
+      "dof_state": {
+        "protected_channel_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_crack_channel"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.4660550215552662,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 6,
+          "region": "left_flank_lobe",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_crack_channel",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 7,
+          "region": "right_flank_lobe",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.37174721189591076,
+        "energy_balance_effective_75nm": 0.36233619123118377,
+        "instability_penalty": 0.15714285714285714,
+        "largest_snap_nm": 11.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.539015738619196,
+        "score": 0.4660550215552662,
+        "stable_crack_growth": 0.6992063492063492,
+        "total_crack_surface": 0.5860566448801757,
+        "work_to_target_extension": 0.07235673045368894
+      },
+      "source_variant_index": 3,
+      "status": "ok",
+      "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v003"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "...2222......22.....",
+        "....222....2.222....",
+        "...22222...22222....",
+        "....2222...222222...",
+        "....2222...222222...",
+        "....2222....22222...",
+        "....................",
+        "...................."
+      ],
+      "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v019_tetris52",
+      "dof_state": {
+        "protected_channel_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_crack_channel"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.46262264906092787,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 6,
+          "region": "left_flank_lobe",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_crack_channel",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 7,
+          "region": "right_flank_lobe",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3703703703703704,
+        "energy_balance_effective_75nm": 0.3683494979790748,
+        "instability_penalty": 0.12857142857142856,
+        "largest_snap_nm": 9.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.4679983608838579,
+        "score": 0.46262264906092787,
+        "stable_crack_growth": 0.7214285714285714,
+        "total_crack_surface": 0.588235294117651,
+        "work_to_target_extension": 0.07116459582369211
+      },
+      "source_variant_index": 19,
+      "status": "ok",
+      "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v019"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        ".....222............",
+        "....2222...22222....",
+        "...22222...22222....",
+        "....2222...22222....",
+        "....222....22222....",
+        ".....222.....2222...",
+        ".....22.....2222....",
+        "...................."
+      ],
+      "design_id": "dual_flank_protected_channel_v003_constructibility_repair_v013_tetris52",
+      "dof_state": {
+        "protected_channel_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_crack_channel"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.45794897338290547,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 6,
+          "region": "left_flank_lobe",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_crack_channel",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 7,
+          "region": "right_flank_lobe",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.34843205574912894,
+        "energy_balance_effective_75nm": 0.4118597663984609,
+        "instability_penalty": 0.08571428571428572,
+        "largest_snap_nm": 6.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.25503400222930855,
+        "score": 0.45794897338290547,
+        "stable_crack_growth": 0.734920634920635,
+        "total_crack_surface": 0.6252723311546864,
+        "work_to_target_extension": 0.07564202968845964
+      },
+      "source_variant_index": 13,
+      "status": "ok",
+      "variant_id": "dual_flank_protected_channel_v003_constructibility_repair_v013"
+    }
+  ],
+  "protocol": "tetris52_paper_v2_cycle_observation_state_v1",
+  "purpose": "Cumulative within-cycle observation record. It may inform later reflections and next-cycle memory, but it does not authorize geometry redesign inside the current cycle.",
+  "role_boundary": {
+    "agent_design": "cycle_boundary_only",
+    "no_within_cycle_redesign": true,
+    "optimizer_action": "select_batches_inside_fixed_compiled_subspace",
+    "reflection_action": "record_and_interpret_evidence_only"
+  },
+  "suspect_or_harmful_features": [
+    "worst-case instability_penalty=0.1714",
+    "worst-case edge_artifact_score=0.3968"
+  ],
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  }
+}

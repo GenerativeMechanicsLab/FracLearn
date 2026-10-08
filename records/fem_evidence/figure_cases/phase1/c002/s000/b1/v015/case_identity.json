@@ -1,0 +1,45 @@
+{
+  "campaign": "c002",
+  "checks": {
+    "compiled_variant_id_matches_request": true,
+    "crack_edges_include_node_and_element_ids": true,
+    "deleted_elements_include_three_node_ids": true,
+    "derived_final_extension_matches_result": true,
+    "derived_peak_force_matches_result": true,
+    "episode_design_matches_selected_variant": true,
+    "feedback_machine_batch_is_b1": true,
+    "feedback_variant_index_matches_request": true,
+    "requested_design_id_matches_feedback": true,
+    "selected_variant_design_matches_feedback": true,
+    "tetromino_membership_valid": true
+  },
+  "comparison_role": "functional_bypass_off_path_hook",
+  "cycle": "s000",
+  "data_counts": {
+    "crack_surface_edge_count": 365,
+    "deleted_element_count": 301,
+    "final_connected_crack_extension_nm": 29.833333333299997,
+    "history_row_count": 64,
+    "peak_total_boundary_reaction_eV_per_angstrom": 2913252.86964871
+  },
+  "design_id": "terminal_right_hook_process_zone_v015_tetris52",
+  "human_batch_number": 2,
+  "large_archived_files_not_copied": [
+    "candidate_nodes.dump",
+    "candidate_elements.dump",
+    "candidate_status.dump",
+    "damage_points.csv",
+    "solver logs and adaptive solver stdout"
+  ],
+  "machine_batch_id": "b1",
+  "missing_requested_data": [],
+  "phase": "phase1",
+  "protocol": "figure4_archived_case_identity_v1",
+  "source_paths": {
+    "compiled_variants": "backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c002_s000/round_000/compiled_variants.json",
+    "episode": "fem_backend_episodes/tetris52_paper_v2_learning_contract_gpt54_v2_c002_s000_fem_b1_r000_terminal_right_hook_process_zone_v015_tetris52",
+    "feedback": "backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c002_s000_fem_b1/round_000/tetris_fem_feedback.json",
+    "selected_variants": "backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c002_s000_fem_b1/round_000/selected_variants.json"
+  },
+  "source_variant_index": 15
+}

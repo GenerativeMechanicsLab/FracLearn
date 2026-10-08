@@ -1,0 +1,1182 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "agent",
+  "batch_best_scores": [
+    0.5096363694648006,
+    0.504494114609825,
+    0.5253317488211454
+  ],
+  "batch_records": [
+    {
+      "batch_id": "b0",
+      "best_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          ".....22.22..........",
+          "....2222222.........",
+          ".....2222222........",
+          "....22222222..2.....",
+          "......222222222.....",
+          ".......2..222222....",
+          "...........22222....",
+          "............2222...."
+        ],
+        "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v011_tetris52",
+        "dof_state": {
+          "ladder_zone_density_and_chain_width": {
+            "parameter": "density_bias",
+            "region_names": [
+              "left_entry_ladder_zone"
+            ],
+            "value": 1
+          },
+          "ladder_zone_x_recentering_control_vs_centered": {
+            "parameter": "x_shift",
+            "region_names": [
+              "left_entry_ladder_zone"
+            ],
+            "value": 1
+          }
+        },
+        "objective_value": 0.5096363694648006,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "left_entry_ladder_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.26595744680851063,
+          "energy_balance_effective_75nm": 0.5131511646652154,
+          "instability_penalty": 0.2095238095242857,
+          "largest_snap_nm": 14.6666666667,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.05087933146055281,
+          "score": 0.5096363694648006,
+          "stable_crack_growth": 0.6730158730156349,
+          "total_crack_surface": 0.8191721132897641,
+          "work_to_target_extension": 0.09629810195926757
+        },
+        "source_variant_index": 11,
+        "status": "ok",
+        "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v011"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c003_s002_fem_b0/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "....2222............",
+          "....22222...........",
+          "....22222222........",
+          ".......2222222......",
+          ".......22222222.....",
+          "........22222222....",
+          "..........222222....",
+          "..........222222...."
+        ],
+        "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v001_tetris52",
+        "dof_state": {
+          "ladder_zone_density_and_chain_width": {
+            "parameter": "density_bias",
+            "region_names": [
+              "left_entry_ladder_zone"
+            ],
+            "value": -1
+          },
+          "ladder_zone_x_recentering_control_vs_centered": {
+            "parameter": "x_shift",
+            "region_names": [
+              "left_entry_ladder_zone"
+            ],
+            "value": 1
+          }
+        },
+        "objective_value": 0.43482467559187227,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "left_entry_ladder_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.36764705882352944,
+          "energy_balance_effective_75nm": 0.4725401395012296,
+          "instability_penalty": 0.1333333333328571,
+          "largest_snap_nm": 9.333333333299997,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 6.240611689346672e-10,
+          "score": 0.43482467559187227,
+          "stable_crack_growth": 0.7264367816094335,
+          "total_crack_surface": 0.5925925925925927,
+          "work_to_target_extension": 0.08283587256297179
+        },
+        "source_variant_index": 1,
+        "status": "ok",
+        "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v001"
+      }
+    },
+    {
+      "batch_id": "b1",
+      "best_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "...2222.............",
+          "...222222...........",
+          "...2.222222.........",
+          "...222222222........",
+          "......2222222.2.....",
+          ".......22222222.....",
+          "........2222222.....",
+          "............222....."
+        ],
+        "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v018_tetris52",
+        "dof_state": {
+          "ladder_zone_density_and_chain_width": {
+            "parameter": "density_bias",
+            "region_names": [
+              "left_entry_ladder_zone"
+            ],
+            "value": -1
+          },
+          "ladder_zone_x_recentering_control_vs_centered": {
+            "parameter": "x_shift",
+            "region_names": [
+              "left_entry_ladder_zone"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.504494114609825,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "left_entry_ladder_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3968253968253968,
+          "energy_balance_effective_75nm": 0.5037386293637068,
+          "instability_penalty": 0.20952380952428576,
+          "largest_snap_nm": 14.666666666700003,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.18875774804977705,
+          "score": 0.504494114609825,
+          "stable_crack_growth": 0.5619047619045238,
+          "total_crack_surface": 0.932461873638347,
+          "work_to_target_extension": 0.09625041260847364
+        },
+        "source_variant_index": 18,
+        "status": "ok",
+        "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v018"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c003_s002_fem_b1/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "....222.22..........",
+          "....222222..........",
+          "....22222222........",
+          "....2.2222222.......",
+          "......222222222.....",
+          "..........222222....",
+          "...........22222....",
+          "...........22222...."
+        ],
+        "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v017_tetris52",
+        "dof_state": {
+          "ladder_zone_density_and_chain_width": {
+            "parameter": "density_bias",
+            "region_names": [
+              "left_entry_ladder_zone"
+            ],
+            "value": 1
+          },
+          "ladder_zone_x_recentering_control_vs_centered": {
+            "parameter": "x_shift",
+            "region_names": [
+              "left_entry_ladder_zone"
+            ],
+            "value": 1
+          }
+        },
+        "objective_value": 0.44060032861251486,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "left_entry_ladder_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.34843205574912894,
+          "energy_balance_effective_75nm": 0.4306492013066506,
+          "instability_penalty": 0.19047619047571435,
+          "largest_snap_nm": 13.333333333300004,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.07012326434848339,
+          "score": 0.44060032861251486,
+          "stable_crack_growth": 0.7112135176653687,
+          "total_crack_surface": 0.6252723311546855,
+          "work_to_target_extension": 0.07442683105571975
+        },
+        "source_variant_index": 17,
+        "status": "ok",
+        "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v017"
+      }
+    },
+    {
+      "batch_id": "b2",
+      "best_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          "...22222............",
+          "...2222222..........",
+          "....222222..........",
+          "....22222222........",
+          "......2222222.2.....",
+          ".......22222222.....",
+          "........2222222.....",
+          "............222....."
+        ],
+        "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v016_tetris52",
+        "dof_state": {
+          "ladder_zone_density_and_chain_width": {
+            "parameter": "density_bias",
+            "region_names": [
+              "left_entry_ladder_zone"
+            ],
+            "value": 1
+          },
+          "ladder_zone_x_recentering_control_vs_centered": {
+            "parameter": "x_shift",
+            "region_names": [
+              "left_entry_ladder_zone"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.5253317488211454,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "left_entry_ladder_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.24937655860349128,
+          "energy_balance_effective_75nm": 0.5287939325089718,
+          "instability_penalty": 0.20952380952428576,
+          "largest_snap_nm": 14.666666666700003,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.03702410560057289,
+          "score": 0.5253317488211454,
+          "stable_crack_growth": 0.6809523809521428,
+          "total_crack_surface": 0.873638344226582,
+          "work_to_target_extension": 0.10064288574382178
+        },
+        "source_variant_index": 16,
+        "status": "ok",
+        "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v016"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c003_s002_fem_b2/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          "....22222...........",
+          "...2222222..........",
+          "...2222222..........",
+          "...222222222........",
+          "......222222222.....",
+          ".........222222.....",
+          ".........222222.....",
+          "..........222......."
+        ],
+        "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v006_tetris52",
+        "dof_state": {
+          "ladder_zone_density_and_chain_width": {
+            "parameter": "density_bias",
+            "region_names": [
+              "left_entry_ladder_zone"
+            ],
+            "value": -1
+          },
+          "ladder_zone_x_recentering_control_vs_centered": {
+            "parameter": "x_shift",
+            "region_names": [
+              "left_entry_ladder_zone"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.41463376337861757,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "left_entry_ladder_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3816793893129771,
+          "energy_balance_effective_75nm": 0.44413491003932615,
+          "instability_penalty": 0.14285714285714285,
+          "largest_snap_nm": 10.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 3.018007025322686e-10,
+          "score": 0.41463376337861757,
+          "stable_crack_growth": 0.7180451127819549,
+          "total_crack_surface": 0.5708061002178654,
+          "work_to_target_extension": 0.07537081166346937
+        },
+        "source_variant_index": 6,
+        "status": "ok",
+        "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v006"
+      }
+    }
+  ],
+  "can_feed_agent": true,
+  "confirmed_useful_features": [
+    "champion keeps phase2_cluster_count=1",
+    "champion edge_artifact_score=0.2494",
+    "champion DOF ladder_zone_density_and_chain_width:density_bias=1",
+    "champion DOF ladder_zone_x_recentering_control_vs_centered:x_shift=0"
+  ],
+  "current_cycle_champion": {
+    "batch_id": "b2",
+    "design_ascii_preview": [
+      "....................",
+      "...22222............",
+      "...2222222..........",
+      "....222222..........",
+      "....22222222........",
+      "......2222222.2.....",
+      ".......22222222.....",
+      "........2222222.....",
+      "............222....."
+    ],
+    "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v016_tetris52",
+    "dof_state": {
+      "ladder_zone_density_and_chain_width": {
+        "parameter": "density_bias",
+        "region_names": [
+          "left_entry_ladder_zone"
+        ],
+        "value": 1
+      },
+      "ladder_zone_x_recentering_control_vs_centered": {
+        "parameter": "x_shift",
+        "region_names": [
+          "left_entry_ladder_zone"
+        ],
+        "value": 0
+      }
+    },
+    "objective_value": 0.5253317488211454,
+    "region_allocation": [
+      {
+        "canonical_pattern": "diagonal_chain",
+        "pattern": "diagonal_chain",
+        "placed_blocks": 13,
+        "region": "left_entry_ladder_zone",
+        "requested_blocks": 13
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.24937655860349128,
+      "energy_balance_effective_75nm": 0.5287939325089718,
+      "instability_penalty": 0.20952380952428576,
+      "largest_snap_nm": 14.666666666700003,
+      "phase2_cluster_count": 1,
+      "residual_load_capacity": 0.03702410560057289,
+      "score": 0.5253317488211454,
+      "stable_crack_growth": 0.6809523809521428,
+      "total_crack_surface": 0.873638344226582,
+      "work_to_target_extension": 0.10064288574382178
+    },
+    "source_variant_index": 16,
+    "status": "ok",
+    "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v016"
+  },
+  "current_cycle_worst_case": {
+    "batch_id": "b2",
+    "design_ascii_preview": [
+      "....................",
+      "....22222...........",
+      "...2222222..........",
+      "...2222222..........",
+      "...222222222........",
+      "......222222222.....",
+      ".........222222.....",
+      ".........222222.....",
+      "..........222......."
+    ],
+    "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v006_tetris52",
+    "dof_state": {
+      "ladder_zone_density_and_chain_width": {
+        "parameter": "density_bias",
+        "region_names": [
+          "left_entry_ladder_zone"
+        ],
+        "value": -1
+      },
+      "ladder_zone_x_recentering_control_vs_centered": {
+        "parameter": "x_shift",
+        "region_names": [
+          "left_entry_ladder_zone"
+        ],
+        "value": 0
+      }
+    },
+    "objective_value": 0.41463376337861757,
+    "region_allocation": [
+      {
+        "canonical_pattern": "diagonal_chain",
+        "pattern": "diagonal_chain",
+        "placed_blocks": 13,
+        "region": "left_entry_ladder_zone",
+        "requested_blocks": 13
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.3816793893129771,
+      "energy_balance_effective_75nm": 0.44413491003932615,
+      "instability_penalty": 0.14285714285714285,
+      "largest_snap_nm": 10.0,
+      "phase2_cluster_count": 1,
+      "residual_load_capacity": 3.018007025322686e-10,
+      "score": 0.41463376337861757,
+      "stable_crack_growth": 0.7180451127819549,
+      "total_crack_surface": 0.5708061002178654,
+      "work_to_target_extension": 0.07537081166346937
+    },
+    "source_variant_index": 6,
+    "status": "ok",
+    "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v006"
+  },
+  "evaluated_representatives": [
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "...22222............",
+        "...2222222..........",
+        "....222222..........",
+        "....22222222........",
+        "......2222222.2.....",
+        ".......22222222.....",
+        "........2222222.....",
+        "............222....."
+      ],
+      "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v016_tetris52",
+      "dof_state": {
+        "ladder_zone_density_and_chain_width": {
+          "parameter": "density_bias",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 1
+        },
+        "ladder_zone_x_recentering_control_vs_centered": {
+          "parameter": "x_shift",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5253317488211454,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "left_entry_ladder_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.24937655860349128,
+        "energy_balance_effective_75nm": 0.5287939325089718,
+        "instability_penalty": 0.20952380952428576,
+        "largest_snap_nm": 14.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.03702410560057289,
+        "score": 0.5253317488211454,
+        "stable_crack_growth": 0.6809523809521428,
+        "total_crack_surface": 0.873638344226582,
+        "work_to_target_extension": 0.10064288574382178
+      },
+      "source_variant_index": 16,
+      "status": "ok",
+      "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v016"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        ".....22.22..........",
+        "....2222222.........",
+        ".....2222222........",
+        "....22222222..2.....",
+        "......222222222.....",
+        ".......2..222222....",
+        "...........22222....",
+        "............2222...."
+      ],
+      "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v011_tetris52",
+      "dof_state": {
+        "ladder_zone_density_and_chain_width": {
+          "parameter": "density_bias",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 1
+        },
+        "ladder_zone_x_recentering_control_vs_centered": {
+          "parameter": "x_shift",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.5096363694648006,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "left_entry_ladder_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.26595744680851063,
+        "energy_balance_effective_75nm": 0.5131511646652154,
+        "instability_penalty": 0.2095238095242857,
+        "largest_snap_nm": 14.6666666667,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.05087933146055281,
+        "score": 0.5096363694648006,
+        "stable_crack_growth": 0.6730158730156349,
+        "total_crack_surface": 0.8191721132897641,
+        "work_to_target_extension": 0.09629810195926757
+      },
+      "source_variant_index": 11,
+      "status": "ok",
+      "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v011"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "...2222.............",
+        "...222222...........",
+        "...2.222222.........",
+        "...222222222........",
+        "......2222222.2.....",
+        ".......22222222.....",
+        "........2222222.....",
+        "............222....."
+      ],
+      "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v018_tetris52",
+      "dof_state": {
+        "ladder_zone_density_and_chain_width": {
+          "parameter": "density_bias",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": -1
+        },
+        "ladder_zone_x_recentering_control_vs_centered": {
+          "parameter": "x_shift",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.504494114609825,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "left_entry_ladder_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3968253968253968,
+        "energy_balance_effective_75nm": 0.5037386293637068,
+        "instability_penalty": 0.20952380952428576,
+        "largest_snap_nm": 14.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.18875774804977705,
+        "score": 0.504494114609825,
+        "stable_crack_growth": 0.5619047619045238,
+        "total_crack_surface": 0.932461873638347,
+        "work_to_target_extension": 0.09625041260847364
+      },
+      "source_variant_index": 18,
+      "status": "ok",
+      "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v018"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        ".....222............",
+        "...2222222..........",
+        "...22222222.........",
+        "....22222222........",
+        ".......22222222.....",
+        "........2222222.....",
+        "........2222222.....",
+        ".........2222......."
+      ],
+      "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v000_tetris52",
+      "dof_state": {
+        "ladder_zone_density_and_chain_width": {
+          "parameter": "density_bias",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": -1
+        },
+        "ladder_zone_x_recentering_control_vs_centered": {
+          "parameter": "x_shift",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.4875164221246277,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "left_entry_ladder_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.411522633744856,
+        "energy_balance_effective_75nm": 0.550161603817107,
+        "instability_penalty": 0.17142857142857143,
+        "largest_snap_nm": 12.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.05881620095219108,
+        "score": 0.4875164221246277,
+        "stable_crack_growth": 0.692063492063492,
+        "total_crack_surface": 0.7145969498910721,
+        "work_to_target_extension": 0.11027262753082533
+      },
+      "source_variant_index": 0,
+      "status": "ok",
+      "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v000"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....22222...........",
+        "....2222222.........",
+        ".....2222222........",
+        ".....222222222......",
+        ".......2222222.2....",
+        "........22222222....",
+        "...........22222....",
+        ".............222...."
+      ],
+      "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v007_tetris52",
+      "dof_state": {
+        "ladder_zone_density_and_chain_width": {
+          "parameter": "density_bias",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": -1
+        },
+        "ladder_zone_x_recentering_control_vs_centered": {
+          "parameter": "x_shift",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.48200562098837313,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "left_entry_ladder_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.47961630695443647,
+        "energy_balance_effective_75nm": 0.44780855947334636,
+        "instability_penalty": 0.14285714285714285,
+        "largest_snap_nm": 10.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.313804850998357,
+        "score": 0.48200562098837313,
+        "stable_crack_growth": 0.6208791208791209,
+        "total_crack_surface": 0.7973856209150343,
+        "work_to_target_extension": 0.08516988523155448
+      },
+      "source_variant_index": 7,
+      "status": "ok",
+      "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v007"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "...222..............",
+        "...2222222..........",
+        "...222.222..........",
+        "....22222222........",
+        "......222222222.....",
+        ".....22.222222......",
+        ".........222222.....",
+        ".........22222......"
+      ],
+      "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v004_tetris52",
+      "dof_state": {
+        "ladder_zone_density_and_chain_width": {
+          "parameter": "density_bias",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 1
+        },
+        "ladder_zone_x_recentering_control_vs_centered": {
+          "parameter": "x_shift",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.4814500928447108,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "left_entry_ladder_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.33222591362126247,
+        "energy_balance_effective_75nm": 0.5158608199435785,
+        "instability_penalty": 0.18571428571428572,
+        "largest_snap_nm": 13.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.1394119468639626,
+        "score": 0.4814500928447108,
+        "stable_crack_growth": 0.7002463054187191,
+        "total_crack_surface": 0.6557734204793056,
+        "work_to_target_extension": 0.10165784157800928
+      },
+      "source_variant_index": 4,
+      "status": "ok",
+      "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v004"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".....2222...........",
+        "....2222222.........",
+        ".....22222222.......",
+        ".....22222222.......",
+        "........2222222.....",
+        "........22222222....",
+        ".........2.22222....",
+        "............2222...."
+      ],
+      "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v005_tetris52",
+      "dof_state": {
+        "ladder_zone_density_and_chain_width": {
+          "parameter": "density_bias",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 1
+        },
+        "ladder_zone_x_recentering_control_vs_centered": {
+          "parameter": "x_shift",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.4799308783988723,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "left_entry_ladder_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.5270092226613966,
+        "energy_balance_effective_75nm": 0.44005842301315445,
+        "instability_penalty": 0.10952380952428575,
+        "largest_snap_nm": 7.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.3786796896401501,
+        "score": 0.4799308783988723,
+        "stable_crack_growth": 0.6375457875455495,
+        "total_crack_surface": 0.7821350762527235,
+        "work_to_target_extension": 0.0851148879702375
+      },
+      "source_variant_index": 5,
+      "status": "ok",
+      "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v005"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....222222..........",
+        "....222222..........",
+        "....222222.22.......",
+        ".....22222222.......",
+        "......2222222..2....",
+        "........222222.2....",
+        "...........22222....",
+        "............2222...."
+      ],
+      "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v009_tetris52",
+      "dof_state": {
+        "ladder_zone_density_and_chain_width": {
+          "parameter": "density_bias",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 0
+        },
+        "ladder_zone_x_recentering_control_vs_centered": {
+          "parameter": "x_shift",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.4619196921695983,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "left_entry_ladder_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.36101083032490977,
+        "energy_balance_effective_75nm": 0.5344271191007457,
+        "instability_penalty": 0.16190476190428577,
+        "largest_snap_nm": 11.333333333300004,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.09082458347831293,
+        "score": 0.4619196921695983,
+        "stable_crack_growth": 0.7085213032583835,
+        "total_crack_surface": 0.6034858387799596,
+        "work_to_target_extension": 0.10584584911550689
+      },
+      "source_variant_index": 9,
+      "status": "ok",
+      "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v009"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....2222............",
+        "....222222..........",
+        "....22222222........",
+        ".....2222222........",
+        "......2.222222......",
+        "........22222222....",
+        "..........222222....",
+        "..........222222...."
+      ],
+      "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v015_tetris52",
+      "dof_state": {
+        "ladder_zone_density_and_chain_width": {
+          "parameter": "density_bias",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 0
+        },
+        "ladder_zone_x_recentering_control_vs_centered": {
+          "parameter": "x_shift",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.456412074267044,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "left_entry_ladder_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3472222222222222,
+        "energy_balance_effective_75nm": 0.4274885958756703,
+        "instability_penalty": 0.1333333333328571,
+        "largest_snap_nm": 9.333333333299997,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.1353017604213969,
+        "score": 0.456412074267044,
+        "stable_crack_growth": 0.7299435028250969,
+        "total_crack_surface": 0.6274509803921565,
+        "work_to_target_extension": 0.07559508052329716
+      },
+      "source_variant_index": 15,
+      "status": "ok",
+      "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v015"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "...222..............",
+        "...2222.2...........",
+        "...22222222.........",
+        "....222222.22.......",
+        ".....2.2222222......",
+        ".......22222222.....",
+        "........2222222.....",
+        "..........22222....."
+      ],
+      "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v010_tetris52",
+      "dof_state": {
+        "ladder_zone_density_and_chain_width": {
+          "parameter": "density_bias",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 1
+        },
+        "ladder_zone_x_recentering_control_vs_centered": {
+          "parameter": "x_shift",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.45450546308086337,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "left_entry_ladder_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.5952380952380952,
+        "energy_balance_effective_75nm": 0.5188213228646728,
+        "instability_penalty": 0.14285714285714285,
+        "largest_snap_nm": 10.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.038252095970711705,
+        "score": 0.45450546308086337,
+        "stable_crack_growth": 0.564935064935065,
+        "total_crack_surface": 0.9433551198257081,
+        "work_to_target_extension": 0.0971072587794777
+      },
+      "source_variant_index": 10,
+      "status": "ok",
+      "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v010"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....2222............",
+        "....2222222.........",
+        "....22222222........",
+        "......222222........",
+        "......222222222.....",
+        ".......2222222......",
+        ".........2222222....",
+        "..........2..222...."
+      ],
+      "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v003_tetris52",
+      "dof_state": {
+        "ladder_zone_density_and_chain_width": {
+          "parameter": "density_bias",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 0
+        },
+        "ladder_zone_x_recentering_control_vs_centered": {
+          "parameter": "x_shift",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.4527650808322984,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "left_entry_ladder_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.6265664160401002,
+        "energy_balance_effective_75nm": 0.4565018656779683,
+        "instability_penalty": 0.07142857142857138,
+        "largest_snap_nm": 4.9999999999999964,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.35365467397094863,
+        "score": 0.4527650808322984,
+        "stable_crack_growth": 0.6642857142857144,
+        "total_crack_surface": 0.718954248366015,
+        "work_to_target_extension": 0.08793374447572212
+      },
+      "source_variant_index": 3,
+      "status": "ok",
+      "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v003"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....222.............",
+        "....2222222.........",
+        "....222222222.......",
+        "....2.22222222......",
+        "......2222222.......",
+        ".........2222222....",
+        ".........2222222....",
+        "............2.22...."
+      ],
+      "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v013_tetris52",
+      "dof_state": {
+        "ladder_zone_density_and_chain_width": {
+          "parameter": "density_bias",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": -1
+        },
+        "ladder_zone_x_recentering_control_vs_centered": {
+          "parameter": "x_shift",
+          "region_names": [
+            "left_entry_ladder_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.4483781206811461,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "left_entry_ladder_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.7220216606498195,
+        "energy_balance_effective_75nm": 0.4455803232446921,
+        "instability_penalty": 0.19523809523857147,
+        "largest_snap_nm": 13.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.3751526617928333,
+        "score": 0.4483781206811461,
+        "stable_crack_growth": 0.5946886446884065,
+        "total_crack_surface": 0.8605664488017456,
+        "work_to_target_extension": 0.08708239752159275
+      },
+      "source_variant_index": 13,
+      "status": "ok",
+      "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v013"
+    }
+  ],
+  "protocol": "tetris52_paper_v2_cycle_observation_state_v1",
+  "purpose": "Cumulative within-cycle observation record. It may inform later reflections and next-cycle memory, but it does not authorize geometry redesign inside the current cycle.",
+  "role_boundary": {
+    "agent_design": "cycle_boundary_only",
+    "no_within_cycle_redesign": true,
+    "optimizer_action": "select_batches_inside_fixed_compiled_subspace",
+    "reflection_action": "record_and_interpret_evidence_only"
+  },
+  "suspect_or_harmful_features": [
+    "worst-case instability_penalty=0.1429",
+    "worst-case edge_artifact_score=0.3817"
+  ],
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  }
+}

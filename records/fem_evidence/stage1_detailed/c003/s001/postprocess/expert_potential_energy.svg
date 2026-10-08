@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="34" text-anchor="middle" font-size="22" font-family="Arial">Expert: Potential Energy</text>
+<line x1="105" y1="472" x2="870" y2="472" stroke="black"/>
+<line x1="105" y1="60" x2="105" y2="472" stroke="black"/>
+<line x1="105.000" y1="60" x2="105.000" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="105.000" y1="472" x2="105.000" y2="478" stroke="black"/>
+<text x="105.000" y="495" text-anchor="middle" font-size="12" font-family="Arial">0.000</text>
+<line x1="296.250" y1="60" x2="296.250" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="296.250" y1="472" x2="296.250" y2="478" stroke="black"/>
+<text x="296.250" y="495" text-anchor="middle" font-size="12" font-family="Arial">15.5</text>
+<line x1="487.500" y1="60" x2="487.500" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="487.500" y1="472" x2="487.500" y2="478" stroke="black"/>
+<text x="487.500" y="495" text-anchor="middle" font-size="12" font-family="Arial">31.0</text>
+<line x1="678.750" y1="60" x2="678.750" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="678.750" y1="472" x2="678.750" y2="478" stroke="black"/>
+<text x="678.750" y="495" text-anchor="middle" font-size="12" font-family="Arial">46.5</text>
+<line x1="870.000" y1="60" x2="870.000" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="870.000" y1="472" x2="870.000" y2="478" stroke="black"/>
+<text x="870.000" y="495" text-anchor="middle" font-size="12" font-family="Arial">62.0</text>
+<line x1="105" y1="472.000" x2="870" y2="472.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="472.000" x2="105" y2="472.000" stroke="black"/>
+<text x="95" y="476.000" text-anchor="end" font-size="12" font-family="Arial">-1.24</text>
+<line x1="105" y1="369.000" x2="870" y2="369.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="369.000" x2="105" y2="369.000" stroke="black"/>
+<text x="95" y="373.000" text-anchor="end" font-size="12" font-family="Arial">-0.913</text>
+<line x1="105" y1="266.000" x2="870" y2="266.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="266.000" x2="105" y2="266.000" stroke="black"/>
+<text x="95" y="270.000" text-anchor="end" font-size="12" font-family="Arial">-0.585</text>
+<line x1="105" y1="163.000" x2="870" y2="163.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="163.000" x2="105" y2="163.000" stroke="black"/>
+<text x="95" y="167.000" text-anchor="end" font-size="12" font-family="Arial">-0.257</text>
+<line x1="105" y1="60.000" x2="870" y2="60.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="60.000" x2="105" y2="60.000" stroke="black"/>
+<text x="95" y="64.000" text-anchor="end" font-size="12" font-family="Arial">0.070</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.4" points="105.000,82.072 117.339,82.071 129.677,82.072 142.016,82.074 154.355,82.073 166.694,82.074 179.032,82.077 191.371,82.083 203.710,82.091 216.048,82.092 228.387,82.116 240.726,82.128 253.065,82.158 265.403,82.212 277.742,82.273 290.081,95.342 302.419,107.472 314.758,108.995 327.097,109.076 339.435,116.180 351.774,116.404 364.113,124.515 376.452,127.337 388.790,139.947 401.129,142.513 413.468,146.349 425.806,148.591 438.145,150.876 450.484,192.091 462.823,195.629 475.161,312.948 487.500,317.351 499.839,331.561 512.177,335.981 524.516,343.468 536.855,352.175 549.194,352.729 561.532,360.837 573.871,365.066 586.210,368.465 598.548,375.831 610.887,382.692 623.226,387.473 635.565,390.302 647.903,393.555 660.242,399.652 672.581,399.806 684.919,407.209 697.258,416.970 709.597,422.047 721.935,426.824 734.274,433.312 746.613,440.292 758.952,445.594 771.290,448.047 783.629,448.046 795.968,448.087 808.306,448.085 820.645,448.163 832.984,448.773 845.323,448.877 857.661,449.866 870.000,449.929"/>
+<text x="450.0" y="536" text-anchor="middle" font-size="16" font-family="Arial">accepted load index</text>
+<g transform="translate(26 280.0) rotate(-90)"><text text-anchor="middle" font-size="16" font-family="Arial">potential energy [pJ]</text></g>
+<line x1="119" y1="78" x2="145" y2="78" stroke="#dc2626" stroke-width="3"/>
+<text x="153" y="83" font-size="13" font-family="Arial">potential energy</text>
+</svg>

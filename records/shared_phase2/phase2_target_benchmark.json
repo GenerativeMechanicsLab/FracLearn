@@ -1,0 +1,48 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-17T18:39:32.031025+00:00",
+  "current_phase2_champion": {},
+  "phase1_best_full_score": {
+    "campaign_id": "c002",
+    "cycle_id": "s001",
+    "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_v005_tetris52",
+    "score": 0.5916454931981011,
+    "source_cycle_summary": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/campaigns/c002/cycles/s001/cycle_summary.json"
+  },
+  "phase2_champion_context_included": false,
+  "progress": {
+    "beats_phase1_benchmark": false,
+    "phase2_best_score": null,
+    "phase2_has_champion": false,
+    "score_gap_to_phase1_benchmark": null
+  },
+  "protocol": "tetris52_paper_v2_phase2_target_benchmark_v1",
+  "scanned_phase1_cycle_count": 18,
+  "secondary_fracture_policy": "Daughter/off-path/branched fracture is allowed as fracture-pattern evidence. Only hard boundary/support/rule events force repair pressure.",
+  "source_campaigns": [
+    "c000",
+    "c001",
+    "c002",
+    "c003",
+    "c004",
+    "c005"
+  ],
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  },
+  "target_rule": "Beat the best full-score result from Phase-1 first, then keep improving the Phase-2 champion."
+}

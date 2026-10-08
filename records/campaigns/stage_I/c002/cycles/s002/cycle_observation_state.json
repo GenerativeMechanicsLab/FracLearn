@@ -1,0 +1,1182 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "agent",
+  "batch_best_scores": [
+    0.552421933902962,
+    0.5901576730411454,
+    0.5305531896200957
+  ],
+  "batch_records": [
+    {
+      "batch_id": "b0",
+      "best_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "........222222......",
+          "........2222222.....",
+          ".........222222.....",
+          ".........222222222..",
+          "..........222222222.",
+          "............22.22222",
+          "...............22222",
+          ".................222"
+        ],
+        "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v015_tetris52",
+        "dof_state": {
+          "hook_zone_density_tuning": {
+            "parameter": "density_bias",
+            "region_names": [
+              "right_terminal_hook_zone"
+            ],
+            "value": 1
+          },
+          "hook_zone_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "right_terminal_hook_zone"
+            ],
+            "value": 1
+          }
+        },
+        "objective_value": 0.552421933902962,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "right_terminal_hook_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.0,
+          "energy_balance_effective_75nm": 0.3784049633222069,
+          "instability_penalty": 0.19047619047571435,
+          "largest_snap_nm": 13.333333333300004,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.41558728120295446,
+          "score": 0.552421933902962,
+          "stable_crack_growth": 0.669467787115084,
+          "total_crack_surface": 0.7559912854030583,
+          "work_to_target_extension": 0.06917036477451967
+        },
+        "source_variant_index": 15,
+        "status": "ok",
+        "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v015"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c002_s002_fem_b0/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "........22....2.....",
+          "........2222222.....",
+          "........22222222....",
+          "........222222222...",
+          "..........222222222.",
+          "............222222..",
+          "............2.222222",
+          "................222."
+        ],
+        "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v013_tetris52",
+        "dof_state": {
+          "hook_zone_density_tuning": {
+            "parameter": "density_bias",
+            "region_names": [
+              "right_terminal_hook_zone"
+            ],
+            "value": -1
+          },
+          "hook_zone_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "right_terminal_hook_zone"
+            ],
+            "value": 1
+          }
+        },
+        "objective_value": 0.41384877212750676,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "right_terminal_hook_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3952569169960474,
+          "energy_balance_effective_75nm": 0.452616125017169,
+          "instability_penalty": 0.14285714285714296,
+          "largest_snap_nm": 10.000000000000007,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 2.452185118807495e-10,
+          "score": 0.41384877212750676,
+          "stable_crack_growth": 0.7251815980629539,
+          "total_crack_surface": 0.5511982570806094,
+          "work_to_target_extension": 0.07724836295757281
+        },
+        "source_variant_index": 13,
+        "status": "ok",
+        "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v013"
+      }
+    },
+    {
+      "batch_id": "b1",
+      "best_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          ".........2222.......",
+          "........22222.2.....",
+          "........22222222....",
+          ".........222222222..",
+          "...........2222222..",
+          "............22222222",
+          ".............2222222",
+          ".................222"
+        ],
+        "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v019_tetris52",
+        "dof_state": {
+          "hook_zone_density_tuning": {
+            "parameter": "density_bias",
+            "region_names": [
+              "right_terminal_hook_zone"
+            ],
+            "value": 1
+          },
+          "hook_zone_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "right_terminal_hook_zone"
+            ],
+            "value": 1
+          }
+        },
+        "objective_value": 0.5901576730411454,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "right_terminal_hook_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.0,
+          "energy_balance_effective_75nm": 0.40585903785258115,
+          "instability_penalty": 0.05714285714285714,
+          "largest_snap_nm": 4.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.4246193136712293,
+          "score": 0.5901576730411454,
+          "stable_crack_growth": 0.6987012987012987,
+          "total_crack_surface": 0.766884531590418,
+          "work_to_target_extension": 0.07854241616845097
+        },
+        "source_variant_index": 19,
+        "status": "ok",
+        "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v019"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c002_s002_fem_b1/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "........22222.......",
+          ".........2222.......",
+          ".........2222222....",
+          ".........22222222...",
+          "..........222222222.",
+          "............2222222.",
+          ".............2222222",
+          "...............22222"
+        ],
+        "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v007_tetris52",
+        "dof_state": {
+          "hook_zone_density_tuning": {
+            "parameter": "density_bias",
+            "region_names": [
+              "right_terminal_hook_zone"
+            ],
+            "value": 1
+          },
+          "hook_zone_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "right_terminal_hook_zone"
+            ],
+            "value": 1
+          }
+        },
+        "objective_value": 0.3934774184067636,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "right_terminal_hook_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 1.0,
+          "energy_balance_effective_75nm": 0.4288881984683163,
+          "instability_penalty": 0.12857142857142856,
+          "largest_snap_nm": 9.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.43526209974197194,
+          "score": 0.3934774184067636,
+          "stable_crack_growth": 0.6803951367781155,
+          "total_crack_surface": 0.7581699346405236,
+          "work_to_target_extension": 0.08504660920991249
+        },
+        "source_variant_index": 7,
+        "status": "ok",
+        "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v007"
+      }
+    },
+    {
+      "batch_id": "b2",
+      "best_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          ".......22222........",
+          ".......222222.......",
+          ".......22222222.2...",
+          ".......22222222.2...",
+          "..........2222222...",
+          ".............222222.",
+          ".............222222.",
+          "...............2222."
+        ],
+        "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v002_tetris52",
+        "dof_state": {
+          "hook_zone_density_tuning": {
+            "parameter": "density_bias",
+            "region_names": [
+              "right_terminal_hook_zone"
+            ],
+            "value": 1
+          },
+          "hook_zone_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "right_terminal_hook_zone"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.5305531896200957,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "right_terminal_hook_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.37174721189591076,
+          "energy_balance_effective_75nm": 0.434432537739874,
+          "instability_penalty": 0.12857142857142856,
+          "largest_snap_nm": 9.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.7585514843622564,
+          "score": 0.5305531896200957,
+          "stable_crack_growth": 0.7175324675324675,
+          "total_crack_surface": 0.5860566448801724,
+          "work_to_target_extension": 0.0852555729525857
+        },
+        "source_variant_index": 2,
+        "status": "ok",
+        "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v002"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c002_s002_fem_b2/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          ".......222..2.......",
+          ".......222222.......",
+          ".......2222222......",
+          "........222222222...",
+          "........22.222222.2.",
+          "...........22222222.",
+          ".............222222.",
+          "................222."
+        ],
+        "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v012_tetris52",
+        "dof_state": {
+          "hook_zone_density_tuning": {
+            "parameter": "density_bias",
+            "region_names": [
+              "right_terminal_hook_zone"
+            ],
+            "value": -1
+          },
+          "hook_zone_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "right_terminal_hook_zone"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.3760623495340193,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "right_terminal_hook_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 1.0,
+          "energy_balance_effective_75nm": 0.4428360835202773,
+          "instability_penalty": 0.18571428571428572,
+          "largest_snap_nm": 13.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.325775384795868,
+          "score": 0.3760623495340193,
+          "stable_crack_growth": 0.6571428571428571,
+          "total_crack_surface": 0.7777777777777795,
+          "work_to_target_extension": 0.08457095303621859
+        },
+        "source_variant_index": 12,
+        "status": "ok",
+        "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v012"
+      }
+    }
+  ],
+  "can_feed_agent": true,
+  "confirmed_useful_features": [
+    "champion keeps phase2_cluster_count=1",
+    "champion edge_artifact_score=0",
+    "champion DOF hook_zone_density_tuning:density_bias=1",
+    "champion DOF hook_zone_x_recentering:x_shift=1"
+  ],
+  "current_cycle_champion": {
+    "batch_id": "b1",
+    "design_ascii_preview": [
+      "....................",
+      ".........2222.......",
+      "........22222.2.....",
+      "........22222222....",
+      ".........222222222..",
+      "...........2222222..",
+      "............22222222",
+      ".............2222222",
+      ".................222"
+    ],
+    "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v019_tetris52",
+    "dof_state": {
+      "hook_zone_density_tuning": {
+        "parameter": "density_bias",
+        "region_names": [
+          "right_terminal_hook_zone"
+        ],
+        "value": 1
+      },
+      "hook_zone_x_recentering": {
+        "parameter": "x_shift",
+        "region_names": [
+          "right_terminal_hook_zone"
+        ],
+        "value": 1
+      }
+    },
+    "objective_value": 0.5901576730411454,
+    "region_allocation": [
+      {
+        "canonical_pattern": "diagonal_chain",
+        "pattern": "diagonal_chain",
+        "placed_blocks": 13,
+        "region": "right_terminal_hook_zone",
+        "requested_blocks": 13
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.0,
+      "energy_balance_effective_75nm": 0.40585903785258115,
+      "instability_penalty": 0.05714285714285714,
+      "largest_snap_nm": 4.0,
+      "phase2_cluster_count": 1,
+      "residual_load_capacity": 0.4246193136712293,
+      "score": 0.5901576730411454,
+      "stable_crack_growth": 0.6987012987012987,
+      "total_crack_surface": 0.766884531590418,
+      "work_to_target_extension": 0.07854241616845097
+    },
+    "source_variant_index": 19,
+    "status": "ok",
+    "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v019"
+  },
+  "current_cycle_worst_case": {
+    "batch_id": "b2",
+    "design_ascii_preview": [
+      "....................",
+      ".......222..2.......",
+      ".......222222.......",
+      ".......2222222......",
+      "........222222222...",
+      "........22.222222.2.",
+      "...........22222222.",
+      ".............222222.",
+      "................222."
+    ],
+    "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v012_tetris52",
+    "dof_state": {
+      "hook_zone_density_tuning": {
+        "parameter": "density_bias",
+        "region_names": [
+          "right_terminal_hook_zone"
+        ],
+        "value": -1
+      },
+      "hook_zone_x_recentering": {
+        "parameter": "x_shift",
+        "region_names": [
+          "right_terminal_hook_zone"
+        ],
+        "value": 0
+      }
+    },
+    "objective_value": 0.3760623495340193,
+    "region_allocation": [
+      {
+        "canonical_pattern": "diagonal_chain",
+        "pattern": "diagonal_chain",
+        "placed_blocks": 13,
+        "region": "right_terminal_hook_zone",
+        "requested_blocks": 13
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 1.0,
+      "energy_balance_effective_75nm": 0.4428360835202773,
+      "instability_penalty": 0.18571428571428572,
+      "largest_snap_nm": 13.0,
+      "phase2_cluster_count": 1,
+      "residual_load_capacity": 0.325775384795868,
+      "score": 0.3760623495340193,
+      "stable_crack_growth": 0.6571428571428571,
+      "total_crack_surface": 0.7777777777777795,
+      "work_to_target_extension": 0.08457095303621859
+    },
+    "source_variant_index": 12,
+    "status": "ok",
+    "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v012"
+  },
+  "evaluated_representatives": [
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".........2222.......",
+        "........22222.2.....",
+        "........22222222....",
+        ".........222222222..",
+        "...........2222222..",
+        "............22222222",
+        ".............2222222",
+        ".................222"
+      ],
+      "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v019_tetris52",
+      "dof_state": {
+        "hook_zone_density_tuning": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 1
+        },
+        "hook_zone_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.5901576730411454,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "right_terminal_hook_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.0,
+        "energy_balance_effective_75nm": 0.40585903785258115,
+        "instability_penalty": 0.05714285714285714,
+        "largest_snap_nm": 4.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.4246193136712293,
+        "score": 0.5901576730411454,
+        "stable_crack_growth": 0.6987012987012987,
+        "total_crack_surface": 0.766884531590418,
+        "work_to_target_extension": 0.07854241616845097
+      },
+      "source_variant_index": 19,
+      "status": "ok",
+      "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v019"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "........222222......",
+        "........2222222.....",
+        ".........222222.....",
+        ".........222222222..",
+        "..........222222222.",
+        "............22.22222",
+        "...............22222",
+        ".................222"
+      ],
+      "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v015_tetris52",
+      "dof_state": {
+        "hook_zone_density_tuning": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 1
+        },
+        "hook_zone_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.552421933902962,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "right_terminal_hook_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.0,
+        "energy_balance_effective_75nm": 0.3784049633222069,
+        "instability_penalty": 0.19047619047571435,
+        "largest_snap_nm": 13.333333333300004,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.41558728120295446,
+        "score": 0.552421933902962,
+        "stable_crack_growth": 0.669467787115084,
+        "total_crack_surface": 0.7559912854030583,
+        "work_to_target_extension": 0.06917036477451967
+      },
+      "source_variant_index": 15,
+      "status": "ok",
+      "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v015"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        ".......222..........",
+        ".......2222222......",
+        ".......22222222.....",
+        ".........22222222...",
+        "........222222222...",
+        "............2222222.",
+        "..............22222.",
+        "..............22222."
+      ],
+      "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v006_tetris52",
+      "dof_state": {
+        "hook_zone_density_tuning": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 1
+        },
+        "hook_zone_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5400700120885016,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "right_terminal_hook_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.28490028490028496,
+        "energy_balance_effective_75nm": 0.512998563054447,
+        "instability_penalty": 0.12857142857142856,
+        "largest_snap_nm": 9.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.27056690638077174,
+        "score": 0.5400700120885016,
+        "stable_crack_growth": 0.725187969924812,
+        "total_crack_surface": 0.7647058823529472,
+        "work_to_target_extension": 0.10490151101246852
+      },
+      "source_variant_index": 6,
+      "status": "ok",
+      "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v006"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        ".......22222........",
+        ".......222222.......",
+        ".......22222222.2...",
+        ".......22222222.2...",
+        "..........2222222...",
+        ".............222222.",
+        ".............222222.",
+        "...............2222."
+      ],
+      "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v002_tetris52",
+      "dof_state": {
+        "hook_zone_density_tuning": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 1
+        },
+        "hook_zone_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5305531896200957,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "right_terminal_hook_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.37174721189591076,
+        "energy_balance_effective_75nm": 0.434432537739874,
+        "instability_penalty": 0.12857142857142856,
+        "largest_snap_nm": 9.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.7585514843622564,
+        "score": 0.5305531896200957,
+        "stable_crack_growth": 0.7175324675324675,
+        "total_crack_surface": 0.5860566448801724,
+        "work_to_target_extension": 0.0852555729525857
+      },
+      "source_variant_index": 2,
+      "status": "ok",
+      "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v002"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "........222222......",
+        "........22222.......",
+        "........222222......",
+        "...........2222222..",
+        "...........22222222.",
+        "............22222222",
+        "..............222222",
+        "..............222222"
+      ],
+      "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v001_tetris52",
+      "dof_state": {
+        "hook_zone_density_tuning": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": -1
+        },
+        "hook_zone_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.48916105413653604,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "right_terminal_hook_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3735632183908046,
+        "energy_balance_effective_75nm": 0.4756930872173706,
+        "instability_penalty": 0.11904761904714292,
+        "largest_snap_nm": 8.333333333300004,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.28903141506073976,
+        "score": 0.48916105413653604,
+        "stable_crack_growth": 0.7261904761907143,
+        "total_crack_surface": 0.6318082788671048,
+        "work_to_target_extension": 0.0916013280583231
+      },
+      "source_variant_index": 1,
+      "status": "ok",
+      "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v001"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "........222222......",
+        "........222222......",
+        "........222222222...",
+        "...........222222...",
+        "...........22222.2..",
+        "............2222222.",
+        ".............2222222",
+        ".............2..2222"
+      ],
+      "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v009_tetris52",
+      "dof_state": {
+        "hook_zone_density_tuning": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": -1
+        },
+        "hook_zone_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.46216510831630614,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "right_terminal_hook_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.6983240223463687,
+        "energy_balance_effective_75nm": 0.48418155167516774,
+        "instability_penalty": 0.05714285714285714,
+        "largest_snap_nm": 4.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.06808922424911946,
+        "score": 0.46216510831630614,
+        "stable_crack_growth": 0.7161094224924012,
+        "total_crack_surface": 0.9738562091503318,
+        "work_to_target_extension": 0.0876967042334677
+      },
+      "source_variant_index": 9,
+      "status": "ok",
+      "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v009"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "........222222......",
+        "........222222......",
+        "........222222......",
+        ".........2222222....",
+        "...........2222222.2",
+        "...........2222222.2",
+        "...............22222",
+        "..............222222"
+      ],
+      "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v003_tetris52",
+      "dof_state": {
+        "hook_zone_density_tuning": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 1
+        },
+        "hook_zone_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.45827473741835834,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "right_terminal_hook_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3448275862068966,
+        "energy_balance_effective_75nm": 0.43360114371084785,
+        "instability_penalty": 0.10952380952428575,
+        "largest_snap_nm": 7.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.1857988175230943,
+        "score": 0.45827473741835834,
+        "stable_crack_growth": 0.7347117794483835,
+        "total_crack_surface": 0.6318082788671049,
+        "work_to_target_extension": 0.07954892309189344
+      },
+      "source_variant_index": 3,
+      "status": "ok",
+      "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v003"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        ".........22.........",
+        "........22222.......",
+        "........222222222...",
+        "..........22222222..",
+        "...........22222222.",
+        "...........22222222.",
+        "..............222222",
+        "..............222222"
+      ],
+      "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v011_tetris52",
+      "dof_state": {
+        "hook_zone_density_tuning": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 1
+        },
+        "hook_zone_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.43570405981390176,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "right_terminal_hook_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.38461538461538464,
+        "energy_balance_effective_75nm": 0.48819431857504364,
+        "instability_penalty": 0.1333333333328572,
+        "largest_snap_nm": 9.333333333300004,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 5.214183918667538e-10,
+        "score": 0.43570405981390176,
+        "stable_crack_growth": 0.7333333333335714,
+        "total_crack_surface": 0.5664488017429204,
+        "work_to_target_extension": 0.08706525893885925
+      },
+      "source_variant_index": 11,
+      "status": "ok",
+      "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v011"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        ".......222222.......",
+        ".......222222.......",
+        "........22222.......",
+        "........22222222....",
+        "........2.22222222..",
+        "............2222222.",
+        "............2222222.",
+        "...............2222."
+      ],
+      "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v000_tetris52",
+      "dof_state": {
+        "hook_zone_density_tuning": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": -1
+        },
+        "hook_zone_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.4175397167528573,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "right_terminal_hook_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3816793893129771,
+        "energy_balance_effective_75nm": 0.43712902320789393,
+        "instability_penalty": 0.17142857142857154,
+        "largest_snap_nm": 12.000000000000007,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 2.2900521896139512e-10,
+        "score": 0.4175397167528573,
+        "stable_crack_growth": 0.7142857142857142,
+        "total_crack_surface": 0.5708061002178657,
+        "work_to_target_extension": 0.07230450056946716
+      },
+      "source_variant_index": 0,
+      "status": "ok",
+      "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v000"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "........22....2.....",
+        "........2222222.....",
+        "........22222222....",
+        "........222222222...",
+        "..........222222222.",
+        "............222222..",
+        "............2.222222",
+        "................222."
+      ],
+      "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v013_tetris52",
+      "dof_state": {
+        "hook_zone_density_tuning": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": -1
+        },
+        "hook_zone_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.41384877212750676,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "right_terminal_hook_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3952569169960474,
+        "energy_balance_effective_75nm": 0.452616125017169,
+        "instability_penalty": 0.14285714285714296,
+        "largest_snap_nm": 10.000000000000007,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 2.452185118807495e-10,
+        "score": 0.41384877212750676,
+        "stable_crack_growth": 0.7251815980629539,
+        "total_crack_surface": 0.5511982570806094,
+        "work_to_target_extension": 0.07724836295757281
+      },
+      "source_variant_index": 13,
+      "status": "ok",
+      "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v013"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".......222..2.......",
+        ".......222222.2.....",
+        ".......222222222....",
+        ".......222222222....",
+        "..........22222222..",
+        "............222222..",
+        ".............222222.",
+        ".............2..22.."
+      ],
+      "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v004_tetris52",
+      "dof_state": {
+        "hook_zone_density_tuning": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": -1
+        },
+        "hook_zone_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.4136735529430744,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "right_terminal_hook_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.9556574923547402,
+        "energy_balance_effective_75nm": 0.438851095360674,
+        "instability_penalty": 0.09047619047571424,
+        "largest_snap_nm": 6.333333333299997,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.3800425908284855,
+        "score": 0.4136735529430744,
+        "stable_crack_growth": 0.6820346320348701,
+        "total_crack_surface": 0.85403050108933,
+        "work_to_target_extension": 0.08480491106453991
+      },
+      "source_variant_index": 4,
+      "status": "ok",
+      "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v004"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "........222222......",
+        "........22222.......",
+        "........22222222....",
+        ".........2222222....",
+        ".........222222222..",
+        ".............222222.",
+        ".............2222222",
+        "................2222"
+      ],
+      "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v005_tetris52",
+      "dof_state": {
+        "hook_zone_density_tuning": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": -1
+        },
+        "hook_zone_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "right_terminal_hook_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.4089835282286741,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "right_terminal_hook_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.39840637450199207,
+        "energy_balance_effective_75nm": 0.4379362119574856,
+        "instability_penalty": 0.13809523809571422,
+        "largest_snap_nm": 9.666666666699996,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 7.861983696181276e-10,
+        "score": 0.4089835282286741,
+        "stable_crack_growth": 0.7240558292280049,
+        "total_crack_surface": 0.5468409586056617,
+        "work_to_target_extension": 0.07386911775241291
+      },
+      "source_variant_index": 5,
+      "status": "ok",
+      "variant_id": "terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v005"
+    }
+  ],
+  "protocol": "tetris52_paper_v2_cycle_observation_state_v1",
+  "purpose": "Cumulative within-cycle observation record. It may inform later reflections and next-cycle memory, but it does not authorize geometry redesign inside the current cycle.",
+  "role_boundary": {
+    "agent_design": "cycle_boundary_only",
+    "no_within_cycle_redesign": true,
+    "optimizer_action": "select_batches_inside_fixed_compiled_subspace",
+    "reflection_action": "record_and_interpret_evidence_only"
+  },
+  "suspect_or_harmful_features": [
+    "worst-case instability_penalty=0.1857",
+    "worst-case edge_artifact_score=1"
+  ],
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  }
+}

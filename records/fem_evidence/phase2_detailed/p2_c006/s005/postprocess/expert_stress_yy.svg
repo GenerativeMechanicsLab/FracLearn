@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="34" text-anchor="middle" font-size="22" font-family="Arial">Expert: Nominal Membrane Stress</text>
+<line x1="105" y1="472" x2="870" y2="472" stroke="black"/>
+<line x1="105" y1="60" x2="105" y2="472" stroke="black"/>
+<line x1="105.000" y1="60" x2="105.000" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="105.000" y1="472" x2="105.000" y2="478" stroke="black"/>
+<text x="105.000" y="495" text-anchor="middle" font-size="12" font-family="Arial">0.000</text>
+<line x1="296.250" y1="60" x2="296.250" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="296.250" y1="472" x2="296.250" y2="478" stroke="black"/>
+<text x="296.250" y="495" text-anchor="middle" font-size="12" font-family="Arial">15.2</text>
+<line x1="487.500" y1="60" x2="487.500" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="487.500" y1="472" x2="487.500" y2="478" stroke="black"/>
+<text x="487.500" y="495" text-anchor="middle" font-size="12" font-family="Arial">30.5</text>
+<line x1="678.750" y1="60" x2="678.750" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="678.750" y1="472" x2="678.750" y2="478" stroke="black"/>
+<text x="678.750" y="495" text-anchor="middle" font-size="12" font-family="Arial">45.8</text>
+<line x1="870.000" y1="60" x2="870.000" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="870.000" y1="472" x2="870.000" y2="478" stroke="black"/>
+<text x="870.000" y="495" text-anchor="middle" font-size="12" font-family="Arial">61.0</text>
+<line x1="105" y1="472.000" x2="870" y2="472.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="472.000" x2="105" y2="472.000" stroke="black"/>
+<text x="95" y="476.000" text-anchor="end" font-size="12" font-family="Arial">-0.001</text>
+<line x1="105" y1="369.000" x2="870" y2="369.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="369.000" x2="105" y2="369.000" stroke="black"/>
+<text x="95" y="373.000" text-anchor="end" font-size="12" font-family="Arial">0.004</text>
+<line x1="105" y1="266.000" x2="870" y2="266.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="266.000" x2="105" y2="266.000" stroke="black"/>
+<text x="95" y="270.000" text-anchor="end" font-size="12" font-family="Arial">0.009</text>
+<line x1="105" y1="163.000" x2="870" y2="163.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="163.000" x2="105" y2="163.000" stroke="black"/>
+<text x="95" y="167.000" text-anchor="end" font-size="12" font-family="Arial">0.014</text>
+<line x1="105" y1="60.000" x2="870" y2="60.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="60.000" x2="105" y2="60.000" stroke="black"/>
+<text x="95" y="64.000" text-anchor="end" font-size="12" font-family="Arial">0.018</text>
+<polyline fill="none" stroke="#7c3aed" stroke-width="2.4" points="105.000,449.929 117.541,438.857 130.082,436.635 142.623,433.995 155.164,430.864 167.705,427.163 180.246,422.826 192.787,417.721 205.328,411.800 217.869,404.878 230.410,397.005 242.951,390.229 255.492,380.076 268.033,368.555 280.574,362.200 293.115,362.086 305.656,355.436 318.197,355.285 330.738,355.566 343.279,340.826 355.820,332.533 368.361,344.277 380.902,341.254 393.443,330.416 405.984,341.257 418.525,323.168 431.066,315.513 443.607,310.014 456.148,294.415 468.689,270.518 481.230,255.806 493.770,226.783 506.311,200.499 518.852,165.863 531.393,220.226 543.934,208.580 556.475,182.936 569.016,160.445 581.557,145.431 594.098,112.460 606.639,82.071 619.180,345.110 631.721,362.371 644.262,403.478 656.803,421.144 669.344,420.306 681.885,425.476 694.426,420.874 706.967,419.474 719.508,414.850 732.049,413.036 744.590,416.946 757.131,418.287 769.672,417.674 782.213,417.077 794.754,416.544 807.295,418.328 819.836,418.008 832.377,417.873 844.918,417.659 857.459,419.411 870.000,419.365"/>
+<text x="450.0" y="536" text-anchor="middle" font-size="16" font-family="Arial">accepted load index</text>
+<g transform="translate(26 280.0) rotate(-90)"><text text-anchor="middle" font-size="16" font-family="Arial">stress yy [GPa]</text></g>
+<line x1="119" y1="78" x2="145" y2="78" stroke="#7c3aed" stroke-width="3"/>
+<text x="153" y="83" font-size="13" font-family="Arial">stress yy</text>
+</svg>

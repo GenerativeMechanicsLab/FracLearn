@@ -1,0 +1,56 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "runner",
+  "can_feed_agent": true,
+  "contract_reasons": [
+    "No silent champion-feature removal detected."
+  ],
+  "contract_verdict": "contract_pass",
+  "geometry_repair_loop": {
+    "attempt_count": 2,
+    "final_valid_variant_count": 20,
+    "mechanism": "bounded_agent_geometry_revisions_inside_run_round",
+    "revision_records": [
+      {
+        "accepted": true,
+        "after_valid_variants": 20,
+        "before_valid_variants": 10,
+        "rejection_reason": "",
+        "revision_dir": "geometry_revisions/revision_000",
+        "revision_index": 0,
+        "revision_level": "geometry_repair",
+        "revision_reason": "The previous recipe failed deterministically in the y_shift=1 branch: both flank regions shifted out of grid and the narrow interior empty channel reported zero candidates. This revision preserves the mechanism but repairs the geometric realization by removing the failing y_shift branch, broadening/recentering the flank regions, and enlarging the empty channel area while keeping total block budget and three-region traceability unchanged.",
+        "schema_repair_count": 0,
+        "what_changed": [
+          "Removed the failing flank_relative_y_alignment y_shift=1 branch from the main recipe and fixed the flank alignment at the known-safe interior level.",
+          "Broadened and slightly recentered both flank lobe regions so their declared bounds retain interior slack without relying on upward shift.",
+          "Expanded the central empty channel declared area while preserving an interior protected corridor role.",
+          "Kept the same 6 + 0 + 7 block-budget split and the same three-region dual-flank-plus-channel topology.",
+          "Reduced region competition by giving the empty channel its own clearer interior area rather than a tight narrow corridor with zero candidate count."
+        ]
+      }
+    ]
+  },
+  "min_valid_variants": 20,
+  "protocol": "tetris52_paper_v2_geometry_gate_v1",
+  "reasons": [],
+  "region_placement_failure_summary": [],
+  "repair_guidance": [
+    "Preserve the mechanism if it is still expressible; repair only geometry/subspace.",
+    "Use region_placement_failure_summary to broaden failing regions, rebalance budgets, add flexible shapes, or separate competing regions.",
+    "If constrained-first and recipe-order attempts fail in different regions, treat the recipe as over-constrained rather than as a single ordering bug.",
+    "Do not send the family to FEM until the geometry gate is ready_for_fem."
+  ],
+  "round_dir": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c001_s001/round_000",
+  "should_run_fem": true,
+  "source_files": {
+    "compiled": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c001_s001/round_000/compiled_variants.json",
+    "geometry_feedback": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c001_s001/round_000/geometry_mock_feedback.json",
+    "revision_history": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c001_s001/round_000/geometry_revision_history.json",
+    "validation_report": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c001_s001/round_000/validation_report.json"
+  },
+  "status": "ready_for_fem",
+  "valid_variant_count": 20,
+  "validity_rate": 1.0,
+  "variant_count": 20
+}

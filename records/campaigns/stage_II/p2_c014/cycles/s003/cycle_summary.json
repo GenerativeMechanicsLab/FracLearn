@@ -1,0 +1,65 @@
+{
+  "artifact_role": "campaign_summary",
+  "audience": "runner",
+  "batch_selection_roles": [
+    "ablation_probe",
+    "coverage_anchor",
+    "diversity_guard",
+    "local_perturbation",
+    "maximin_coverage",
+    "neighbor_of_current_best",
+    "phase2_required:ablation",
+    "phase2_required:diagnostic_control",
+    "phase2_required:primary_law_probe"
+  ],
+  "best_design_id": "mid_right_guided_relief_corridor_broadened_terminal_coupling_v001_tetris52",
+  "campaign_id": "p2_c014",
+  "can_feed_agent": true,
+  "champion_features_preserved": null,
+  "champion_preserved_or_replayed": false,
+  "champion_replayed": false,
+  "compiled_variant_count": 24,
+  "cycle_id": "s003",
+  "evaluated_variant_count": 15,
+  "full_score_summary": {
+    "best": 0.5498478928614104,
+    "mean": 0.4374109426417179,
+    "worst": 0.3492732862941168
+  },
+  "learning_contract_status": {
+    "champion_features_preserved": null,
+    "champion_replayed": false,
+    "important_removed_features": [],
+    "reasons": [
+      "No prior learning contract is available for this first cycle."
+    ],
+    "should_block_fem": false,
+    "silent_ablation_warnings": [],
+    "verdict": "contract_pass"
+  },
+  "objective_summary": {
+    "best": 0.5498478928614104,
+    "improvement_over_previous_cycle": -0.045514117192410164,
+    "mean": 0.4374109426417179,
+    "primary_metric": "score",
+    "worst": 0.3492732862941168
+  },
+  "protocol": "tetris52_paper_v2_cycle_summary_v1",
+  "stop_reason": "",
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  },
+  "valid_compiled_variant_count": 24
+}

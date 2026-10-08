@@ -1,0 +1,58 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c008",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-12T23:41:29.532087+00:00",
+  "cycle_id": "s004",
+  "protocol": "tetris52_paper_v2_phase2_law_design_gate_v1",
+  "reasons": [],
+  "required_tests": [
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "A perturbation beats 0.596689731864809 on score without losing off_path_penalty=0 and without a major drop in residual_load_capacity.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": false,
+      "purpose": "A local catcher-tail perturbation gives similar or better score with lower edge_artifact_score or lower instability_penalty.",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": false,
+      "purpose": "Interpretation remains anchored to the control and no weaker full-score variant is promoted solely for cleanliness.",
+      "test_role": "diagnostic_control"
+    },
+    {
+      "design_role": "validity",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": true,
+      "purpose": "Interpretation remains anchored to the control and no weaker full-score variant is promoted solely for cleanliness.",
+      "test_role": "ablation"
+    }
+  ],
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only if FEM shows a hard protected/support/boundary-region event or explicit rule violation.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "none",
+    "productive_if": "A local perturbation would be judged productive if it improves score while preserving target-reaching and residual support, even if it modestly changes late-stage branching morphology without hard-invalid events."
+  },
+  "status": "pass",
+  "warnings": []
+}

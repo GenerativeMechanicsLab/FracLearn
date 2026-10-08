@@ -1,0 +1,260 @@
+{
+  "active_law_roles": [
+    {
+      "controlled_region_or_dof": "Upstream-to-midspan guide corridor width, stagger/braid amplitude, and ligament continuity connecting the incoming crack to the terminal right-exit field",
+      "design_role": "primary_productive",
+      "expected_fem_signature": "Crack path remains on an admissible load-bearing route, with high target_progress or near-target functional fracture, moderate-high stable growth, and elevated crack surface without dead-barrier stall.",
+      "failure_condition": "Guide feature blocks forward advance, causes premature snap, or lets the crack bypass the intended corridor before reaching the terminal field.",
+      "geometry_realization": "A narrow interior guide scaffold combining a mild midspan staggered corridor with a light upper-lower braid gate so the main crack is steered but not arrested before terminal engagement.",
+      "law_id": "core_law_guided_main_path_interaction",
+      "mechanics_role": "The strongest clean families in c000, c001, and c004 all support the idea that guided main-path interaction is more reliable than pure obstruction.",
+      "required_test_role": "primary_law_probe",
+      "success_condition": "Compared with hook-only control, the recombined guide produces higher score through improved target_progress and/or crack-surface spending while maintaining projected_fracture_progress near 1."
+    },
+    {
+      "controlled_region_or_dof": "Interior right-exit terminal process-zone location, hook reach, and local corridor overlap near the expected late-stage crack corridor",
+      "design_role": "secondary_productive",
+      "expected_fem_signature": "Projected fracture progress remains near 1 while the crack engages the terminal interaction field rather than missing it; score improvement occurs only when terminal engagement is preserved by placement and not from incidental morphology.",
+      "failure_condition": "Small x/y shifts or interiorization repairs collapse engagement, producing bypass, early target_progress loss, or inconsistent score ordering across near-identical shapes.",
+      "geometry_realization": "A recentered single-sided terminal-right-hook lobe placed slightly interior from the right boundary, tuned to intercept the late crack corridor without touching protected/support regions.",
+      "law_id": "core_law_realized_interaction_field",
+      "mechanics_role": "The benchmark and several campaign families show that placement and corridor overlap are first-order causes, especially for terminal interaction concepts.",
+      "required_test_role": "secondary_law_probe",
+      "success_condition": "One interiorized placement consistently outperforms nearby shifts with preserved legal realization, high projected_fracture_progress, and better score-target balance."
+    },
+    {
+      "controlled_region_or_dof": "Cross-channel ligament support at the terminal field that can be present, reduced, or removed to test whether secondary fracture is helpful or merely co-occurring",
+      "design_role": "validity",
+      "expected_fem_signature": "If active, secondary cracking appears as a localized daughter/off-path branch near the terminal field with preserved load-bearing progress and score gain; if inactive, removal should not hurt score.",
+      "failure_condition": "Added support drives broad bypass, sharply lowers target_progress, or increases off_path_penalty without compensating score gain.",
+      "geometry_realization": "A small auxiliary flank or short bridging nub opposite the right-hook exit zone, intentionally weak enough to permit either guided continuation or a limited load-bearing branch.",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "mechanics_role": "The benchmark is valid despite off-path partial behavior, so the next cycle must test whether controlled secondary fracture is a productive ingredient instead of assuming it should be removed.",
+      "required_test_role": "ablation",
+      "success_condition": "The on-state is retained only if any daughter/off-path activity improves score or target-bearing behavior relative to the off-state without invalid events."
+    },
+    {
+      "controlled_region_or_dof": "Metric-reading and promotion rule across the whole recombined family",
+      "design_role": "diagnostic",
+      "expected_fem_signature": "Winning variants show multi-metric agreement: valid pattern, interpretable path, high projected_fracture_progress, adequate target_progress, and balanced edge/instability rather than one extremized scalar.",
+      "failure_condition": "A proposed winner is promoted mainly because of total_crack_surface, residual_load_capacity, or cleanliness despite weak fracture-path evidence or reduced target_progress.",
+      "geometry_realization": "No geometry change; this is the decision filter applied to all compiled variants.",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "mechanics_role": "The evidence pack repeatedly shows misleading cases where crack surface, residual capacity, or low artifact terms alone do not identify the best mechanism.",
+      "required_test_role": "diagnostic_control",
+      "success_condition": "Cycle conclusion identifies the best mechanism using validity-first, fracture-path-first ranking rather than a single submetric."
+    }
+  ],
+  "agent_test_matrix": [
+    {
+      "expected_score_terms": [
+        "objective_value",
+        "projected_fracture_progress",
+        "target_progress",
+        "off_path_penalty",
+        "daughter_crack_score"
+      ],
+      "failure_condition": "Recombined design cannot match or exceed hook-only control on score-progress balance, or misses the terminal corridor after small placement changes.",
+      "geometry_or_dof": "Interior right-exit hook plus upstream guide scaffold at centered placement",
+      "law_id": "core_law_realized_interaction_field",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "expected_score_terms": [
+        "objective_value",
+        "target_progress",
+        "stable_crack_growth",
+        "total_crack_surface",
+        "instability_penalty"
+      ],
+      "failure_condition": "Guide scaffold suppresses useful advance or lowers score relative to hook-only control.",
+      "geometry_or_dof": "Same centered geometry with upstream guide scaffold active",
+      "law_id": "core_law_guided_main_path_interaction",
+      "test_role": "recombination_probe"
+    },
+    {
+      "expected_score_terms": [
+        "objective_value",
+        "off_path_penalty",
+        "daughter_crack_score",
+        "target_progress",
+        "residual_load_capacity"
+      ],
+      "failure_condition": "Auxiliary terminal ligament increases off-path activity without score gain or causes lower target-bearing behavior.",
+      "geometry_or_dof": "Same recombined base with auxiliary opposite-side terminal ligament toggled on",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "expected_score_terms": [
+        "objective_value",
+        "projected_fracture_progress",
+        "target_progress",
+        "edge_artifact_score",
+        "instability_penalty"
+      ],
+      "failure_condition": "Hook-only centered control underperforms all recombined variants so weakly that the benchmark mechanism is not actually reproduced.",
+      "geometry_or_dof": "Interiorized terminal-right-hook without upstream guide or auxiliary ligament",
+      "law_id": "baseline",
+      "test_role": "champion_control"
+    },
+    {
+      "expected_score_terms": [
+        "objective_value",
+        "projected_fracture_progress",
+        "target_progress",
+        "off_path_penalty",
+        "edge_artifact_score"
+      ],
+      "failure_condition": "Guide-removed or auxiliary-removed variants do not distinguish causal jobs, making the recombination uninterpretable.",
+      "geometry_or_dof": "Matched ablations removing one causal feature at a time while preserving placement",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "test_role": "ablation"
+    },
+    {
+      "expected_score_terms": [
+        "objective_value",
+        "edge_artifact_score",
+        "projected_fracture_progress",
+        "target_progress",
+        "stable_crack_growth"
+      ],
+      "failure_condition": "Small x-shift diagnostic variants outperform centered realization in a way that shows the chosen interaction field was misplaced.",
+      "geometry_or_dof": "Two near-neighbor placement shifts of the primary probe with all shape DOFs fixed",
+      "law_id": "core_law_realized_interaction_field",
+      "test_role": "diagnostic_control"
+    }
+  ],
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c006",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-11T06:29:19.565428+00:00",
+  "cycle_id": "s000",
+  "law_selection_policy": {
+    "core_law_count": 4,
+    "role_count": 4,
+    "selected_all_core_laws": true,
+    "selected_law_count": 4
+  },
+  "phase1_evidence_use": {
+    "how_it_changes_design_search": "The next search space is not a replay of one family. It centers an interior right-exit interaction field that borrows the benchmark's productive terminal engagement opportunity from c002, but embeds it inside a cleaner guided corridor scaffold inspired by the strong target-reaching families from c000 and c001. The search therefore varies terminal hook engagement, corridor centering, and a paired upstream guide/braid feature as separable DOFs rather than only perturbing one historical motif.",
+    "operator_strategy": "recombine_phase1_operators",
+    "rejected_examples": [
+      "c003:s000:left_entry_ladder_deflector_v008_tetris52 because its score relied on severe bypass with near-zero target_progress, so it is a poor escape template.",
+      "c004:s000:upper_lower_braid_gate_process_zone_v008_tetris52 because it is too weak overall and mainly demonstrates that low instability alone does not produce score.",
+      "c002:s000:terminal_right_hook_process_zone_v017_tetris52 because it shows bypass with lower target_progress than the better c002 descendants, so it is weaker as the terminal-hook source than v005/v019."
+    ],
+    "rethink_escape_source": "c002:s001:terminal_right_hook_process_zone_right_exit_recenter_band_v005_tetris52",
+    "used_examples": [
+      "c002:s001:terminal_right_hook_process_zone_right_exit_recenter_band_v005_tetris52",
+      "c000:s002:midspan_staggered_process_zone_v004_interior_bounds_repair_v016_tetris52",
+      "c001:s002:dual_flank_protected_channel_v004_clean_bias_refinement_v003_tetris52",
+      "c004:s001:upper_lower_braid_gate_process_zone_refinement_v004_tetris52"
+    ]
+  },
+  "protocol": "tetris52_paper_v2_phase2_law_design_contract_v1",
+  "required_tests": [
+    {
+      "minimum_required": true,
+      "purpose": "keep the previous accepted champion or current baseline available for comparison when feasible",
+      "test_role": "champion_control"
+    },
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "Compared with hook-only control, the recombined guide produces higher score through improved target_progress and/or crack-surface spending while maintaining projected_fracture_progress near 1.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": false,
+      "purpose": "One interiorized placement consistently outperforms nearby shifts with preserved legal realization, high projected_fracture_progress, and better score-target balance.",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "design_role": "validity",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "minimum_required": true,
+      "purpose": "The on-state is retained only if any daughter/off-path activity improves score or target-bearing behavior relative to the off-state without invalid events.",
+      "test_role": "ablation"
+    },
+    {
+      "design_role": "diagnostic",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": false,
+      "purpose": "Cycle conclusion identifies the best mechanism using validity-first, fracture-path-first ranking rather than a single submetric.",
+      "test_role": "diagnostic_control"
+    }
+  ],
+  "requires_exact_test_role_tags": true,
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only if FEM shows a hard protected/support/boundary-region event or explicit rule violation during secondary cracking.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "neutral_secondary_fracture",
+    "productive_if": "Secondary fracture is productive if FEM shows it emerges from the terminal right-exit interaction, preserves projected_fracture_progress near 1, keeps target_progress materially above the benchmark off-path-partial level or raises score above the benchmark, and acts as load-bearing redistribution rather than bypass collapse."
+  },
+  "shared_task_id": "phase2_reliable_high_score",
+  "target_benchmark": {
+    "artifact_role": "agent_memory",
+    "audience": "agent",
+    "can_feed_agent": true,
+    "created_at_utc": "2026-06-11T06:28:16.739085+00:00",
+    "current_phase2_champion": {},
+    "phase1_best_full_score": {
+      "campaign_id": "c002",
+      "cycle_id": "s001",
+      "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_v005_tetris52",
+      "score": 0.5916454931981011,
+      "source_cycle_summary": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/campaigns/c002/cycles/s001/cycle_summary.json"
+    },
+    "phase2_champion_context_included": false,
+    "progress": {
+      "beats_phase1_benchmark": false,
+      "phase2_best_score": null,
+      "phase2_has_champion": false,
+      "score_gap_to_phase1_benchmark": null
+    },
+    "protocol": "tetris52_paper_v2_phase2_target_benchmark_v1",
+    "scanned_phase1_cycle_count": 18,
+    "secondary_fracture_policy": "Daughter/off-path/branched fracture is allowed as fracture-pattern evidence. Only hard boundary/support/rule events force repair pressure.",
+    "source_campaigns": [
+      "c000",
+      "c001",
+      "c002",
+      "c003",
+      "c004",
+      "c005"
+    ],
+    "system_goal": {
+      "avoid_metrics": [
+        "edge_artifact_score",
+        "instability_penalty"
+      ],
+      "goal_id": "full_score",
+      "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+      "maximize": true,
+      "primary_metric": "score",
+      "secondary_metrics": [
+        "total_crack_surface",
+        "residual_load_capacity",
+        "edge_artifact_score"
+      ]
+    },
+    "target_rule": "Beat the best full-score result from Phase-1 first, then keep improving the Phase-2 champion."
+  },
+  "target_rule": "Beat the best full-score result from Phase-1 first, then keep improving the Phase-2 champion.",
+  "working_hypothesis": "A benchmark-beating Phase-2 design is most likely to come from recombining a clean guided main-crack corridor with an interiorized terminal right-exit interaction field, while treating localized secondary fracture near the terminal field as an optional mechanics contributor to be tested rather than automatically removed. If this hypothesis is right, the recombined probe will preserve projected_fracture_progress near 1, improve target-bearing behavior relative to prior off-path-partial benchmark behavior, and either outperform the hook-only control cleanly or reveal that controlled secondary fracture at the terminal field is the true score-producing ingredient."
+}

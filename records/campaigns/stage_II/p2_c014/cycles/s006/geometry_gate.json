@@ -1,0 +1,57 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "runner",
+  "can_feed_agent": true,
+  "contract_reasons": [
+    "No prior learning contract is available for this first cycle."
+  ],
+  "contract_verdict": "contract_pass",
+  "geometry_repair_loop": {
+    "attempt_count": 2,
+    "final_valid_variant_count": 24,
+    "mechanism": "bounded_agent_geometry_revisions_inside_run_round",
+    "revision_records": [
+      {
+        "accepted": true,
+        "after_valid_variants": 24,
+        "before_valid_variants": 21,
+        "rejection_reason": "",
+        "revision_dir": "geometry_revisions/revision_000",
+        "revision_index": 0,
+        "revision_level": "geometry_repair",
+        "revision_reason": "Deterministic failures were isolated to right_exit_branch_channel, which placed 0/5 blocks in all invalid variants despite staying in bounds. This revision preserves the mechanism and DOF intent but broadens that region, changes its pattern to a more executable localized band, and reduces its block budget so all declared states are easier for the harness to realize while keeping total budget at 13.",
+        "schema_repair_count": 0,
+        "what_changed": [
+          "Reduced right_exit_branch_channel block budget from 5 to 4.",
+          "Increased main_guided_core block budget from 8 to 9 to keep the total at exactly 13.",
+          "Changed right_exit_branch_channel pattern from compact_cluster to vertical_band to make the localized exit region easier to pack.",
+          "Broadened right_exit_branch_channel footprint in both x and y to improve candidate placement area.",
+          "Kept terminal_vertical_recentering y_shift values at [-1,0] because they were in bounds; repaired the region instead of deleting the ablation.",
+          "Removed the non-varying density_bias DOF from the executable subspace to stay within a simpler constructible two-state recipe while preserving the branch-limiting localized exit-field concept in the base geometry."
+        ]
+      }
+    ]
+  },
+  "min_valid_variants": 24,
+  "protocol": "tetris52_paper_v2_geometry_gate_v1",
+  "reasons": [],
+  "region_placement_failure_summary": [],
+  "repair_guidance": [
+    "Preserve the mechanism if it is still expressible; repair only geometry/subspace.",
+    "Use region_placement_failure_summary to broaden failing regions, rebalance budgets, add flexible shapes, or separate competing regions.",
+    "If constrained-first and recipe-order attempts fail in different regions, treat the recipe as over-constrained rather than as a single ordering bug.",
+    "Do not send the family to FEM until the geometry gate is ready_for_fem."
+  ],
+  "round_dir": "archive://historical-workspace_phase2_runs/p2_c014/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c014_s006/round_000",
+  "should_run_fem": true,
+  "source_files": {
+    "compiled": "archive://historical-workspace_phase2_runs/p2_c014/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c014_s006/round_000/compiled_variants.json",
+    "geometry_feedback": "archive://historical-workspace_phase2_runs/p2_c014/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c014_s006/round_000/geometry_mock_feedback.json",
+    "revision_history": "archive://historical-workspace_phase2_runs/p2_c014/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c014_s006/round_000/geometry_revision_history.json",
+    "validation_report": "archive://historical-workspace_phase2_runs/p2_c014/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c014_s006/round_000/validation_report.json"
+  },
+  "status": "ready_for_fem",
+  "valid_variant_count": 24,
+  "validity_rate": 1.0,
+  "variant_count": 24
+}

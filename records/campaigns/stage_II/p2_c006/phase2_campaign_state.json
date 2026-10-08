@@ -1,0 +1,397 @@
+{
+  "accepted_best_design": {
+    "contamination_status": {
+      "daughter_crack_score": 0.0,
+      "edge_artifact_score": 0.0,
+      "failure_mode": "functional_fracture",
+      "fracture_pattern_status": "valid_fracture_pattern",
+      "hard_invalid_event": false,
+      "is_artifact": false,
+      "is_contaminated": false,
+      "off_path_penalty": 0.0,
+      "policy_predicted_status": "",
+      "productive_signal": true,
+      "projected_fracture_progress": 1.0,
+      "reasons": [],
+      "secondary_fracture_classification": "neutral_secondary_fracture",
+      "secondary_fracture_reasons": [
+        "target_progress=0.707; projected_progress=1.000"
+      ],
+      "status": "accepted_for_competition",
+      "target_progress": 0.7071428571428572
+    },
+    "cycle_id": "s005",
+    "design_id": "guided_right_exit_hook_recenter_band_replay_plus_terminal_overlap_refinement_v004_tetris52",
+    "dof_state": {
+      "champion_anchor_shift": {
+        "parameter": "x_shift",
+        "region_names": [
+          "primary_guide_hook_field",
+          "terminal_recenter_band",
+          "terminal_context_cloud"
+        ],
+        "value": 1
+      },
+      "terminal_engagement_mode": {
+        "parameter": "density_bias",
+        "region_names": [
+          "terminal_recenter_band",
+          "terminal_context_cloud"
+        ],
+        "value": -1
+      }
+    },
+    "failure_mode": "functional_fracture",
+    "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c006_s005_fem_b2/round_000/tetris_fem_feedback.json",
+    "objective_value": 0.6001852311850173,
+    "score": 0.6001852311850173,
+    "score_terms": {
+      "branch_reliability": 0.6642808952186092,
+      "contained_branching_score": 0.4982106714139569,
+      "crack_surface_creation": 0.8692810457516361,
+      "daughter_crack_score": 0.0,
+      "delayed_damage_onset": 0.0,
+      "designable_crack_surface_fraction": 0.6642808952186092,
+      "edge_artifact_score": 0.0,
+      "edge_failure_penalty": 0.0,
+      "energy_balance_effective_75nm": 0.44265883892943825,
+      "energy_per_designable_deleted_element": 0.8429851252950038,
+      "growth_increment_score": 0.5,
+      "instability_penalty": 0.12380952381000004,
+      "interface_penalty": 0.13897280966767372,
+      "manufacturing_complexity": 0.10338368580060424,
+      "manufacturing_simplicity": 0.8966163141993958,
+      "off_path_penalty": 0.0,
+      "peak_force_reference": 3000000.0,
+      "peak_reaction_force": 0.5341290409979932,
+      "phase2_cluster_count": 2,
+      "phase2_cluster_norm": 0.05,
+      "projected_fracture_progress": 1.0,
+      "residual_final_force_curvature": 0.35,
+      "residual_final_force_reference_nN": 3000000.0,
+      "residual_final_force_score": 0.3717344687220435,
+      "residual_load_capacity": 0.32573010139294617,
+      "residual_load_capacity_raw": 0.08219249011091422,
+      "residual_ratio_curvature": 0.25,
+      "residual_ratio_score": 0.28541905010372626,
+      "stable_crack_growth": 0.688095238095,
+      "target_progress": 0.7071428571428572,
+      "total_crack_surface": 0.8692810457516361,
+      "work_to_target_extension": 0.08440316341015301
+    },
+    "source_variant_index": 4,
+    "status": "ok",
+    "variant_id": "guided_right_exit_hook_recenter_band_replay_plus_terminal_overlap_refinement_v004"
+  },
+  "artifact_role": "campaign_summary",
+  "audience": "runner",
+  "beats_phase1_benchmark": true,
+  "best_design": {
+    "contamination_status": {
+      "daughter_crack_score": 0.0,
+      "edge_artifact_score": 0.0,
+      "failure_mode": "functional_fracture",
+      "fracture_pattern_status": "valid_fracture_pattern",
+      "hard_invalid_event": false,
+      "is_artifact": false,
+      "is_contaminated": false,
+      "off_path_penalty": 0.0,
+      "policy_predicted_status": "",
+      "productive_signal": true,
+      "projected_fracture_progress": 1.0,
+      "reasons": [],
+      "secondary_fracture_classification": "neutral_secondary_fracture",
+      "secondary_fracture_reasons": [
+        "target_progress=0.707; projected_progress=1.000"
+      ],
+      "status": "accepted_for_competition",
+      "target_progress": 0.7071428571428572
+    },
+    "cycle_id": "s005",
+    "design_id": "guided_right_exit_hook_recenter_band_replay_plus_terminal_overlap_refinement_v004_tetris52",
+    "dof_state": {
+      "champion_anchor_shift": {
+        "parameter": "x_shift",
+        "region_names": [
+          "primary_guide_hook_field",
+          "terminal_recenter_band",
+          "terminal_context_cloud"
+        ],
+        "value": 1
+      },
+      "terminal_engagement_mode": {
+        "parameter": "density_bias",
+        "region_names": [
+          "terminal_recenter_band",
+          "terminal_context_cloud"
+        ],
+        "value": -1
+      }
+    },
+    "failure_mode": "functional_fracture",
+    "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c006_s005_fem_b2/round_000/tetris_fem_feedback.json",
+    "objective_value": 0.6001852311850173,
+    "score": 0.6001852311850173,
+    "score_terms": {
+      "branch_reliability": 0.6642808952186092,
+      "contained_branching_score": 0.4982106714139569,
+      "crack_surface_creation": 0.8692810457516361,
+      "daughter_crack_score": 0.0,
+      "delayed_damage_onset": 0.0,
+      "designable_crack_surface_fraction": 0.6642808952186092,
+      "edge_artifact_score": 0.0,
+      "edge_failure_penalty": 0.0,
+      "energy_balance_effective_75nm": 0.44265883892943825,
+      "energy_per_designable_deleted_element": 0.8429851252950038,
+      "growth_increment_score": 0.5,
+      "instability_penalty": 0.12380952381000004,
+      "interface_penalty": 0.13897280966767372,
+      "manufacturing_complexity": 0.10338368580060424,
+      "manufacturing_simplicity": 0.8966163141993958,
+      "off_path_penalty": 0.0,
+      "peak_force_reference": 3000000.0,
+      "peak_reaction_force": 0.5341290409979932,
+      "phase2_cluster_count": 2,
+      "phase2_cluster_norm": 0.05,
+      "projected_fracture_progress": 1.0,
+      "residual_final_force_curvature": 0.35,
+      "residual_final_force_reference_nN": 3000000.0,
+      "residual_final_force_score": 0.3717344687220435,
+      "residual_load_capacity": 0.32573010139294617,
+      "residual_load_capacity_raw": 0.08219249011091422,
+      "residual_ratio_curvature": 0.25,
+      "residual_ratio_score": 0.28541905010372626,
+      "stable_crack_growth": 0.688095238095,
+      "target_progress": 0.7071428571428572,
+      "total_crack_surface": 0.8692810457516361,
+      "work_to_target_extension": 0.08440316341015301
+    },
+    "source_variant_index": 4,
+    "status": "ok",
+    "variant_id": "guided_right_exit_hook_recenter_band_replay_plus_terminal_overlap_refinement_v004"
+  },
+  "best_design_id": "guided_right_exit_hook_recenter_band_replay_plus_terminal_overlap_refinement_v004_tetris52",
+  "best_score": 0.6001852311850173,
+  "campaign_id": "p2_c006",
+  "can_feed_agent": true,
+  "completed_cycles": 6,
+  "created_at_utc": "2026-06-12T18:12:16.781670+00:00",
+  "cycle_count": 6,
+  "evidence_pressure_trajectory": [
+    {
+      "cycle_id": "s000",
+      "evidence_state": "baseline",
+      "next_pressure": "refine"
+    },
+    {
+      "cycle_id": "s001",
+      "evidence_state": "valid_improved",
+      "next_pressure": "refine"
+    },
+    {
+      "cycle_id": "s002",
+      "evidence_state": "valid_regressed",
+      "next_pressure": "rethink"
+    },
+    {
+      "cycle_id": "s003",
+      "evidence_state": "valid_improved",
+      "next_pressure": "refine"
+    },
+    {
+      "cycle_id": "s004",
+      "evidence_state": "valid_flat",
+      "next_pressure": "refine"
+    },
+    {
+      "cycle_id": "s005",
+      "evidence_state": "valid_improved",
+      "next_pressure": "refine"
+    }
+  ],
+  "law_learning_summary": {
+    "core_law_guided_main_path_interaction": {
+      "inconclusive": 3,
+      "supported": 3
+    },
+    "core_law_metric_hierarchy_for_fracture_mechanics": {
+      "inconclusive": 3,
+      "supported": 3
+    },
+    "core_law_realized_interaction_field": {
+      "inconclusive": 3,
+      "supported": 3
+    },
+    "core_law_secondary_fracture_requires_mechanics_classification": {
+      "inconclusive": 3,
+      "supported": 3
+    },
+    "new_candidate:right_exit_band_load_sharing_recombination": {
+      "inconclusive": 1,
+      "supported": 2
+    }
+  },
+  "performance_trajectory": [
+    {
+      "best_design_id": "guided_right_exit_hook_recombination_v002_v002_tetris52",
+      "best_objective": 0.46719861824321807,
+      "cycle_id": "s000"
+    },
+    {
+      "best_design_id": "guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016_tetris52",
+      "best_objective": 0.5658842633908714,
+      "cycle_id": "s001"
+    },
+    {
+      "best_design_id": "guided_right_exit_hook_recombination_v002_centered_coupling_audit_v021_tetris52",
+      "best_objective": 0.5292785719282324,
+      "cycle_id": "s002"
+    },
+    {
+      "best_design_id": "guided_right_exit_hook_recenter_band_recombination_v002_v019_tetris52",
+      "best_objective": 0.5493578225956164,
+      "cycle_id": "s003"
+    },
+    {
+      "best_design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v012_tetris52",
+      "best_objective": 0.549838629006645,
+      "cycle_id": "s004"
+    },
+    {
+      "best_design_id": "guided_right_exit_hook_recenter_band_replay_plus_terminal_overlap_refinement_v004_tetris52",
+      "best_objective": 0.6001852311850173,
+      "cycle_id": "s005"
+    }
+  ],
+  "phase1_benchmark_score": 0.5916454931981011,
+  "phase2_decision_count": 6,
+  "phase2_update_count": 6,
+  "protocol": "tetris52_paper_v2_phase2_campaign_card_v1",
+  "raw_best_design": {
+    "contamination_status": {
+      "daughter_crack_score": 0.0,
+      "edge_artifact_score": 0.0,
+      "failure_mode": "functional_fracture",
+      "fracture_pattern_status": "valid_fracture_pattern",
+      "hard_invalid_event": false,
+      "is_artifact": false,
+      "is_contaminated": false,
+      "off_path_penalty": 0.0,
+      "policy_predicted_status": "",
+      "productive_signal": true,
+      "projected_fracture_progress": 1.0,
+      "reasons": [],
+      "secondary_fracture_classification": "neutral_secondary_fracture",
+      "secondary_fracture_reasons": [
+        "target_progress=0.707; projected_progress=1.000"
+      ],
+      "status": "accepted_for_competition",
+      "target_progress": 0.7071428571428572
+    },
+    "cycle_id": "s005",
+    "design_id": "guided_right_exit_hook_recenter_band_replay_plus_terminal_overlap_refinement_v004_tetris52",
+    "dof_state": {
+      "champion_anchor_shift": {
+        "parameter": "x_shift",
+        "region_names": [
+          "primary_guide_hook_field",
+          "terminal_recenter_band",
+          "terminal_context_cloud"
+        ],
+        "value": 1
+      },
+      "terminal_engagement_mode": {
+        "parameter": "density_bias",
+        "region_names": [
+          "terminal_recenter_band",
+          "terminal_context_cloud"
+        ],
+        "value": -1
+      }
+    },
+    "failure_mode": "functional_fracture",
+    "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c006_s005_fem_b2/round_000/tetris_fem_feedback.json",
+    "objective_value": 0.6001852311850173,
+    "score": 0.6001852311850173,
+    "score_terms": {
+      "branch_reliability": 0.6642808952186092,
+      "contained_branching_score": 0.4982106714139569,
+      "crack_surface_creation": 0.8692810457516361,
+      "daughter_crack_score": 0.0,
+      "delayed_damage_onset": 0.0,
+      "designable_crack_surface_fraction": 0.6642808952186092,
+      "edge_artifact_score": 0.0,
+      "edge_failure_penalty": 0.0,
+      "energy_balance_effective_75nm": 0.44265883892943825,
+      "energy_per_designable_deleted_element": 0.8429851252950038,
+      "growth_increment_score": 0.5,
+      "instability_penalty": 0.12380952381000004,
+      "interface_penalty": 0.13897280966767372,
+      "manufacturing_complexity": 0.10338368580060424,
+      "manufacturing_simplicity": 0.8966163141993958,
+      "off_path_penalty": 0.0,
+      "peak_force_reference": 3000000.0,
+      "peak_reaction_force": 0.5341290409979932,
+      "phase2_cluster_count": 2,
+      "phase2_cluster_norm": 0.05,
+      "projected_fracture_progress": 1.0,
+      "residual_final_force_curvature": 0.35,
+      "residual_final_force_reference_nN": 3000000.0,
+      "residual_final_force_score": 0.3717344687220435,
+      "residual_load_capacity": 0.32573010139294617,
+      "residual_load_capacity_raw": 0.08219249011091422,
+      "residual_ratio_curvature": 0.25,
+      "residual_ratio_score": 0.28541905010372626,
+      "stable_crack_growth": 0.688095238095,
+      "target_progress": 0.7071428571428572,
+      "total_crack_surface": 0.8692810457516361,
+      "work_to_target_extension": 0.08440316341015301
+    },
+    "source_variant_index": 4,
+    "status": "ok",
+    "variant_id": "guided_right_exit_hook_recenter_band_replay_plus_terminal_overlap_refinement_v004"
+  },
+  "score_gap_to_phase1_benchmark": 0.008539737986916207,
+  "shared_task_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/shared_task.json",
+  "source_paths": {
+    "cycle_decisions": [
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s000/phase2_cycle_decision_s000.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s001/phase2_cycle_decision_s001.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s002/phase2_cycle_decision_s002.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s003/phase2_cycle_decision_s003.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s004/phase2_cycle_decision_s004.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s005/phase2_cycle_decision_s005.json"
+    ],
+    "cycle_summaries": [
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s000/cycle_summary.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s001/cycle_summary.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s002/cycle_summary.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s003/cycle_summary.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s004/cycle_summary.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s005/cycle_summary.json"
+    ],
+    "cycle_updates": [
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s000/phase2_cycle_update_s000.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s001/phase2_cycle_update_s001.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s002/phase2_cycle_update_s002.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s003/phase2_cycle_update_s003.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s004/phase2_cycle_update_s004.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s005/phase2_cycle_update_s005.json"
+    ]
+  },
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  }
+}

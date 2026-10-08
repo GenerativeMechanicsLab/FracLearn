@@ -1,0 +1,72 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c006",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-11T19:47:36.285815+00:00",
+  "cycle_id": "s003",
+  "protocol": "tetris52_paper_v2_phase2_law_design_gate_v1",
+  "reasons": [],
+  "required_tests": [
+    {
+      "minimum_required": true,
+      "purpose": "keep the previous accepted champion or current baseline available for comparison when feasible",
+      "test_role": "champion_control"
+    },
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "Score exceeds 0.5293, with interpretable right-exit engagement and either stronger residual_load_capacity or stronger work/crack-surface spending without hard-invalid behavior.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": false,
+      "purpose": "One recentered realization reproducibly outperforms the champion control or lands within 0.005 while materially improving residual support and maintaining acceptable edge/stability behavior.",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "new_candidate:right_exit_band_load_sharing_recombination",
+      "minimum_required": false,
+      "purpose": "At least one recombined band row beats the champion score and shows stronger residual support or more powerful right-exit redistribution than v021.",
+      "test_role": "recombination_probe"
+    },
+    {
+      "design_role": "validity",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "minimum_required": true,
+      "purpose": "A valid row with neutral or productive secondary-fracture evidence exceeds the clean champion or approaches the Phase-1 benchmark while remaining non-artifact.",
+      "test_role": "ablation"
+    },
+    {
+      "design_role": "diagnostic",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": false,
+      "purpose": "A promoted descendant shows multi-metric agreement: valid pattern, improved or near-equal score, interpretable path, and no hidden artifact trade.",
+      "test_role": "diagnostic_control"
+    }
+  ],
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only a hard boundary/support/protected-region/rule violation, or FEM evidence of nonphysical boundary-dominated failure, would classify secondary fracture as artifact.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "neutral_secondary_fracture",
+    "productive_if": "Secondary/off-path behavior is treated as productive only if FEM crack path and load history indicate useful terminal-side redistribution or residual load sharing and the full score rises above the clean control without a hard boundary/support/rule event."
+  },
+  "status": "warning",
+  "warnings": [
+    "more than four active law roles may dilute the law-to-design test"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "blocked_move_patterns": [
+    "same-family-only perturbation",
+    "replay-only control",
+    "single-parameter ablation-only plan"
+  ],
+  "campaign_id": "p2_c015",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-09-24T06:07:39.503519+00:00",
+  "cycle_id": "s007",
+  "observed_change_level": "hypothesis_replacement",
+  "plateaued_context": {
+    "accepted_champion": "guided_right_exit_hook_recenter_band_constructibility_repair_v007_tetris52",
+    "flat_or_regressed_streak": 1,
+    "raw_artifact_champion": "guided_right_exit_hook_recenter_band_constructibility_repair_v007_tetris52"
+  },
+  "pressure": "rethink",
+  "pressure_reason": "valid performance is plateaued or regressed; local refinement is not enough",
+  "protocol": "tetris52_paper_v2_phase2_pressure_gate_v1",
+  "reasons": [],
+  "required_change_level": [
+    "mechanism_recombination",
+    "hypothesis_replacement"
+  ],
+  "status": "pass",
+  "warnings": []
+}

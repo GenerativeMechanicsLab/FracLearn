@@ -1,0 +1,1976 @@
+{
+  "files": [
+    {
+      "destination": "records/campaigns/controls/p2_control_no_prior_001/campaign_memory.json",
+      "exported_sha256": "55cec3fd5860d904dc1754b1f907eaac4f2822486b20ed5ce65c6ce8e9c77bb9",
+      "path_alias_replacements": 87,
+      "source_sha256": "493e865af9590fd7c6200e7d991630e925eb42326772eb02162953eb618a946a"
+    },
+    {
+      "destination": "records/campaigns/controls/p2_control_no_prior_001/cycles/s000/geometry_gate.json",
+      "exported_sha256": "085c7aed2d5fc8421140b5e28d5b87c3dd977817a3855c5d33e69ec92f26fc83",
+      "path_alias_replacements": 5,
+      "source_sha256": "cdab2888a8ac28a511b6c15b8a344c30a18cc5b98de3c4c9351cbefef5932e75"
+    },
+    {
+      "destination": "records/campaigns/controls/p2_control_no_prior_001/cycles/s000/phase2_cycle_decision_s000.json",
+      "exported_sha256": "3be11f953afcd9123e11a0e0cff1b471613fd7c695eea3798d19fc9a40346b3c",
+      "path_alias_replacements": 4,
+      "source_sha256": "a8ab9483ce7f5c72ef91dfeb1471433e6ae61d9819060b637e81c941aceb1538"
+    },
+    {
+      "destination": "records/campaigns/controls/p2_control_no_prior_001/cycles/s000/phase2_cycle_update_s000.json",
+      "exported_sha256": "89bb0eaa537e7a1918a638e7659aa837868939711cbb7fda3b32f7446db6a174",
+      "path_alias_replacements": 7,
+      "source_sha256": "43d83e40cfde8a03b5bb29e33e7b1459232f9f8211f06e04820d6c07551355b3"
+    },
+    {
+      "destination": "records/campaigns/controls/p2_control_no_prior_001/cycles/s001/geometry_gate.json",
+      "exported_sha256": "35ba1b5c22caa60823a5034c7b9a86fff3dea1eaf7309e367def4ad49f5a8028",
+      "path_alias_replacements": 5,
+      "source_sha256": "8163494a9cf0dea509a257073c78ce3b13603aac3be19e94ddf910efecef7533"
+    },
+    {
+      "destination": "records/campaigns/controls/p2_control_no_prior_001/cycles/s001/phase2_cycle_decision_s001.json",
+      "exported_sha256": "4174c4207e2ef1c19b515a6a43249f31c4a48862cce594410daa892f21a7dd8a",
+      "path_alias_replacements": 4,
+      "source_sha256": "8473b752fa211ba6574daf81515348b5f6008eedebc13b807aba988a3de5659e"
+    },
+    {
+      "destination": "records/campaigns/controls/p2_control_no_prior_001/cycles/s001/phase2_cycle_update_s001.json",
+      "exported_sha256": "6e21544e8bb12eda84c99c69ab52315032ea5a3b260d644d54ec88c7ffeb53cf",
+      "path_alias_replacements": 7,
+      "source_sha256": "a98b5706d6e93e962b045cbab42ea01992e04d94ccba71a0ab8d12a9145237fb"
+    },
+    {
+      "destination": "records/campaigns/controls/p2_control_no_prior_001/cycles/s002/geometry_gate.json",
+      "exported_sha256": "d35947dfe077fc2612bd617a1a3e9bb215c015032eba283f2d46f6429ff30782",
+      "path_alias_replacements": 5,
+      "source_sha256": "7a7de5dbe8d7a6bf94887ec297d84240ac57c0397c9dfd576a25970e3fa05c16"
+    },
+    {
+      "destination": "records/campaigns/controls/p2_control_no_prior_001/cycles/s002/phase2_cycle_decision_s002.json",
+      "exported_sha256": "a4d4ccd45da3ef576675ba2a8391bed6c6ea7048229c7d68ed48f5c2404d7191",
+      "path_alias_replacements": 4,
+      "source_sha256": "7fe823f7b0c7f9b7d74bdd293c9cde7ab1a9216c844ae6d56463a0d89b60e131"
+    },
+    {
+      "destination": "records/campaigns/controls/p2_control_no_prior_001/cycles/s002/phase2_cycle_update_s002.json",
+      "exported_sha256": "da157e34f917ca41cfdbdac9bf70903aefccacfca8ca54a9800042bf1727d346",
+      "path_alias_replacements": 7,
+      "source_sha256": "b915a36341b36eafea0a7d0f0398469623c1a8579801a5eae0ad9ffdc0a49898"
+    },
+    {
+      "destination": "records/campaigns/controls/p2_control_no_prior_001/phase2_campaign_state.json",
+      "exported_sha256": "05313b216c79135a27d4238456f243af653aef8daa1bbff86876269e42cc5670",
+      "path_alias_replacements": 13,
+      "source_sha256": "6c3485b9474cb67ada733fa8598affb641ee29e18da2724e00ef56482286c93c"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c000/campaign_memory.json",
+      "exported_sha256": "695c985ee915a2fd1ed35e2180c64f2e260ca541340e203e982853475af00656",
+      "path_alias_replacements": 124,
+      "source_sha256": "800bb01655e78a9c6f7f56b280b3d89d4776d41f4bdb0948482838b6a8cdc55e"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c000/campaign_state.json",
+      "exported_sha256": "1a8dc59abc87ab2f9b2d01900716a874a404be26db03731964b524766b155df4",
+      "path_alias_replacements": 3,
+      "source_sha256": "a69dd8ee68f6f2004cbb9360f83e897d082bcb87b8c7f5f7f6b1910cb0aa62d0"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c000/cycles/s001/cycle_observation_state.json",
+      "exported_sha256": "0447a48a61b4c8dc21812d575f19605eb2a36b645e30c119047cff340782c955",
+      "path_alias_replacements": 3,
+      "source_sha256": "66a80babae3d58edb3e941ea0006ef60096be85c7a9dd37190b999139bed65b9"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c000/cycles/s002/cycle_observation_state.json",
+      "exported_sha256": "c360ddf55929a3b227f9e00cecff066d9080b8d616605686d7d3c76e79426f8b",
+      "path_alias_replacements": 3,
+      "source_sha256": "412c5bbf3290f67346e5b97affa3cd8a7928d025b65bdf1a87a4decbf49a8ca4"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c001/audit/CAMPAIGN_HUMAN_AUDIT.md",
+      "exported_sha256": "078dc6d09004dd55c01f0df4420134ffa709f6076dab9073c7742d6f22035a88",
+      "path_alias_replacements": 5,
+      "source_sha256": "810460437158f202a1780f53e1d804ac42274ed795e7daa7c2ce13893c7b91ed"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c001/campaign_memory.json",
+      "exported_sha256": "76528c2f416157e91446195cb130fb8713c54c030be8037dc414b909f67187fc",
+      "path_alias_replacements": 124,
+      "source_sha256": "84687370b15bb8377f4d3e8b58691cb188e9ffa41a2d839ed9e7c2d87bd72e30"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c001/campaign_state.json",
+      "exported_sha256": "711252397f31b4bf3111141af6d3b40ff67f9a8360af2f43d49f6f0394ceb7b6",
+      "path_alias_replacements": 3,
+      "source_sha256": "7de61faaa8b6c0c7691cc32764e0dfc03177183c76f4f2c13e3073094b676574"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c001/cycles/s000/cycle_observation_state.json",
+      "exported_sha256": "a84e1c3cf82ab983f780995b5bd9bedb7686b97dfbfc416a9c050c2667ee7514",
+      "path_alias_replacements": 3,
+      "source_sha256": "c0ec2adae14d9d690bb55bb33bf8d450b389ee6feaaad2195fdee47c8221e861"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c001/cycles/s000/geometry_gate.json",
+      "exported_sha256": "be684b5ffb1fbc5668294e1f5990f4fcfd8f3e512a04a8317b8283e570b723f2",
+      "path_alias_replacements": 5,
+      "source_sha256": "f334b82efda708ad1e98f5392c65f0e014b22ab487bcda8363028e071b508a2f"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c001/cycles/s001/cycle_observation_state.json",
+      "exported_sha256": "a04dccc1fd30e8c6f2ccbf29027d53493861db963196fc13e00bc6f918ea3988",
+      "path_alias_replacements": 3,
+      "source_sha256": "ce17f64bb90d802b86bbb8647d64a5308653a9869b48a3dd8d4ab43d8486a549"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c001/cycles/s001/geometry_gate.json",
+      "exported_sha256": "10d1e6044e3e6d98e9d53d1686c1cbe8c6a86313ef0f68e560441b3e32297d04",
+      "path_alias_replacements": 5,
+      "source_sha256": "86b0cf1b0d7a16c50845452564275c14a6f78546cea7957ceb69d40ad15fd589"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c001/cycles/s002/cycle_observation_state.json",
+      "exported_sha256": "16bb433f90adaf2df446c397ab3c8c90a64dae85bf4ddd060395580b80a529a1",
+      "path_alias_replacements": 3,
+      "source_sha256": "70c366d1c9b0fca6ad6b536b9a32138d9a9f2f2f586ac1a00f7b02ae4c12975c"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c001/cycles/s002/geometry_gate.json",
+      "exported_sha256": "5d17cf09c35465d4e97a8825cb00f022313b97e153e903f482a1896f26fa2b25",
+      "path_alias_replacements": 5,
+      "source_sha256": "f2820c6f0e2ca8660dd2c7b60f451ec1eebddcb3376f47dd8bb8934a3304d972"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c002/audit/CAMPAIGN_HUMAN_AUDIT.md",
+      "exported_sha256": "cb8ec983d0e07884e1d3f3b502e6cfe2a3cf306d17f0b4a080b832673c7463ab",
+      "path_alias_replacements": 5,
+      "source_sha256": "83685452455c58ed96d25a742499f963ae06907cd907e304f6c649dbe864c2f4"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c002/campaign_memory.json",
+      "exported_sha256": "9ada9accdc1e10a419d941030a68e303920ce5bc54195851c6326349a4f53d7a",
+      "path_alias_replacements": 124,
+      "source_sha256": "879308300ea6d4a8d8f10f770d951837a89f9537428aecadbae562986b83bb39"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c002/campaign_state.json",
+      "exported_sha256": "7c62e957bf02d0466875adbef58aeea8e968735d341c39e5fbd87bbf77b18774",
+      "path_alias_replacements": 3,
+      "source_sha256": "3073844cd357941189d32bcea145c74593702f5b296a40b243ed5ff7f14f7c9a"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c002/cycles/s000/cycle_observation_state.json",
+      "exported_sha256": "5cfc35677d26843d8eb9a7a1aadc7bde22a3dbf7f1519d11fbe16dde4e869ab1",
+      "path_alias_replacements": 3,
+      "source_sha256": "b648585c3f56259a571fcb25e33e2b0f0071989ff9a6d36a72023d23f4a738be"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c002/cycles/s000/geometry_gate.json",
+      "exported_sha256": "34a224f3d6b260b3cdb7e8af814bbc14137627412948b24d02aec9e1d9e2f316",
+      "path_alias_replacements": 5,
+      "source_sha256": "881b0f24a9ed6eb9cbfafcafd50beab3676d53e68733cacf5527fb471ce2fb51"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c002/cycles/s001/cycle_observation_state.json",
+      "exported_sha256": "62c30b5d98bc690d91b4f08a21641b4714b0c3853d8aa74bb8c85908e01868fa",
+      "path_alias_replacements": 3,
+      "source_sha256": "fd0f15f7c6562845a11a29fe1b825560f326dcb7c63033bdfdfd2142758a12f7"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c002/cycles/s001/geometry_gate.json",
+      "exported_sha256": "16030aad6994a32dfb3236f324bacd8d27cdbb4c79d14ea3ca692fffb1966013",
+      "path_alias_replacements": 5,
+      "source_sha256": "23be3f262ba1b3adbb19586d47d85384ca4f7d5d6fe93e0e51ea33b1126e7442"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c002/cycles/s002/cycle_observation_state.json",
+      "exported_sha256": "b6e86a9e20368b970ca2864cac422438ad068e1a8bb58163b7f694c60c62ff49",
+      "path_alias_replacements": 3,
+      "source_sha256": "acc84e8ae650ce8e71d610290a45524cae16d0a03c38752e81d5740ae7e8b263"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c002/cycles/s002/geometry_gate.json",
+      "exported_sha256": "45af3be534728b79ab29ba071e2ab7fd88f89914cd9d948127f85ad2935a8458",
+      "path_alias_replacements": 5,
+      "source_sha256": "8cee0ff8c8550aa77840a9c8589fbac4b390aff57181e82b0222115afe8a5d8f"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c003/campaign_memory.json",
+      "exported_sha256": "e973466fbe60cce01905ce90ae18c0505013d543ecb10664d84e47897926221d",
+      "path_alias_replacements": 124,
+      "source_sha256": "0046cfed4a2a67671f1aa3b203adeeec4849018335d02590b1fe8472d1be79cf"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c003/campaign_state.json",
+      "exported_sha256": "ff02c61f48d633cfe11aa6848fa4176ae32038d89ada4bcf1f32d336c2c85cec",
+      "path_alias_replacements": 3,
+      "source_sha256": "edcf2f1de171f7f8f3904717666c05967e2b359a51c72d5b0ad56fcd6d6c34ba"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c003/cycles/s000/cycle_observation_state.json",
+      "exported_sha256": "745af94909ae3e06f2ae58f9e5f6da5aebd8f28deeba550dfabb04c3a857559d",
+      "path_alias_replacements": 3,
+      "source_sha256": "d8e9d92a8006e1f28811de16a73369fe575a83144b2f7f920925e7c6cf211604"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c003/cycles/s000/geometry_gate.json",
+      "exported_sha256": "a32137ce4edbcade04fee017d1b869780084767e7e234331ea33c39558731a9f",
+      "path_alias_replacements": 5,
+      "source_sha256": "f340642d5e7f1114a7c45516ae3e34ca3ded53b452ab135d774b22575473fa0a"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c003/cycles/s001/cycle_observation_state.json",
+      "exported_sha256": "f5f825feed956cdb46336921c5f94aee9ee670b8351827aacc4957ea6b9eb23f",
+      "path_alias_replacements": 3,
+      "source_sha256": "1e467ffbf43e3bfb9931f9f69be27025f4bb90f994fedfe48533d787ffc760c2"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c003/cycles/s001/geometry_gate.json",
+      "exported_sha256": "e4f26aaed19fe619474d70905f8260a62dd7947d2d7ecab49bbedb2377a0c68e",
+      "path_alias_replacements": 5,
+      "source_sha256": "c0fa9ea9027de00f41808da331780191b6c9b7ba7999b37b34b04f41c082bf68"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c003/cycles/s002/cycle_observation_state.json",
+      "exported_sha256": "f077a261f98b76441b1b2a86ca1b5bc391280ab913ba4e61c1a6c2329e0402bf",
+      "path_alias_replacements": 3,
+      "source_sha256": "47f82afd929899c0ed6e0c1c31fa6cc04324397af18eb8955e44286558d56eb7"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c003/cycles/s002/geometry_gate.json",
+      "exported_sha256": "f753556ec112e7b280899419e5cc07f6040abf62a8caf5afc4ee8ed8d775b186",
+      "path_alias_replacements": 5,
+      "source_sha256": "0ff8db2fce9799d3d9fd8403dee84c21e06c028c0905335ffcba0abcd4ff4b32"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c004/campaign_memory.json",
+      "exported_sha256": "4d6df10821f52e56bf748d182ca7639e24b7e22869f50f0627f1a8d1ea84a425",
+      "path_alias_replacements": 124,
+      "source_sha256": "ba5162c1e9b65c114ad2a420a836a52d5f3b835a963e147aa21225cfd1105720"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c004/campaign_state.json",
+      "exported_sha256": "58899d97d4ab349d2da3aaab88c1d659df49d2b9ad7357bf31898c3abbd6a83b",
+      "path_alias_replacements": 3,
+      "source_sha256": "3cc54d951f66fbcf9193cf8d765a0d76af760f92d821fa0f8c723437f9fb127c"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c004/cycles/s000/cycle_observation_state.json",
+      "exported_sha256": "82b5bf7e32d590b943b2ed1d98b7887260c57e0a56b053b983c8309481e3e195",
+      "path_alias_replacements": 3,
+      "source_sha256": "873c9ff167244efd1c73c97e9ae6684110674a70365a486cff5d5f94ca84083e"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c004/cycles/s000/geometry_gate.json",
+      "exported_sha256": "c923a8620ad1357dd7d5510f0f77dd0999837b69ecbfca429f53a5179338f61f",
+      "path_alias_replacements": 5,
+      "source_sha256": "2ffd2c5e0afc592b786130dcc37960190b8535fb7c5e083d9fd83b3d0bb640e3"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c004/cycles/s001/cycle_observation_state.json",
+      "exported_sha256": "14755e16d59939d2116e3b457957efe7ffbc0fe290064f6653e761c5e36975bc",
+      "path_alias_replacements": 3,
+      "source_sha256": "e5ae3f7bc6bfb77c1063874b264f3cc91e6eaa2a5f4068df19c98865efaaa8c3"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c004/cycles/s001/geometry_gate.json",
+      "exported_sha256": "0df555c5822e6305d7be8122c5a81963c3254495d7ff0b8bde0765460946bb24",
+      "path_alias_replacements": 5,
+      "source_sha256": "b9916561d266651010a467f1d66ba8c5fb23c019c33883415d6b5dbe39c194c2"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c004/cycles/s002/cycle_observation_state.json",
+      "exported_sha256": "d5d2f2a610cc9f2403287d0bdaa3fce45368452310da21dd65413755befb47aa",
+      "path_alias_replacements": 3,
+      "source_sha256": "cb8ccda76356d53548c47e29b657742a422e450fc11af89837cc27936fffabf8"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c004/cycles/s002/geometry_gate.json",
+      "exported_sha256": "62ec135d4b04b1149245830c1392ec272ade94eaf16d2619cee1ed5b453a69a7",
+      "path_alias_replacements": 5,
+      "source_sha256": "e9fe529ee2ccd2b2959773c117c8e750f1be6d15b140b05a87f11b70626a1535"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c005/campaign_memory.json",
+      "exported_sha256": "1e7da56fd47fd923792b3f3d2f6bd8d237a576cf017c4162b44274470bbe5b34",
+      "path_alias_replacements": 124,
+      "source_sha256": "1aeb689153fb9f875a43bd1e0cc2d817d4a9d3148257a7725f08846387f40120"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c005/campaign_state.json",
+      "exported_sha256": "4bc0e1ac3859b8f72c39fd0ba71b5516679235452c36774161298bb172dafb90",
+      "path_alias_replacements": 3,
+      "source_sha256": "44db6fbe736889e7c729c8074b626aa9acacc2f689ed2d097cd7c7cdce58bb54"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c005/cycles/s000/cycle_observation_state.json",
+      "exported_sha256": "db63da996ff6ecc883759e1b6b5f3a71fdcd509653913d98bab55e76ff608911",
+      "path_alias_replacements": 3,
+      "source_sha256": "61c85e33c62b3eab6de66e5bf1ab48b8010c448df8178953bc31880345ffd8aa"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c005/cycles/s000/geometry_gate.json",
+      "exported_sha256": "e6c8cfa03bd37040f8a5c2c018511de2eba042890bfe6a3f05a9d4ee7b5f4504",
+      "path_alias_replacements": 5,
+      "source_sha256": "caa41fe8d3346c9c56f56ab26eda69a2903b1afd48cf86de3e1fb5dc976ba94e"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c005/cycles/s001/cycle_observation_state.json",
+      "exported_sha256": "b060c7d992ce0d245af55261d2bdcd154291b8cbad0f4bc1fed23ea69f650d5d",
+      "path_alias_replacements": 3,
+      "source_sha256": "a07b47860d8825e9cf8f035700651344fe40c7aa82142a525a9bfefcc6bd2556"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c005/cycles/s001/geometry_gate.json",
+      "exported_sha256": "6044a22daecc40d5de8eec85ecd6e04629a3946b0f320c673cdaa97ac1100277",
+      "path_alias_replacements": 5,
+      "source_sha256": "4b4d13f39998fa7bc136fdf9c4795594b44d098807dc4d1085b6dbfb89239126"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c005/cycles/s002/cycle_observation_state.json",
+      "exported_sha256": "b5f23e2c7612ed14e5205d2461c21b53263ab3364ac20e310e9cd0d7cfca0d89",
+      "path_alias_replacements": 3,
+      "source_sha256": "d730a7705b3be8e8675983b94278fca0f51880ea2c4a9980f79ea60e13f6bbf8"
+    },
+    {
+      "destination": "records/campaigns/stage_I/c005/cycles/s002/geometry_gate.json",
+      "exported_sha256": "eb628090969c4cd00bae0f100db6cfee5c58b4c1245c688ded27b593b8a13b56",
+      "path_alias_replacements": 5,
+      "source_sha256": "257f62321d02504d8c22cebb3f60aef43a59af73705ca04303d3bea349602809"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/campaign_memory.json",
+      "exported_sha256": "8e8ccb5ef35c9d20f57687f3c9d501e136a76d1bc7213860657a2f3210774a4a",
+      "path_alias_replacements": 86,
+      "source_sha256": "d395e342ad03f418d198778dab422563ab3e12a13ef6558f654a3eba23b8ee1a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s000/cycle_observation_state.json",
+      "exported_sha256": "06fc0a76e5b1465732675e382bc9b5a9e9946b91a2be22de0c88b902b65ec24e",
+      "path_alias_replacements": 3,
+      "source_sha256": "19be01529584f48d122169057bf62acec805edb48ca0233af4db585686610a90"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s000/geometry_gate.json",
+      "exported_sha256": "ce3dea053cbe0740ffbfc037fb091a014e748cfc3646142e4d728af07e52bc7b",
+      "path_alias_replacements": 5,
+      "source_sha256": "15ecfb0eaba8c006d2d91d66450bd09608687b5a14516365c0f13661829753d5"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s000/phase2_cycle_contract_s000.json",
+      "exported_sha256": "96218523f48c26eb8c6ea1a03d18d2aa3ed2173f0f2881c16560d43bc25a0cb0",
+      "path_alias_replacements": 4,
+      "source_sha256": "3ed7aa265326e9cafe63e254d7e203edd658d930154b20e0351127b56f6b9f19"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s000/phase2_cycle_decision_s000.json",
+      "exported_sha256": "0e1406f1628c2e89c8c22a60086c0984d6edc2634a0f45d4683557886d02949d",
+      "path_alias_replacements": 4,
+      "source_sha256": "b3a262c9713a579709a9a9e0ae0d26be850828120bcfa05458d36e190feb5d2f"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s000/phase2_cycle_update_s000.json",
+      "exported_sha256": "21db3ef65b95c2fef4d631d57c1c5dc6edf717171337b5477fc4c6c4207ab4d7",
+      "path_alias_replacements": 7,
+      "source_sha256": "9676ebb45fe253b5bafde8034b9692eb126fd946d8dd756b7b0219a5773f8a71"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s000/phase2_law_design_contract_s000.json",
+      "exported_sha256": "e2a7e701382e696f7acd65cdda4d054809c48bb8992714a26be018c2e8b51d38",
+      "path_alias_replacements": 1,
+      "source_sha256": "0396e08bdd957f9365109f3afbb9022a687e02d807ec584d01736b4ae52fdffe"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s001/cycle_observation_state.json",
+      "exported_sha256": "3fa0941ece956370e9b7123c3109a1f66397c7a2fdbeb7beef838f0c7e2dd65b",
+      "path_alias_replacements": 3,
+      "source_sha256": "52459e8a45b4015ed7ca3502d2190812ef9a0eaf8c2f9d13d95b54de59bb267f"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s001/geometry_gate.json",
+      "exported_sha256": "762fd8f63a2ce5d815c5cb7139c13af0af07c4f4510fa8f2d9df523387498dc3",
+      "path_alias_replacements": 5,
+      "source_sha256": "11b47c548e40c90aefa8ed869bfd63eb7d40cbf71176fb90659d81af7ce07557"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s001/phase2_cycle_contract_s001.json",
+      "exported_sha256": "74bdbf41af85a4e1234b8bec99d1cdab40fcb6b77b1d583d93799b75041b94fe",
+      "path_alias_replacements": 8,
+      "source_sha256": "044408251d72e4403fdd3b137ce2fa098b2f294dc1985af469e8d9cb68b4aabf"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s001/phase2_cycle_decision_s001.json",
+      "exported_sha256": "4b280a094fb006a9dce15753c6f35fe89212f7a7f1445e7840c68f753cf21606",
+      "path_alias_replacements": 4,
+      "source_sha256": "6f504e2eddc6644e2afdc2812e429fd4454187e0add1769caf2b6af634f066b5"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s001/phase2_cycle_update_s001.json",
+      "exported_sha256": "69426da0e0973e0783ac37ef0d0c697ef08ff544b563a00d834574beddfd417c",
+      "path_alias_replacements": 7,
+      "source_sha256": "2ccc1f03c8b3849b4be957b1be2be30537e94976b2b63b14e1e34f72d0b87a33"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s001/phase2_law_design_contract_s001.json",
+      "exported_sha256": "41ecea947a826829eaf64d34a71bd572d2da24098751db9b58f6fe526012f334",
+      "path_alias_replacements": 1,
+      "source_sha256": "a000ddf96b4b1da1d55b1d8d78e6248c3eaa9ba6f453dfff82c7e57f328c718a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s002/cycle_observation_state.json",
+      "exported_sha256": "ae7a4140a92def87453efa0f6217a0ec46e8e3093d667bc06e399b4ae8e8a33d",
+      "path_alias_replacements": 3,
+      "source_sha256": "6c8133fe146c1b30db0568e6e958c6426ad5b4f9cfcbe8e4bd0e6dc7ea09f05a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s002/geometry_gate.json",
+      "exported_sha256": "50e0ec4517e6a5190289fcf3ccbb3c26a951ba1f98072bae77aa0b0423d234e6",
+      "path_alias_replacements": 5,
+      "source_sha256": "96af7875e527c72ce55230b5ff5bad3c35c9d85ca155d4d9f41ef94e5bf6ccaa"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s002/phase2_cycle_contract_s002.json",
+      "exported_sha256": "c4ac4f73d28b8b6daf2c03372c10b362c4b82edd63bc9f63c23ee81a35787128",
+      "path_alias_replacements": 8,
+      "source_sha256": "22fec53483e2b81fbcaacae5062af56f457fb9c897d5ca08a8df7d4f50a12b16"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s002/phase2_cycle_decision_s002.json",
+      "exported_sha256": "d5b603a13aac01f12660b0ed8d582c038bc9e542aefed7f330407f102f4dba2e",
+      "path_alias_replacements": 4,
+      "source_sha256": "3e8b9b4d32e74ce576f91a757413f3cff7c4d4ff99b81341355e03df80072795"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s002/phase2_cycle_update_s002.json",
+      "exported_sha256": "fb8142df42fd43a56ce926f1318964eafd4d88c1cd49d9b70b6622c33861b2d8",
+      "path_alias_replacements": 7,
+      "source_sha256": "b3faa9384948fb3233032ffdf91a5c21169d3fb5a1426ec6adb9a162d4c0612f"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s002/phase2_law_design_contract_s002.json",
+      "exported_sha256": "dbec7a4476ed0b22e0b1fc2317141e4daa314e0a4679d01778687538d970b810",
+      "path_alias_replacements": 1,
+      "source_sha256": "db58ff56a829a5eadfafbc32faf0701add081a3631ea9fea430631671b8bfbf8"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s003/cycle_observation_state.json",
+      "exported_sha256": "7ec34054b67ffc77e24d8ff5f9fd510c18ea6def8f6f329ea7e0fef0da4bf71a",
+      "path_alias_replacements": 3,
+      "source_sha256": "ca966293f0e599235973cacdd2a3260e296896e35e13d4e6361d7efaa02dfd2e"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s003/geometry_gate.json",
+      "exported_sha256": "15a3498765fbd8f6d85c008a219dc23961826b5c686e50dbe279a230d5187899",
+      "path_alias_replacements": 5,
+      "source_sha256": "7a40a23396f10074c81c04662555be92a5fe5e3ed1619c590cf7ac5badda65da"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s003/phase2_cycle_contract_s003.json",
+      "exported_sha256": "6ffa74e56835a7b92c500a41f8579890fd46b852c3e92a130e5335f58c040a6e",
+      "path_alias_replacements": 8,
+      "source_sha256": "141cdf1c02146dfc5a2a1ea180f7252f0642a866666f24017b4eb6da78246810"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s003/phase2_cycle_decision_s003.json",
+      "exported_sha256": "4d8c5ec433f8f228d2b5775175a19d0c1c3e26b58fe0ea6ec35f3cdb7536360e",
+      "path_alias_replacements": 4,
+      "source_sha256": "f606bf1b5e4ddd8bb83d116eb4f1ab17686575dacefbe0410ef62d1c45b150eb"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s003/phase2_law_design_contract_s003.json",
+      "exported_sha256": "c1c02bb1d081bc56e274a5a6f0323b6791b1d297468dd32ad1628fcb2b56a0fc",
+      "path_alias_replacements": 1,
+      "source_sha256": "2dc4f271ceb234d54753fbe3a70ae0664c2020d0461ef9f543801102eca4b848"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s004/cycle_observation_state.json",
+      "exported_sha256": "f81dd2ce6a9a78d5b177a7bbccd386d0f2d6861d223de08608869c615f4cab02",
+      "path_alias_replacements": 3,
+      "source_sha256": "497e341b0f9e10c0d86752a9706112289b1be51e8d493db9031a2abb38c2b6fe"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s004/geometry_gate.json",
+      "exported_sha256": "bf684a596b489d64f8497fabd39a833514991f712ce328818b69de589fe875a0",
+      "path_alias_replacements": 5,
+      "source_sha256": "3cddd9f5d896c9a4515cd88e48b86313d4c3ea6b975b9f760403d0d2aba1452c"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s004/phase2_cycle_contract_s004.json",
+      "exported_sha256": "f386f233ecf4c724c98ffae99b0daa5bbdbce15284e1d430fa2c1a9a18b30d25",
+      "path_alias_replacements": 7,
+      "source_sha256": "110e4f7a5615212a56582f447f57833ad42959a7fcc466ce249d8a6bb9ba2795"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s004/phase2_cycle_decision_s004.json",
+      "exported_sha256": "332750cab372d551baa13f5b44ab27c72ca1f29b38d411e2a92373018b7f008e",
+      "path_alias_replacements": 4,
+      "source_sha256": "703af58864703800b4f9ccfec6d8b8305ee14c67b7acac2c70c8d7958745cf0b"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s004/phase2_cycle_update_s004.json",
+      "exported_sha256": "7346a31d430900d56d80cc9a2a477aad440db47e6746ba665bcde4b96cd22bab",
+      "path_alias_replacements": 7,
+      "source_sha256": "e305620bc758ecc5c868bb1086ed9dc45e54072eab052c0f94323d7dee81f199"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s004/phase2_law_design_contract_s004.json",
+      "exported_sha256": "d2cd906c9197247e2b2a9fbbf2ae6326d14894db9132dcdf6622ee58f4db5b04",
+      "path_alias_replacements": 1,
+      "source_sha256": "7022de63d4a959ceb611ba2de2be6941192e9036bfbe6dda91c3e747c92205ae"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s005/cycle_observation_state.json",
+      "exported_sha256": "7a427595cd3f919b7b10b0027f1023706d89aa0763f32e410f792ac0d9815eab",
+      "path_alias_replacements": 3,
+      "source_sha256": "73c8f05da03dc3fd0263403f6bd0a5c3928aaa9e900a82c7b97f8715cf115660"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s005/geometry_gate.json",
+      "exported_sha256": "7326072231005676f2301a35014b54ca57e4ceb4d5e1fe0b3bce1b0667fa60d3",
+      "path_alias_replacements": 5,
+      "source_sha256": "fb6caf9f0c792a4b770b5b5cbbfdebe81ac10b409aa2a81b83f8e9b938a8631a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s005/law_application_plan_s005.json",
+      "exported_sha256": "2ad617acb057486e1aca1dfbe80ab753d6b5a22e5dc14dd79593fdb5dc38b9ab",
+      "path_alias_replacements": 20,
+      "source_sha256": "652d60373c8c27e5a526bf80574cdbcee37fcb530ca27a20f51807d14f4fa4fc"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s005/phase2_cycle_contract_s005.json",
+      "exported_sha256": "5e135a1e49691d35c488f541c1b959f99a1523e50f720fcf2ba0829482568866",
+      "path_alias_replacements": 47,
+      "source_sha256": "a585ebfa4dac29ec1561ec70da41beff0414202a7b16d66f9465b41e93e0cc35"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s005/phase2_cycle_decision_s005.json",
+      "exported_sha256": "3e1459fcda7864e729ec439685920750566689c29dff39cae924fe7f2f104d2a",
+      "path_alias_replacements": 4,
+      "source_sha256": "33163a7860cf90f3b53ffe2faa77be655a157d56f764b4628f633a3f3b0bbb0e"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s005/phase2_cycle_update_s005.json",
+      "exported_sha256": "960faefe140bdc30ab91684d6da3c6b3c1e91587a2d1ee450306a6b5fbd27eca",
+      "path_alias_replacements": 7,
+      "source_sha256": "3081d6e6d014141da1f5ee152186aea7e52889de48dfc92a53f77826a10ad475"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/cycles/s005/phase2_law_design_contract_s005.json",
+      "exported_sha256": "7bffeedd911b4a0e8d31981d1347ae7e89ba817300ba9c2c2887de188df196e6",
+      "path_alias_replacements": 21,
+      "source_sha256": "101f9fbffd0598608cc7589ed2e827b7eda0ff7830a3074874890b144ee152b3"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c006/phase2_campaign_state.json",
+      "exported_sha256": "e4093d7299066b49201fae4ae115533c5f7baa26f1844a35ea80fafc21ed2861",
+      "path_alias_replacements": 22,
+      "source_sha256": "6304a53a3fd62419a4ba6da502702b80056ec28b18832cc85cb41dbc96c3ee9c"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/campaign_memory.json",
+      "exported_sha256": "b3250d3c4122e5fea9aa14a09fcc0a854aa4f0f8a0c9b08f7b135804d377cac9",
+      "path_alias_replacements": 83,
+      "source_sha256": "d9e91b936a070197ca9a22244b5221d567132d5912277eda5aa6124c8308aeab"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s000/cycle_observation_state.json",
+      "exported_sha256": "81318c14169c675f883904fc150845ce65d108e38558109557783687bd35f753",
+      "path_alias_replacements": 3,
+      "source_sha256": "641ace6b2284c373a464cb0eb330016da1f3b6beee495283299c2ba76700eef8"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s000/geometry_gate.json",
+      "exported_sha256": "85f0eb721c86eedb3fc5ac2b5f0e1cb27c68e0ade2390d0a9ae9283699a324d2",
+      "path_alias_replacements": 5,
+      "source_sha256": "6e5543123aaf5a7dc8e5cb87b4ec2046cc6a538f212b5163fc7e4856f787790d"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s000/phase2_cycle_contract_s000.json",
+      "exported_sha256": "d9d92a943f7bc357fdd626412184911fb82b67170e22a047a3e2eeeb24f22c46",
+      "path_alias_replacements": 16,
+      "source_sha256": "ed2a82611e02db78c475874c097782840f93bdece21378bec628e7733e2fda9a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s000/phase2_cycle_decision_s000.json",
+      "exported_sha256": "f482512c44e83b13ceeff719aac6504c885fc1c3c6a8fb67e747c29695996ed1",
+      "path_alias_replacements": 4,
+      "source_sha256": "5c73721f3f924a6393d037c60bff69bf07c42cd7b6ff03bb0f217ea95a0bf09a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s000/phase2_cycle_update_s000.json",
+      "exported_sha256": "3fb7d45781377262116133fac1d49bb744d62af6941bd3ee167ab6e88870f98e",
+      "path_alias_replacements": 7,
+      "source_sha256": "f35b48789a6421f674d6180581a964ccadf198523262c2a9c42a06e2a66265a6"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s000/phase2_law_design_contract_s000.json",
+      "exported_sha256": "67d694ddfde8df1cf7d1c7df3af78b5e29684f2b89ca5bb4c4dbe2f9398ca45d",
+      "path_alias_replacements": 1,
+      "source_sha256": "827a3da8d1fa0d891d8f9e1ad76da0cad755c62bb91647f0dee66ebca2155be0"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s001/cycle_observation_state.json",
+      "exported_sha256": "142c0857ef79ae5bc0a4ec88182f2422909f93ae918846749dccf3adf33d268c",
+      "path_alias_replacements": 3,
+      "source_sha256": "27f1def46be317a9a1733952cbce9c151705f4eed038e62f4c496289869ee3e3"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s001/geometry_gate.json",
+      "exported_sha256": "5ce47304fe542eed9ecc244f38a8f73e8cd0a4a541d08bd09c34bc2226f1b223",
+      "path_alias_replacements": 5,
+      "source_sha256": "0c9136fcb5ccb8ec3ec366fc380f4c3e7c0b32ab5d1ad563cc779e676fb83d38"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s001/law_application_plan_s001.json",
+      "exported_sha256": "2b9bc26e639881d9b434a28e809840af10864bddb9f6b0a7f93626ba2c5ba031",
+      "path_alias_replacements": 20,
+      "source_sha256": "6dbfa512d7185b442489b2c48d695d95878ad8bf170fa1a4c2188c10a390e29e"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s001/phase2_cycle_contract_s001.json",
+      "exported_sha256": "7ca873c8d80ad90458aae7bac7cdb5202e78de84841c15c2444f66bba6a6872f",
+      "path_alias_replacements": 60,
+      "source_sha256": "110de1e5cdaa05f54110d498fe4952abe401b6e0aebe6561ccc86ec891d5ef85"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s001/phase2_cycle_decision_s001.json",
+      "exported_sha256": "f4c2e3d9609371aa92c03def13961c67607dcdf12f5219050d858b03acef5b88",
+      "path_alias_replacements": 4,
+      "source_sha256": "1b446652ea491ed4899e5d66bab94d5479533f1d592b0e189109054a537c8104"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s001/phase2_cycle_update_s001.json",
+      "exported_sha256": "d2a7d826ebd4f4943b9b70e810d7973549cb2129978ca04201ffba9b8a9b9e23",
+      "path_alias_replacements": 7,
+      "source_sha256": "31411029c8f02fad614eaeacf457057d91a489981838f6132a68a4aaccc516a4"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s001/phase2_law_design_contract_s001.json",
+      "exported_sha256": "1d126ac54bccef926222ff656ddf85fafcd4971ffb3631ca110ece47cdea9765",
+      "path_alias_replacements": 21,
+      "source_sha256": "3cb56e3bc32445d8cd98bae3717a02cbe5e909b329191129cc85b72187f31dc5"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s002/cycle_observation_state.json",
+      "exported_sha256": "d77a21fbca3c0f39390d19d9c26bdabec0a5a95ebb72f2713e85a3b91a6824ed",
+      "path_alias_replacements": 3,
+      "source_sha256": "4b84b839dbe44e5ea5be355d35896088fa1c7690ec28189e94ab53161befb1dd"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s002/geometry_gate.json",
+      "exported_sha256": "44df1d0349b836a27b1bed275fe9e82d6427299676e5b5b4d9f785dc06870fc4",
+      "path_alias_replacements": 5,
+      "source_sha256": "8a5b16be189582fa4bd1fda8fc4d306d543985d7c99811ba15c78675c317088a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s002/law_application_plan_s002.json",
+      "exported_sha256": "650ffe9354c923b4f9cf0cdc654a5ba6194d9b2c4b4f198d401948522574a3e1",
+      "path_alias_replacements": 20,
+      "source_sha256": "e7907a938f97027a8964dff1fccdb80889b7f6d4e6fdac766984635eb1641d6b"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s002/phase2_cycle_contract_s002.json",
+      "exported_sha256": "95b4d5b2a3df1aeb0cd31273f4263428fda4d7071a39adf0e55c05e902d905b1",
+      "path_alias_replacements": 60,
+      "source_sha256": "f32e73b6624fecdd0b53a90f51849ff17b0be89d73c3c9393c1d85ee2fdc9038"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s002/phase2_cycle_decision_s002.json",
+      "exported_sha256": "28dba9a0ab2b750c2a8b2d55cf5d27ba14c6ff52e089d950e4af94b321b0fb16",
+      "path_alias_replacements": 4,
+      "source_sha256": "da0de82bea5dab3f5b0855a1d8a073761e088afda7bb84a527cc83f5af00ef15"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s002/phase2_cycle_update_s002.json",
+      "exported_sha256": "1d731eb4b018a030df42c0d150c9a31aa7b0e7ce210b6e51eacef52e7fa3ecb6",
+      "path_alias_replacements": 7,
+      "source_sha256": "0509c4d5b62112cca502c2941a2e6af2aac96ecbbbda8c459981b1559d36a9a6"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s002/phase2_law_design_contract_s002.json",
+      "exported_sha256": "816afb556124ff577f94d724a1f48cf5b10957aebd8b97d37f4d5e865c26a8c2",
+      "path_alias_replacements": 21,
+      "source_sha256": "3dcb8c165a5ec9236cf817ed2ec2a26f7630724e2ff64b2693bb4a141392323e"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s003/cycle_observation_state.json",
+      "exported_sha256": "d6ebdb6527a31cecd0104c275766efa23827890210c16d687fe8264b70797bd3",
+      "path_alias_replacements": 3,
+      "source_sha256": "ddc3c26b9fef71cae7860c35490ba0ebcbc974edc865e40610df4aae0cd4edbd"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s003/geometry_gate.json",
+      "exported_sha256": "311a3550a957b32d18c4a1282a0b5887e8c7b9e894c22aced0e91310f5bf4449",
+      "path_alias_replacements": 5,
+      "source_sha256": "3fa9efa8b86ccc004ad956632c57285b39f82da3159f15a7df3769ecb67f66aa"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s003/law_application_plan_s003.json",
+      "exported_sha256": "f708f7343f083758b326b4904fb705ed2348a5bb49ad0c4a5a8427acfcc66191",
+      "path_alias_replacements": 20,
+      "source_sha256": "ebfe23bde428294b3a1b3f3723c488dbed49470a3588e30aeca2c73217bbccf3"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s003/phase2_cycle_contract_s003.json",
+      "exported_sha256": "6bf0489ff55c64a04a6f8aa42d2c9a18668ed237078759bbf8ec58dd11e5436f",
+      "path_alias_replacements": 60,
+      "source_sha256": "23e50d0dc2d2ed6ff91a26a12b619ee6e65606058ddbbce9caa6d098f8300a5f"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s003/phase2_cycle_decision_s003.json",
+      "exported_sha256": "d3803ddcd8248635ee347cf25fa1ba335dcc7d3943e6ca5a57ad4b0365a2533c",
+      "path_alias_replacements": 4,
+      "source_sha256": "cf41dfb220337c63f2739b5988407fa781b78844ed6853ba5c612b464a89f584"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s003/phase2_cycle_update_s003.json",
+      "exported_sha256": "cec346765792c2ab604f3dda0ce7123a770b3ebfafd69a018c0fc920516867e4",
+      "path_alias_replacements": 7,
+      "source_sha256": "f4b00c5944812cece679b8010f821c94410c9c2c391ccfe41cfa5a168c18252b"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s003/phase2_law_design_contract_s003.json",
+      "exported_sha256": "edf0614b4ff890824db94e51ebf45cd91610c1162b4e06f691cfd367258ab076",
+      "path_alias_replacements": 21,
+      "source_sha256": "593d208f07e66e2a7c33ee0e5294ab43ec728f19f5768889b799b6ecb97d4e30"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s004/cycle_observation_state.json",
+      "exported_sha256": "96c5d9799b71b3f124232c83b77e7227804efa82bae16ba015d34a7df50db830",
+      "path_alias_replacements": 3,
+      "source_sha256": "2f8edb043131152f91ef608b8b5bb9e8eda69bfd5bf27231fcd9228331b34bd7"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s004/geometry_gate.json",
+      "exported_sha256": "0aea8b565070125eb1c90e9c282a1fef339336a21e27e42dcae807264acb3f7f",
+      "path_alias_replacements": 5,
+      "source_sha256": "cda1563365ea594a389fea363cfe43887bf78e003b2eda2854553a1692600466"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s004/law_application_plan_s004.json",
+      "exported_sha256": "59722bce341d67151d920442d2c9531960a8a25a07abec09c6475ed2b4b6ede2",
+      "path_alias_replacements": 20,
+      "source_sha256": "a82bb4aec3e97a1cde26148454af18aa95bb7773c7ead0f8d2f034680c57880f"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s004/phase2_cycle_contract_s004.json",
+      "exported_sha256": "6030f394e80a17b63e64765dad27a6efdb40326d596516c7465d2d040bddbf1e",
+      "path_alias_replacements": 60,
+      "source_sha256": "48396683b7664e5acadcb0f69f55e34dba8f5fc65cc3a63bff9ad84e282d5909"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s004/phase2_cycle_decision_s004.json",
+      "exported_sha256": "a185d64d3b3f154f2f1fdee7597aca54ddf1bad8010cf4c9f323585f64d822b9",
+      "path_alias_replacements": 4,
+      "source_sha256": "58e8ad49a5718918df42365df2feaa0d1fb45d4dd267f50b546126844f948f97"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s004/phase2_cycle_update_s004.json",
+      "exported_sha256": "330b05d52e4a57ae36586304d95248966a94df7c30382476cc2d04f3e97a03b6",
+      "path_alias_replacements": 7,
+      "source_sha256": "bc28ad4a83f152acba0ed80c24d2ad4c0876a8df59553d524ca776cd37175516"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s004/phase2_law_design_contract_s004.json",
+      "exported_sha256": "eb76948ad3437810246b19b586e064fd50fbb9f1c98ec754f64ebcfaa765e254",
+      "path_alias_replacements": 21,
+      "source_sha256": "1f44886e86073851e60beb827c64b0c3dba2767b85b6aa22bc272c8c2736f868"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s005/cycle_observation_state.json",
+      "exported_sha256": "3fa1e27a242b7908f5da7be4d847703942d28e159916f8afda79ce99ee836d4b",
+      "path_alias_replacements": 3,
+      "source_sha256": "0707ccd447a06d9ce1805af1630ccedf4edb4f5c376eb813322884dd482c2882"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s005/geometry_gate.json",
+      "exported_sha256": "315ea501e1c039e9683b517217b82c0ff4ab5d8acff3ec92a6c1df358d191da6",
+      "path_alias_replacements": 5,
+      "source_sha256": "335f9ae3fce2e0c80c96b3938155fbbd74a2a744dbbc2629774bfd361e9569eb"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s005/law_application_plan_s005.json",
+      "exported_sha256": "7cb405ef27d6e42f9037504c2b0d1dbd78e8256e26a0538e0e97d253ee9eabc6",
+      "path_alias_replacements": 20,
+      "source_sha256": "f791ed5214ac17d59a0c4d2d410baa7648e96b136ace42734e48f6661305bec2"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s005/phase2_cycle_contract_s005.json",
+      "exported_sha256": "e79f0caca10115f66c6d5a9db4acd10795c133a3c4ccc8cf4fb484f22bd346f1",
+      "path_alias_replacements": 60,
+      "source_sha256": "50544b85c20cb05b2c18e7698a00f4434ea4f7f68b992150658194a26e6b249a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s005/phase2_cycle_decision_s005.json",
+      "exported_sha256": "fd634cf9b600b8e683b2ac39b1bb7390cce8cb07752cc4872b2af578a9fd0554",
+      "path_alias_replacements": 4,
+      "source_sha256": "3efbb4d90e2e1ce3c5026d14366191b28f931ca0596aa0e65d2ba70a56f114c2"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s005/phase2_cycle_update_s005.json",
+      "exported_sha256": "181d492713b40cd8c7145c84b900a606920e0500329a23d3738c77d96363c8e7",
+      "path_alias_replacements": 7,
+      "source_sha256": "ac0d9586e709e543cf8a57695c940b5f6f678fb04b593812fb205bb4734cb161"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/cycles/s005/phase2_law_design_contract_s005.json",
+      "exported_sha256": "b3ff9770ef0606765ba3076ff18c78cf0dc9ce40587881d4845a7fa24ba32249",
+      "path_alias_replacements": 21,
+      "source_sha256": "1adda9182002d72512e64f00e87fb787224b52b7bef0e78e3264267e6a7b7194"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c008/phase2_campaign_state.json",
+      "exported_sha256": "508f838a8584032e266c0761b0cef3e00b88bf8c5769b6af65dc2e5a13fa6c5c",
+      "path_alias_replacements": 25,
+      "source_sha256": "d04faa11411f754a5e2646b228add884e88747c89fa699a8e39f7826049cf97a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/campaign_memory.json",
+      "exported_sha256": "17f2c5e99570e329153e38610b510130f12c5f64c8e44151f6a4f2be5dd9347b",
+      "path_alias_replacements": 84,
+      "source_sha256": "d40e5b82679d03135efcc24d4cd30e436e9755efe533ca0346cddc6bac0d99fe"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s000/cycle_observation_state.json",
+      "exported_sha256": "8dafd6d1220c5f0d10022c7e7e31e751651ba9c4fc4017cd7e07f3316b5c02d8",
+      "path_alias_replacements": 3,
+      "source_sha256": "d6f8f8a22346bab70703437abdb0d8e402aeb79eaa835552c90959c32dfa1adc"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s000/geometry_gate.json",
+      "exported_sha256": "597b0886e945fc402f3434c65b95259cd5c8c5a2bbb39edf88ba8a2c27330b73",
+      "path_alias_replacements": 5,
+      "source_sha256": "a2c0af9b50425e2d84a39180ec3b58023c475ad14207a4064785ca6189dd0c8e"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s000/phase2_cycle_contract_s000.json",
+      "exported_sha256": "2d112d8e0631b4f7558728742fbd13cbb163bf4be58e89c2d812cf6b762bfeca",
+      "path_alias_replacements": 16,
+      "source_sha256": "02feb0234a754676e2e2f8f8abfa309c81db6e04669d8cbdbede595f10472d60"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s000/phase2_cycle_decision_s000.json",
+      "exported_sha256": "94b69e1c227c9542ff2d27c1d40f503b447a5c6dfde9055308a25475ca4d9d88",
+      "path_alias_replacements": 4,
+      "source_sha256": "4b2a008af2138a4e3dc54f9e5807a8f3c66b679844273f96d96b473c4e410537"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s000/phase2_cycle_update_s000.json",
+      "exported_sha256": "40b40d14eece09d229e9cedb5b2a386f21f40310f312826f410b146296186e26",
+      "path_alias_replacements": 7,
+      "source_sha256": "d820b0e4dc98082777608aeee5a6ed508166ba335762b1baa9f3e1b86632b714"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s000/phase2_law_design_contract_s000.json",
+      "exported_sha256": "88c89769e4868c6bbc3be149961f62fe3081e9cea036299e74dd159706391457",
+      "path_alias_replacements": 1,
+      "source_sha256": "7581f9a9d590c7ed351bff0be40fe59df37dbb739d56da6409c0ecaefd409c14"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s001/cycle_observation_state.json",
+      "exported_sha256": "3b7583d95dbace597edf3fa11fdb9cf33c97d721c55bd81115f7f25e6a1afe91",
+      "path_alias_replacements": 3,
+      "source_sha256": "36ceddf86b43654eea658252ad16d1e40fd3efce5d3ed854cf0e30837b8c176d"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s001/geometry_gate.json",
+      "exported_sha256": "03f6383fe13afa2d22b5a9b8a07302f76702a8ad484237121ce45ff3b19078e2",
+      "path_alias_replacements": 5,
+      "source_sha256": "839fb039cddd78960c2010a17a33e5ff67e87364fb9905f6a3fc8e747b44f03e"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s001/law_application_plan_s001.json",
+      "exported_sha256": "b4187e7df906ddb0abccb5d441e37e5933399a44b4deb3cc497ccbd7bd6ee79a",
+      "path_alias_replacements": 20,
+      "source_sha256": "35cc7a0781c218b4c74009fdca0e74ca66fdbb14e13671feaac6c0c65232b442"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s001/phase2_cycle_contract_s001.json",
+      "exported_sha256": "53169396be9004f919c2dc0b2e02d32ffc4417e096b7ce40291b5c29275e226b",
+      "path_alias_replacements": 60,
+      "source_sha256": "fc9c6bd578e78a78f15cca9919f8a63de8aa3c09fa5798b80e308db2e2943f1c"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s001/phase2_cycle_decision_s001.json",
+      "exported_sha256": "a8933585d2b4699ad2ab8cfe6d60201863ce4b614c4be758df8ed2422b6569c4",
+      "path_alias_replacements": 4,
+      "source_sha256": "adf04196467beb2fc186654ec8670bd1a69390ed1acec4887f7db6eb9b1bce89"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s001/phase2_cycle_update_s001.json",
+      "exported_sha256": "11201e4c5bcc0b6501a9bb7aa469a01a4f13a272ec7d772d3190e93ce55eb0ae",
+      "path_alias_replacements": 7,
+      "source_sha256": "12a8665e5d4d6f9a75449a61434b696d672707bc9f5772b019fafadd29435bb0"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s001/phase2_law_design_contract_s001.json",
+      "exported_sha256": "89f3a22989905e3a37b78444030fe4e06413a4812936dee916b63710d5fe4486",
+      "path_alias_replacements": 21,
+      "source_sha256": "5007d7d400f4ffc90b6e10a54e7cd12a2f69a289cc7c87da5a69828b1e437151"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s002/cycle_observation_state.json",
+      "exported_sha256": "f86cee055b6a3b9c98bda166ec0eeb060b403cd7e1c219b2fb6b4e01d02b82d0",
+      "path_alias_replacements": 3,
+      "source_sha256": "1a2c2b92ae396ca7fc3bc356599ec7fa929142a55038e463fd29b87fdd35d861"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s002/geometry_gate.json",
+      "exported_sha256": "6d548f5b53affcd140dd44d067a015470ac0f05af2378967bc7703ed2d0dff34",
+      "path_alias_replacements": 5,
+      "source_sha256": "50bcd6d8bd50b7c478095ae1326cf5ba66ce3dc29fb482eb5733f3c562a65f62"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s002/law_application_plan_s002.json",
+      "exported_sha256": "8b1ca04134e91588d085e4ca3bbd73e5a0458fc81874fa5810e60cb7d9af7e91",
+      "path_alias_replacements": 20,
+      "source_sha256": "bc95efcd6dd28f070ee1079ad57f1048712ae4fdd136d0feee6a9ad4ea2b6d69"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s002/phase2_cycle_contract_s002.json",
+      "exported_sha256": "0e0570472fec6fd8b041e96f4d4acf0cfaf65df9c754d3877514dac519093325",
+      "path_alias_replacements": 60,
+      "source_sha256": "e26a9b91da87957154332f1191942f5b2403499ce485fd9f6661f02706c8279b"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s002/phase2_cycle_decision_s002.json",
+      "exported_sha256": "055d274bd8fb3a565fa7982d9ab674e50af78bb564bc39295e2f83cc697dc87a",
+      "path_alias_replacements": 4,
+      "source_sha256": "3a015fc01bffe6871507bc420c03b5c905d6034f0ae8245a4d35597315c18d3b"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s002/phase2_cycle_update_s002.json",
+      "exported_sha256": "5e793b62dcbfb5a27e5e18db3ed5c710796c6ef38a5eba8e6d1fef053cc07da3",
+      "path_alias_replacements": 7,
+      "source_sha256": "7c0d5231e332f49c9ff5f3fd11d00af0da64ee0f2940728b4046a580c87b2451"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s002/phase2_law_design_contract_s002.json",
+      "exported_sha256": "424b57021ab87c83ac0a05260a93d272e9a4af72d998f90e10e4dc8c45faef0b",
+      "path_alias_replacements": 21,
+      "source_sha256": "5bd41c31e77db0eba4c612e4a25e77a069dd15433d333ce6917f09e7c4ba504d"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s003/cycle_observation_state.json",
+      "exported_sha256": "41237b5eb841d2373a657d8e9b8203fbc7b5e59251f7523610f2420734cdc8f0",
+      "path_alias_replacements": 3,
+      "source_sha256": "12ad9cfab063d232a4d5be9cc1f2b352857056ae02d457cd91163b42c1841ac0"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s003/geometry_gate.json",
+      "exported_sha256": "fe91bcd195aadd5b2a39a8c6265c15393fcd1b665a2e4d260ec73d741c5cd316",
+      "path_alias_replacements": 5,
+      "source_sha256": "d99c035a087b74706f72bd32a9870dfcd069b086890434ab6a1609e068f68fc0"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s003/law_application_plan_s003.json",
+      "exported_sha256": "47f1f295b62973e2bf1850ade1554b088fdd13161aca3306bc3481fdc239a15c",
+      "path_alias_replacements": 20,
+      "source_sha256": "9f9bccef17a0731d8c246ef1918399a81fb96e2dab498d5e393e202eff52e1b1"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s003/phase2_cycle_contract_s003.json",
+      "exported_sha256": "7ce9961e89b417e2a93e8650c9312b5e742c2cdd9b9e058df68a8ef1403507a5",
+      "path_alias_replacements": 60,
+      "source_sha256": "8eb00d88bb02b90a71454007c704284d3a160a771bc2dc9981a551e1c02078aa"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s003/phase2_cycle_decision_s003.json",
+      "exported_sha256": "3324f8279605c5a7621e89112fe0aa16ad3a84ee7b54e1addcad8e86ba014625",
+      "path_alias_replacements": 4,
+      "source_sha256": "8e5d0a247c8f6eab7ab67f46ab7c617abda1ce6bbe625794c65f7b1a3cce072e"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s003/phase2_cycle_update_s003.json",
+      "exported_sha256": "dad60f0fc3198b2ade2957d6ca367aa69b7ba5f3a6f4daa90a2a5a45ceeca4e9",
+      "path_alias_replacements": 7,
+      "source_sha256": "fd4a52292b9978db0e24e057656f44f21b25558547beabeab436f07cba75b09f"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s003/phase2_law_design_contract_s003.json",
+      "exported_sha256": "411731ff26ffc1887d02efd7b5f1d9ba51c9c39def60867792fda5362189dc12",
+      "path_alias_replacements": 21,
+      "source_sha256": "0e5c48b81988298889b12578857c92c112647d2d98021918db0d80ce5310eac3"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s004/cycle_observation_state.json",
+      "exported_sha256": "c52c27926d20256929f12b20c7a6a85761594bf57a47c5681903ff6b240c1772",
+      "path_alias_replacements": 3,
+      "source_sha256": "b8683676dbdf3410675f85423936c2fcdf314820f303960c87b33ef8f7d68721"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s004/geometry_gate.json",
+      "exported_sha256": "1224c1829b57cfa32767bc64c7b70366a170dc2bd825ed39777f7c8ddd33891f",
+      "path_alias_replacements": 5,
+      "source_sha256": "9a967d26301ef5936744174992b35e799e15697198418490f334e7149194d81b"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s004/law_application_plan_s004.json",
+      "exported_sha256": "9de0c748cad3e168b388691f38dd430d4d33eacba7eb71bdcd33d3d04a0a5524",
+      "path_alias_replacements": 20,
+      "source_sha256": "3a744e85fdd05846f4801da41708914a39ad2f946ed49b9b565bfaa985ddaf10"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s004/phase2_cycle_contract_s004.json",
+      "exported_sha256": "ab0aa92dc1487d625114a03f5a6a3615a25d12a2bc8e075cf6f23345984532a0",
+      "path_alias_replacements": 60,
+      "source_sha256": "5177df5688959be9b9557b22884c811b8512cda286bb7a423963fb87197d6eea"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s004/phase2_cycle_decision_s004.json",
+      "exported_sha256": "078cb406dbe6f54211703bdf94eb7597c58b806664ae12906c7bf3a0159cb2ce",
+      "path_alias_replacements": 4,
+      "source_sha256": "fa2ed731a548c252bb0bdf6ee7bf9654a5dd848ed028558437a74fec1a9d05da"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s004/phase2_cycle_update_s004.json",
+      "exported_sha256": "9203d2c5696d07d6e69fabdb6c6f4069df9e4dad19f903445166b906ce9a47e3",
+      "path_alias_replacements": 7,
+      "source_sha256": "d4cc9ede9915f225b4a00c86c93f33995f75eaf2e97d60e4692d509d91829269"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s004/phase2_law_design_contract_s004.json",
+      "exported_sha256": "673256bdd56cf158e385f92fbfbc46910f8c92066c30730201856547f782c0b0",
+      "path_alias_replacements": 21,
+      "source_sha256": "493b0449dfd6c40367ee0e838802e3a08d1ff44a9e6f1dec17b11a23e6c47032"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s005/cycle_observation_state.json",
+      "exported_sha256": "92bb414b87b3aec105ef2b0d26493f75676d8762934ffa00a9eba2cba2c31031",
+      "path_alias_replacements": 3,
+      "source_sha256": "3d2c3727165c561f6c31c8523491d22f12fd0edba39e3c1e4bf3f83e91946981"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s005/geometry_gate.json",
+      "exported_sha256": "5bfea22b4618c4452b8295967f15525c81d36c2fead87f01c5cf50e4fb4cf9d2",
+      "path_alias_replacements": 5,
+      "source_sha256": "6a2c8cda3929337f1c19df875e786c4eab42080b67f7c1646ca5da905705657b"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s005/law_application_plan_s005.json",
+      "exported_sha256": "670a4278b79d31a860ac6fd13caa9b3bba68c2498afda4956fae07916d069270",
+      "path_alias_replacements": 20,
+      "source_sha256": "d492e8108773a038e6dd56350b5b4b2ed56da3101e83b62c4a6a40fd47a14e72"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s005/phase2_cycle_contract_s005.json",
+      "exported_sha256": "8341acb0c134ee3104b493df86bc78eabca2e3aa927cbc484cfcda2324c22afb",
+      "path_alias_replacements": 60,
+      "source_sha256": "bdc1d8ce6013b5253bc226f5ae4e8a7e7746dbbf610833280b481a5173ddba21"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s005/phase2_cycle_decision_s005.json",
+      "exported_sha256": "a5faeb46db36cbabb1f94fee79e762f5f64c22e2b90253d11c07e7992dfd220b",
+      "path_alias_replacements": 4,
+      "source_sha256": "ff9773b5d7b303d94c951b7acaba6bc473c8f1e8416a190f7157656ab585b507"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s005/phase2_cycle_update_s005.json",
+      "exported_sha256": "dbd3c92fc423bb5bf9d88695b3d132af2b5eaf5ec62d3d3b4a90d21666f723b1",
+      "path_alias_replacements": 7,
+      "source_sha256": "848d424b193dfe373a0197e62f224932bdd5f692d6d69414356c0645bf223756"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s005/phase2_law_design_contract_s005.json",
+      "exported_sha256": "e5783bd0cb0da7bc0422beb9cec6e6cd4e002f3d592ff54a14fc39ffe971f9df",
+      "path_alias_replacements": 21,
+      "source_sha256": "6a54b1ef680026b53eb27c464fee7a6ece9c71e237e95026028a24b578b3d9cd"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s006/cycle_observation_state.json",
+      "exported_sha256": "a474e24ee53c9c29215fbffeeb750d795851052e7f6f9856542e6223e1c5e91f",
+      "path_alias_replacements": 3,
+      "source_sha256": "edf0b331bc92ee9698f8df7892ff82005ee16c4596581968ab3903e5d936c3f6"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s006/geometry_gate.json",
+      "exported_sha256": "a45518f34a8fcd007a86c98c64f2c41693962eab506ce0a99054ef88e319b8df",
+      "path_alias_replacements": 5,
+      "source_sha256": "36852dcf17e6f029a3598da05afc830900eb78c3d139c817106897c7d12a10e3"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s006/law_application_plan_s006.json",
+      "exported_sha256": "4597706b5bd5d959ece3a7fc97b184355c42237db22a2cb16656f55a33ad6133",
+      "path_alias_replacements": 20,
+      "source_sha256": "68aefa8835dfb42935af07df0f6df84c96d8a8927d7fe2f7ccbd73b54e2196f4"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s006/phase2_cycle_contract_s006.json",
+      "exported_sha256": "70a32e0458402c59a068f27753397c5c24aaa44f5c128dc4573d991e5693e610",
+      "path_alias_replacements": 60,
+      "source_sha256": "0a015c4ee01156fb628d8b61c6a71d0a0e2577069fe42c678ce151893bc1a5bd"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s006/phase2_cycle_decision_s006.json",
+      "exported_sha256": "0df4833690f8a7bf40b7033866e5d18dfaf7485fe7533918bb808268a7a67d5d",
+      "path_alias_replacements": 4,
+      "source_sha256": "18feee7b50d039ad066fb1d802a12b517b6b8e5c1c4061e328892c754119f5f2"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s006/phase2_cycle_update_s006.json",
+      "exported_sha256": "968748738c4cff4bd1b80bd459f67f8d847709a3aca572d0a88d734eb9fbc86f",
+      "path_alias_replacements": 7,
+      "source_sha256": "50d72b40a848eb54642d3d3b652adc10c50fa25606dc88c79ff66ef10884d832"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s006/phase2_law_design_contract_s006.json",
+      "exported_sha256": "0defe00e20cdfa2a839d3582403b790a2d5e8a3793e782f6bc0eefeb4ae9c79e",
+      "path_alias_replacements": 21,
+      "source_sha256": "096213e10a8fb04d80e2825766e6a590c3f087f3f396629f23b52ab111018da8"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s007/cycle_observation_state.json",
+      "exported_sha256": "cfc5b460f41a8f9a99829bf5e9460e9abf586215710e7136bc51449b2bc21016",
+      "path_alias_replacements": 3,
+      "source_sha256": "05a0fea99bc48c9b87cc9e896e1b260bbf2084f78569b6e027e0771d64678426"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s007/geometry_gate.json",
+      "exported_sha256": "491597e3802c2c89027e1f62c56402203736241a7ea8ef5bc17b2f061ec49e38",
+      "path_alias_replacements": 5,
+      "source_sha256": "b4d7e1176dc1ea54e62a36f063d02f6592402b0d49e7d8c28e410893b89edf64"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s007/law_application_plan_s007.json",
+      "exported_sha256": "dabbbbc7a2b918e3187231b79d7885d70eed48d89572cb895929dca47bfe1857",
+      "path_alias_replacements": 20,
+      "source_sha256": "9bf3d3bbeae6a75555d8a8ccce6b2fe0a5fb6288672fef30c08344c3b7566eaf"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s007/phase2_cycle_contract_s007.json",
+      "exported_sha256": "7e42c57023c9add9b695fdd3cb531b8acacf82109df1d6d944e3083ea477875b",
+      "path_alias_replacements": 60,
+      "source_sha256": "22fa08454b3accca7b3eaf92fb9436dc0b9b1f3868972bd7103fc6b3da6fc5fe"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s007/phase2_cycle_decision_s007.json",
+      "exported_sha256": "a1b8052932c364a925b857629a727a2c36f4517e1b17b42e7ceb9525604f3d3b",
+      "path_alias_replacements": 4,
+      "source_sha256": "c612be74b3b1e1b2c63a6a01d13712176f72f4f301f773b9834bc88c79bdb137"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s007/phase2_cycle_update_s007.json",
+      "exported_sha256": "0ffff6954dd8ce2138bd8f5394a45b91f5d93c0314a616e7cc62ac47a775366d",
+      "path_alias_replacements": 7,
+      "source_sha256": "c228ec94270f47d334f70e4584a6f5f716f3fca733c3ecefe813e077d9656c87"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/cycles/s007/phase2_law_design_contract_s007.json",
+      "exported_sha256": "dba3d0305963a64560a0549959332b758f6af42da72d350a39bf3e6f8cd178ff",
+      "path_alias_replacements": 21,
+      "source_sha256": "43989112a7f0e33acc9acc4b76a554137450a73646a3ec2b928ae60c4bdc5bf3"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c009/phase2_campaign_state.json",
+      "exported_sha256": "0535dca0e82409481deb1dc5a740385619ed2877fae0ffbe2828225fccf861ea",
+      "path_alias_replacements": 28,
+      "source_sha256": "be10af69e6edce14965f4c81c95aef423b25741bf02660d4b24fa7a7735c6a75"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/campaign_memory.json",
+      "exported_sha256": "3cf579f5bdf2cea6a127ae8fb59550c41758af9484ac2ff10c8f9db34c0f9dfc",
+      "path_alias_replacements": 83,
+      "source_sha256": "24d1faa94d79697c69a8098bd654b8b86bd0f69f102d9e3177c2a28c8c4c0629"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s000/cycle_observation_state.json",
+      "exported_sha256": "527e5237a97e7ff35b89cf7db3cbdf3189b7cf7801b34ba1cbe63087520ca3ce",
+      "path_alias_replacements": 3,
+      "source_sha256": "7b6c574218cf0047e71ce803f02d25ff46a9ba0087f5f9265362ccec9042d75b"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s000/geometry_gate.json",
+      "exported_sha256": "84c0699a98eef771259796ef301729af72402e4475c3a2381229d73568d5df3c",
+      "path_alias_replacements": 5,
+      "source_sha256": "da3c6b40a51b203e810aafc94f17c3c7fc3e33dda5060f6eb36a1c3db1e51790"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s000/phase2_cycle_contract_s000.json",
+      "exported_sha256": "d53e3d8833cea6daf12ad02a43dd70aaa27fe6bf4d49282b7749eede86daca06",
+      "path_alias_replacements": 16,
+      "source_sha256": "c66759f482e351bc737221fc239b9650da138dde5f68ebd8d4a775db39e4724c"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s000/phase2_cycle_decision_s000.json",
+      "exported_sha256": "7a9651bd49286262686de31ea98ffead5da4174d0be61a3bfa09e267431a8bcf",
+      "path_alias_replacements": 4,
+      "source_sha256": "49a78cd871e9e8df8095c28f1cf5fada7e1cbe9b0cd01acc92328cbcc4881a15"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s000/phase2_cycle_update_s000.json",
+      "exported_sha256": "7f0dedb528f5b5bff2149419b7ea1354679ded083ab784442c2974b33ba259c7",
+      "path_alias_replacements": 7,
+      "source_sha256": "59957197d6bd6dafc031647e67729523a8e15639bc7483685e2536921fb7a97e"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s000/phase2_law_design_contract_s000.json",
+      "exported_sha256": "92afb01e316e0fca3c5d061c6debd1e2ddcbbbdf7abc911985aca25653b58627",
+      "path_alias_replacements": 1,
+      "source_sha256": "4b2dffc06527fedf0e16995b02709f9817008912a976cc9578a53aae9419bfed"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s001/cycle_observation_state.json",
+      "exported_sha256": "f0d70f939b4686d93b9f1ea94333d507ad78fa2d11e080a78d94b8ff3f6c3390",
+      "path_alias_replacements": 3,
+      "source_sha256": "4cc6ab5d578126aaaff07f1a278f511bcf7cbbead7bc1b9bc30c652c88128e5f"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s001/geometry_gate.json",
+      "exported_sha256": "36d688f2544e18335aec58fdbf097a81199a5b908b3119d8691679c230d47b22",
+      "path_alias_replacements": 5,
+      "source_sha256": "e2f5890b23d1bdf599e790e7ae5604e3650fc9e2b7f0b0e373f1841591b49cbb"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s001/law_application_plan_s001.json",
+      "exported_sha256": "f48f9fb91a83bf80f94def7ce7790df42f03c9abcd3c38f45871867a1de31f26",
+      "path_alias_replacements": 20,
+      "source_sha256": "0da482017d0c4a17abbf196de3e935b26410f30333151a918f60e6e0b8cd6ad4"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s001/phase2_cycle_contract_s001.json",
+      "exported_sha256": "27f0aa4c7b02ca1d318046dc15864dabc94a28728dbdd574f8a35c3fc9fe482e",
+      "path_alias_replacements": 60,
+      "source_sha256": "f7418924d516e16c0ab715e68f7dcd6cd7e88270322a351c7f82ce73ce920032"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s001/phase2_cycle_decision_s001.json",
+      "exported_sha256": "6bf3a7dfae02f020de091090133e17f95c300fcd543a04fd35e1a5356409232b",
+      "path_alias_replacements": 4,
+      "source_sha256": "21cde8f7926a7e8051f93aa0f52e610478f4d69993f132dffff4e87e7400b4fd"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s001/phase2_cycle_update_s001.json",
+      "exported_sha256": "ec7c1e830027fc6bf21597c01ceaccc7e257a040c0c59d9a7e14f121134797c9",
+      "path_alias_replacements": 7,
+      "source_sha256": "a06e7085b5ed4ef8db4086b016ff03da0df7205ff0b887866bb94f04b3c4a31f"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s001/phase2_law_design_contract_s001.json",
+      "exported_sha256": "20e6aee9155de7d42ced9bb03f22f9eaca48b5a5dfa92171ab14e00f6c7ed83f",
+      "path_alias_replacements": 21,
+      "source_sha256": "4a04b5ae1065e7dcad7e63be07df4ad2f902a1e63b12399e50554fb1a25cb98f"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s002/cycle_observation_state.json",
+      "exported_sha256": "6092404e11481e1d94c477be38105cd97004fe0fb2e821f6a104eca2f04c7e96",
+      "path_alias_replacements": 3,
+      "source_sha256": "555496aebfa1bb45010e48057c79b3c6f39364d77bd7bd551413ea7b19303260"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s002/geometry_gate.json",
+      "exported_sha256": "ef762523f8d8914fe94aac7565e66949fce0e2ba38190b591b2439f413fa625c",
+      "path_alias_replacements": 5,
+      "source_sha256": "22a3d7a0b63c58548de49036363413d3ae385c4665986f7ac6f71bbe475f535d"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s002/law_application_plan_s002.json",
+      "exported_sha256": "63314062ae5e299c5866382190bd0196ef924d253dad8309c7ddaa2949ff3cb0",
+      "path_alias_replacements": 20,
+      "source_sha256": "159130f7146e78738f6c3d555f7652fd739e480362e9f35e7113daff4c615783"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s002/phase2_cycle_contract_s002.json",
+      "exported_sha256": "daa0fc5fcf666054367fac2b1871623a62e51194dfeecbbf8bd299ac24989437",
+      "path_alias_replacements": 60,
+      "source_sha256": "c59ae8704d16a6f6664a75ad014e8cbd6528472e3bb766b7f37907ff5f2ad17d"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s002/phase2_cycle_decision_s002.json",
+      "exported_sha256": "694630bff44117722c62cdb3303059134250a72bfe354ce7f4ef122a777ba8d5",
+      "path_alias_replacements": 4,
+      "source_sha256": "880222ea9c74888b2a66b73570e798cb161a51936e503053cd936245e56dea33"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s002/phase2_cycle_update_s002.json",
+      "exported_sha256": "456bfe8f40d150b7cb7b2b67dd9de34fb3d3b3735ba64fcbd1c907a270c111fe",
+      "path_alias_replacements": 7,
+      "source_sha256": "d6a12108a39207bf881a4a7a07e4ba8b4666e4fc5b04dca3802d346b081e73b4"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s002/phase2_law_design_contract_s002.json",
+      "exported_sha256": "bb297b3881bfd8c8c39baca7e1b67b40badd81ceb292675d2788bcbf48b5ccaa",
+      "path_alias_replacements": 21,
+      "source_sha256": "8af114746c50f92dd85bb4081e6fa876bce0419443c86385052b9f0e47731581"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s003/cycle_observation_state.json",
+      "exported_sha256": "c54d74174c4483d95eb2a1b360a20c06ec55fab7c24b9faa6b8e14240c2f7e40",
+      "path_alias_replacements": 3,
+      "source_sha256": "4dab9620ebb59ec6fbfcf45230f1f08357d26d4dd67a2368ee300f802e539a0f"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s003/geometry_gate.json",
+      "exported_sha256": "228ab7a7021457a54ea5f559772a6eb1ae4de20b972ae7024e27662b8f96d362",
+      "path_alias_replacements": 5,
+      "source_sha256": "1c0fbdfe429c3249e48f1a8a89c24badd3175845e9178a7058f55adedd0a648a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s003/law_application_plan_s003.json",
+      "exported_sha256": "f61e7fbdd632c28fdec9f576bd9abc145f15bd4a4885e62ef6ac3351aa47f5b3",
+      "path_alias_replacements": 20,
+      "source_sha256": "e28e80bfd584bc22dc005d04ec015b6c1eef6e074ceb4359eef3e5909dfb75d6"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s003/phase2_cycle_contract_s003.json",
+      "exported_sha256": "f7ea001acb684db25dd5a060a1bb71f482ef092c87373e63e73684955e458bca",
+      "path_alias_replacements": 60,
+      "source_sha256": "b019f2e99200ea59f7d5bd9aae5acfa1ef0a72e8a768d7906fe54c18773c0410"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s003/phase2_cycle_decision_s003.json",
+      "exported_sha256": "0cff6d6bdb03def6b0f66594f1879d369299508c6c43edf801c207a1fba47b5a",
+      "path_alias_replacements": 4,
+      "source_sha256": "97ecf17dfe2f564eebe3d6e824a1d49de94da846aec2909db99c0705217952dd"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s003/phase2_cycle_update_s003.json",
+      "exported_sha256": "e4eb529422d7952eacb08b11d7d989154ffaa6659bafaa27e2cb0e095ecb6d9b",
+      "path_alias_replacements": 7,
+      "source_sha256": "6ddd4afb101d2a09420712f5897adfe68348e5b5eeea0fc13c2adb64fd9ae45e"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s003/phase2_law_design_contract_s003.json",
+      "exported_sha256": "7d6e64c513c530737a26f4b727a4c5dbc8d2b8f321683fe350ea248dcfd01a15",
+      "path_alias_replacements": 21,
+      "source_sha256": "87b7eda6aa3470612f802522803832eec1831329af69ce9aacc7aebf31ff5b6e"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s004/cycle_observation_state.json",
+      "exported_sha256": "fa7153c4e775b49ec7e47ddecacf8f417863c8bc40f5633538a016787ccc5b72",
+      "path_alias_replacements": 3,
+      "source_sha256": "2a31bdd47699920159a11cbeaefd755345cb24ab009dfccbd1ccf4fe56852412"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s004/geometry_gate.json",
+      "exported_sha256": "1544e3022332bcf1b68c0f7e532c9155faa7014d23e5dc3f7e1c5e277350ec84",
+      "path_alias_replacements": 5,
+      "source_sha256": "73947ca745bb96b35c262256300d27e8b3ce29190b331c894d114fc974a6db6e"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s004/law_application_plan_s004.json",
+      "exported_sha256": "7d9171404c526dbb42f3f87044a8f7f87a2914f759faed2b75fea0ab14f5a898",
+      "path_alias_replacements": 20,
+      "source_sha256": "4aa938409304a4b6d11ea595ac50f90fe0cfb8fbd147504f2fd2fbbcdc44d4aa"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s004/phase2_cycle_contract_s004.json",
+      "exported_sha256": "268a361a3fe4c4860c4cbe0a62578234314c3b5cfb5034f0ea24fe8ba488b3dd",
+      "path_alias_replacements": 60,
+      "source_sha256": "ada023489e2109e76654bbdc7b6243fc8a1f49f42c5e78a67be14253a7b9030f"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s004/phase2_cycle_decision_s004.json",
+      "exported_sha256": "7ed6ab947f384ca77253973af3f99aaecf6399ea8704e39bce3373cec53bca25",
+      "path_alias_replacements": 4,
+      "source_sha256": "ad1a1f207c7ba5238b1a5ea54dc0b5e600160af1292ab492946d8c8fab93f92d"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s004/phase2_cycle_update_s004.json",
+      "exported_sha256": "503de2940fa5134e733b7e289f0bc00c29c4e5c87749bc49388477cdfda2a21d",
+      "path_alias_replacements": 7,
+      "source_sha256": "98822614040c8fd150837647d0b54f3a55fbab3d7be9c615e78c8401e1ec82c0"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s004/phase2_law_design_contract_s004.json",
+      "exported_sha256": "7e06b9adea352c9a703a47677d8e54a19c8bdae2022116fee045c32034eae15d",
+      "path_alias_replacements": 21,
+      "source_sha256": "82f38b8709aec02c87ba2db831dea592ae03fc50f7ee929bf489c453b9050313"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s005/cycle_observation_state.json",
+      "exported_sha256": "6bbce7a90003bc5275cc0c358d84a32e5309153c6513576b2a4c79a29a3c78af",
+      "path_alias_replacements": 3,
+      "source_sha256": "80ee33297e1636086b9895a2039fb89dc92532c6fc3438be6996a92b7f591216"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s005/geometry_gate.json",
+      "exported_sha256": "2bde76f5636b1fafcef2c0e95ec2267a2ebc0c4667f14c48a0e07e69aedfbac7",
+      "path_alias_replacements": 5,
+      "source_sha256": "15d09b7fd3a294b76c68b1f69e6a6b6ca72171dc7b10a4c2799528b243df2947"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s005/law_application_plan_s005.json",
+      "exported_sha256": "75fd86c37d4bd5f4052257a7b9c66856c635ca0a142c2c4197f2508996972825",
+      "path_alias_replacements": 20,
+      "source_sha256": "d2c59d91493daa7c255bc8affe2373c1e8955043ab1e796023dcfc367e780288"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s005/phase2_cycle_contract_s005.json",
+      "exported_sha256": "760a27124b233a460561b4b7ada21184acbf15a30df42c37698acb99b6c76789",
+      "path_alias_replacements": 60,
+      "source_sha256": "926e081ba14b64c72fb8c37900ff82a111a2ac61d8a1c259ff6983cb21e0c0e8"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s005/phase2_cycle_decision_s005.json",
+      "exported_sha256": "3569ddb74b32afba660e9944721f00a4b028402c5168ab16a3d576a7c44c4e8f",
+      "path_alias_replacements": 4,
+      "source_sha256": "2c7fc939a66fbacdff9908039ac5e54c6c02c34b27b74f7eaaff47d89b59098c"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s005/phase2_cycle_update_s005.json",
+      "exported_sha256": "7a90493363f7e6ed0a9d8722b739b4c2bc040ef4d4ef18f01651287d251a6871",
+      "path_alias_replacements": 7,
+      "source_sha256": "2c15e959fa970c697eda92b35502697379cc9177dfcedbba6389931cf006980a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s005/phase2_law_design_contract_s005.json",
+      "exported_sha256": "2de140c2f48db5ecf8bd439ac22a6db9bbe4fe939fe6fde6c4eb77813fdefe57",
+      "path_alias_replacements": 21,
+      "source_sha256": "4dfe72821119d771564593b6aa9693bbe56edb507e871ae87948961fd9b453fc"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s006/cycle_observation_state.json",
+      "exported_sha256": "bfa09543ce02edb3b8ebd21cf65e7cd13862fecc80645a860a0ac103dbd8c2de",
+      "path_alias_replacements": 3,
+      "source_sha256": "69b08bef668bf1e29bbc3cc254dde69e3ef81ff8dcf38b8d4c782166bf12268e"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s006/geometry_gate.json",
+      "exported_sha256": "60dcd5d22354e9482ed7b8157a1b820550a7c2da84b28db28d0fcded7f945f46",
+      "path_alias_replacements": 5,
+      "source_sha256": "02fa2767bf89f3a6e7a3fe067f56e80039d5e603cd4b9329257be722b054695d"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s006/law_application_plan_s006.json",
+      "exported_sha256": "a55e9010194ef2fb17ca38a6a4a5e478b9300f5847e403de202079fbb7430a6f",
+      "path_alias_replacements": 20,
+      "source_sha256": "1612ea1893546fed287f9df3b205f2ede55b652a2d59fd8ee5b7816e1763fb55"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s006/phase2_cycle_contract_s006.json",
+      "exported_sha256": "0c4715b1628dbb6ff08bd8dac91b3f888d7ef9856188750e2cbe517234f546de",
+      "path_alias_replacements": 60,
+      "source_sha256": "e1f1bebce426c41d8b6ffa881b62d525800016af8e8eb9b07dc7aefd72087034"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s006/phase2_cycle_decision_s006.json",
+      "exported_sha256": "5646b92798cd9a5f2a3015f123ba6228eecd9e6a7dbe6fec3cb7566070101258",
+      "path_alias_replacements": 4,
+      "source_sha256": "7b7caf4d108a6f76b3d5e21903675ca9b58780d2d9ce38a530050e7cc867d010"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s006/phase2_cycle_update_s006.json",
+      "exported_sha256": "1c89324cf23200c334bad41b76489978a5cb0c7c60b6d1870f652c02cf2dd172",
+      "path_alias_replacements": 7,
+      "source_sha256": "19656a2aef2ad3f5bceadcb1212157a5ff88bd7f40bdf2d9583b9aba79d3cc91"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s006/phase2_law_design_contract_s006.json",
+      "exported_sha256": "fca8bb85b1f891ee9f39157139620e37589d594924256424692be25cd05a00b3",
+      "path_alias_replacements": 21,
+      "source_sha256": "f6e1f8da2f59e7640ac910322f5312b195d0c15356eb0e05475e86fbbc325d0e"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s007/cycle_observation_state.json",
+      "exported_sha256": "638836caff51e4f59e4e6e8d844ff0ff8efc8308bc8b54697a675d2b0aaf79ea",
+      "path_alias_replacements": 3,
+      "source_sha256": "6856c41bbc6cc067914b840a062c98868b20d695d56818645320ccedf6aca8a1"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s007/geometry_gate.json",
+      "exported_sha256": "f24914b6db7f0002973e44b8ede7304ed045daded36f9395cb545f84487397e6",
+      "path_alias_replacements": 5,
+      "source_sha256": "858c1ee06988136be86091564f76355baeca9f1184f0ae221cce1176de984fbd"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s007/law_application_plan_s007.json",
+      "exported_sha256": "cea5b4f8c65a4929d089f11477aa04d0b05b9281973c2358068d5d5c385e16fd",
+      "path_alias_replacements": 20,
+      "source_sha256": "9be32b3ec927e277ff52cfd9444ecab19eebeea906a53d75e1368a0b086fa2a4"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s007/phase2_cycle_contract_s007.json",
+      "exported_sha256": "37e894c5954918f87c6e8f3315d2f1e3c14e89d4663236ebfc2b0dd1bd987e1f",
+      "path_alias_replacements": 60,
+      "source_sha256": "aaa7d14584243e390146cf4edfe8cc828adb50d9a6bd31a697ed6661429d47f9"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s007/phase2_cycle_decision_s007.json",
+      "exported_sha256": "05607f9d11aa8865c9288e6f13152e1673c604d5c5838c25093d3d7745dc702a",
+      "path_alias_replacements": 4,
+      "source_sha256": "dd87c217974dcba08254ab18d24e749bad826f3032aa21fc58527a873aa2989a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s007/phase2_cycle_update_s007.json",
+      "exported_sha256": "df097cfaaf7da12813f7013c1d83c277d1789e205b2dba35be77dcaea4e911c7",
+      "path_alias_replacements": 7,
+      "source_sha256": "1ab679230d3bc7a9d7b9e4fadfc0f9f285b92ed138a41cab2a9166cbb2eb389b"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/cycles/s007/phase2_law_design_contract_s007.json",
+      "exported_sha256": "b2b49d201c7d156ec4610cf868de6e43b92be9f8a5ff6783e614f5ce751247c7",
+      "path_alias_replacements": 21,
+      "source_sha256": "f7ba88a63a62a05fe10892ac27e00d2043baf5868bd906931c838ca9c64ce141"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c014/phase2_campaign_state.json",
+      "exported_sha256": "e3146c003833bd64d3ddac501ed4e85c87d73e06350357324f70432f3e686afa",
+      "path_alias_replacements": 28,
+      "source_sha256": "73674773dd9a31ef71ab02091def1aa0307d4bbbff22ece71506f162dfdc149a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/campaign_memory.json",
+      "exported_sha256": "a7ba469c9b5a0556efa62f2a2d67a944ca97ced447a43778e9db0265fd11bb86",
+      "path_alias_replacements": 84,
+      "source_sha256": "573c603204bdc0d7b8604aceb31082b6a2d87a86b7950a07752e03ca899f5601"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s000/cycle_observation_state.json",
+      "exported_sha256": "06fc0a76e5b1465732675e382bc9b5a9e9946b91a2be22de0c88b902b65ec24e",
+      "path_alias_replacements": 3,
+      "source_sha256": "19be01529584f48d122169057bf62acec805edb48ca0233af4db585686610a90"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s000/geometry_gate.json",
+      "exported_sha256": "ce3dea053cbe0740ffbfc037fb091a014e748cfc3646142e4d728af07e52bc7b",
+      "path_alias_replacements": 5,
+      "source_sha256": "15ecfb0eaba8c006d2d91d66450bd09608687b5a14516365c0f13661829753d5"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s000/phase2_cycle_contract_s000.json",
+      "exported_sha256": "96218523f48c26eb8c6ea1a03d18d2aa3ed2173f0f2881c16560d43bc25a0cb0",
+      "path_alias_replacements": 4,
+      "source_sha256": "3ed7aa265326e9cafe63e254d7e203edd658d930154b20e0351127b56f6b9f19"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s000/phase2_cycle_decision_s000.json",
+      "exported_sha256": "0e1406f1628c2e89c8c22a60086c0984d6edc2634a0f45d4683557886d02949d",
+      "path_alias_replacements": 4,
+      "source_sha256": "b3a262c9713a579709a9a9e0ae0d26be850828120bcfa05458d36e190feb5d2f"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s000/phase2_cycle_update_s000.json",
+      "exported_sha256": "21db3ef65b95c2fef4d631d57c1c5dc6edf717171337b5477fc4c6c4207ab4d7",
+      "path_alias_replacements": 7,
+      "source_sha256": "9676ebb45fe253b5bafde8034b9692eb126fd946d8dd756b7b0219a5773f8a71"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s000/phase2_law_design_contract_s000.json",
+      "exported_sha256": "e2a7e701382e696f7acd65cdda4d054809c48bb8992714a26be018c2e8b51d38",
+      "path_alias_replacements": 1,
+      "source_sha256": "0396e08bdd957f9365109f3afbb9022a687e02d807ec584d01736b4ae52fdffe"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s001/cycle_observation_state.json",
+      "exported_sha256": "3fa0941ece956370e9b7123c3109a1f66397c7a2fdbeb7beef838f0c7e2dd65b",
+      "path_alias_replacements": 3,
+      "source_sha256": "52459e8a45b4015ed7ca3502d2190812ef9a0eaf8c2f9d13d95b54de59bb267f"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s001/geometry_gate.json",
+      "exported_sha256": "762fd8f63a2ce5d815c5cb7139c13af0af07c4f4510fa8f2d9df523387498dc3",
+      "path_alias_replacements": 5,
+      "source_sha256": "11b47c548e40c90aefa8ed869bfd63eb7d40cbf71176fb90659d81af7ce07557"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s001/phase2_cycle_contract_s001.json",
+      "exported_sha256": "74bdbf41af85a4e1234b8bec99d1cdab40fcb6b77b1d583d93799b75041b94fe",
+      "path_alias_replacements": 8,
+      "source_sha256": "044408251d72e4403fdd3b137ce2fa098b2f294dc1985af469e8d9cb68b4aabf"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s001/phase2_cycle_decision_s001.json",
+      "exported_sha256": "4b280a094fb006a9dce15753c6f35fe89212f7a7f1445e7840c68f753cf21606",
+      "path_alias_replacements": 4,
+      "source_sha256": "6f504e2eddc6644e2afdc2812e429fd4454187e0add1769caf2b6af634f066b5"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s001/phase2_cycle_update_s001.json",
+      "exported_sha256": "69426da0e0973e0783ac37ef0d0c697ef08ff544b563a00d834574beddfd417c",
+      "path_alias_replacements": 7,
+      "source_sha256": "2ccc1f03c8b3849b4be957b1be2be30537e94976b2b63b14e1e34f72d0b87a33"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s001/phase2_law_design_contract_s001.json",
+      "exported_sha256": "41ecea947a826829eaf64d34a71bd572d2da24098751db9b58f6fe526012f334",
+      "path_alias_replacements": 1,
+      "source_sha256": "a000ddf96b4b1da1d55b1d8d78e6248c3eaa9ba6f453dfff82c7e57f328c718a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s002/cycle_observation_state.json",
+      "exported_sha256": "ae7a4140a92def87453efa0f6217a0ec46e8e3093d667bc06e399b4ae8e8a33d",
+      "path_alias_replacements": 3,
+      "source_sha256": "6c8133fe146c1b30db0568e6e958c6426ad5b4f9cfcbe8e4bd0e6dc7ea09f05a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s002/geometry_gate.json",
+      "exported_sha256": "50e0ec4517e6a5190289fcf3ccbb3c26a951ba1f98072bae77aa0b0423d234e6",
+      "path_alias_replacements": 5,
+      "source_sha256": "96af7875e527c72ce55230b5ff5bad3c35c9d85ca155d4d9f41ef94e5bf6ccaa"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s002/phase2_cycle_contract_s002.json",
+      "exported_sha256": "c4ac4f73d28b8b6daf2c03372c10b362c4b82edd63bc9f63c23ee81a35787128",
+      "path_alias_replacements": 8,
+      "source_sha256": "22fec53483e2b81fbcaacae5062af56f457fb9c897d5ca08a8df7d4f50a12b16"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s002/phase2_cycle_decision_s002.json",
+      "exported_sha256": "d5b603a13aac01f12660b0ed8d582c038bc9e542aefed7f330407f102f4dba2e",
+      "path_alias_replacements": 4,
+      "source_sha256": "3e8b9b4d32e74ce576f91a757413f3cff7c4d4ff99b81341355e03df80072795"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s002/phase2_cycle_update_s002.json",
+      "exported_sha256": "fb8142df42fd43a56ce926f1318964eafd4d88c1cd49d9b70b6622c33861b2d8",
+      "path_alias_replacements": 7,
+      "source_sha256": "b3faa9384948fb3233032ffdf91a5c21169d3fb5a1426ec6adb9a162d4c0612f"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s002/phase2_law_design_contract_s002.json",
+      "exported_sha256": "dbec7a4476ed0b22e0b1fc2317141e4daa314e0a4679d01778687538d970b810",
+      "path_alias_replacements": 1,
+      "source_sha256": "db58ff56a829a5eadfafbc32faf0701add081a3631ea9fea430631671b8bfbf8"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s003/cycle_observation_state.json",
+      "exported_sha256": "7ec34054b67ffc77e24d8ff5f9fd510c18ea6def8f6f329ea7e0fef0da4bf71a",
+      "path_alias_replacements": 3,
+      "source_sha256": "ca966293f0e599235973cacdd2a3260e296896e35e13d4e6361d7efaa02dfd2e"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s003/geometry_gate.json",
+      "exported_sha256": "15a3498765fbd8f6d85c008a219dc23961826b5c686e50dbe279a230d5187899",
+      "path_alias_replacements": 5,
+      "source_sha256": "7a40a23396f10074c81c04662555be92a5fe5e3ed1619c590cf7ac5badda65da"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s003/phase2_cycle_contract_s003.json",
+      "exported_sha256": "6ffa74e56835a7b92c500a41f8579890fd46b852c3e92a130e5335f58c040a6e",
+      "path_alias_replacements": 8,
+      "source_sha256": "141cdf1c02146dfc5a2a1ea180f7252f0642a866666f24017b4eb6da78246810"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s003/phase2_cycle_decision_s003.json",
+      "exported_sha256": "4d8c5ec433f8f228d2b5775175a19d0c1c3e26b58fe0ea6ec35f3cdb7536360e",
+      "path_alias_replacements": 4,
+      "source_sha256": "f606bf1b5e4ddd8bb83d116eb4f1ab17686575dacefbe0410ef62d1c45b150eb"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s003/phase2_law_design_contract_s003.json",
+      "exported_sha256": "c1c02bb1d081bc56e274a5a6f0323b6791b1d297468dd32ad1628fcb2b56a0fc",
+      "path_alias_replacements": 1,
+      "source_sha256": "2dc4f271ceb234d54753fbe3a70ae0664c2020d0461ef9f543801102eca4b848"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s004/cycle_observation_state.json",
+      "exported_sha256": "f81dd2ce6a9a78d5b177a7bbccd386d0f2d6861d223de08608869c615f4cab02",
+      "path_alias_replacements": 3,
+      "source_sha256": "497e341b0f9e10c0d86752a9706112289b1be51e8d493db9031a2abb38c2b6fe"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s004/geometry_gate.json",
+      "exported_sha256": "bf684a596b489d64f8497fabd39a833514991f712ce328818b69de589fe875a0",
+      "path_alias_replacements": 5,
+      "source_sha256": "3cddd9f5d896c9a4515cd88e48b86313d4c3ea6b975b9f760403d0d2aba1452c"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s004/phase2_cycle_contract_s004.json",
+      "exported_sha256": "f386f233ecf4c724c98ffae99b0daa5bbdbce15284e1d430fa2c1a9a18b30d25",
+      "path_alias_replacements": 7,
+      "source_sha256": "110e4f7a5615212a56582f447f57833ad42959a7fcc466ce249d8a6bb9ba2795"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s004/phase2_cycle_decision_s004.json",
+      "exported_sha256": "332750cab372d551baa13f5b44ab27c72ca1f29b38d411e2a92373018b7f008e",
+      "path_alias_replacements": 4,
+      "source_sha256": "703af58864703800b4f9ccfec6d8b8305ee14c67b7acac2c70c8d7958745cf0b"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s004/phase2_cycle_update_s004.json",
+      "exported_sha256": "7346a31d430900d56d80cc9a2a477aad440db47e6746ba665bcde4b96cd22bab",
+      "path_alias_replacements": 7,
+      "source_sha256": "e305620bc758ecc5c868bb1086ed9dc45e54072eab052c0f94323d7dee81f199"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s004/phase2_law_design_contract_s004.json",
+      "exported_sha256": "d2cd906c9197247e2b2a9fbbf2ae6326d14894db9132dcdf6622ee58f4db5b04",
+      "path_alias_replacements": 1,
+      "source_sha256": "7022de63d4a959ceb611ba2de2be6941192e9036bfbe6dda91c3e747c92205ae"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s005/cycle_observation_state.json",
+      "exported_sha256": "7a427595cd3f919b7b10b0027f1023706d89aa0763f32e410f792ac0d9815eab",
+      "path_alias_replacements": 3,
+      "source_sha256": "73c8f05da03dc3fd0263403f6bd0a5c3928aaa9e900a82c7b97f8715cf115660"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s005/geometry_gate.json",
+      "exported_sha256": "7326072231005676f2301a35014b54ca57e4ceb4d5e1fe0b3bce1b0667fa60d3",
+      "path_alias_replacements": 5,
+      "source_sha256": "fb6caf9f0c792a4b770b5b5cbbfdebe81ac10b409aa2a81b83f8e9b938a8631a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s005/law_application_plan_s005.json",
+      "exported_sha256": "2ad617acb057486e1aca1dfbe80ab753d6b5a22e5dc14dd79593fdb5dc38b9ab",
+      "path_alias_replacements": 20,
+      "source_sha256": "652d60373c8c27e5a526bf80574cdbcee37fcb530ca27a20f51807d14f4fa4fc"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s005/phase2_cycle_contract_s005.json",
+      "exported_sha256": "5e135a1e49691d35c488f541c1b959f99a1523e50f720fcf2ba0829482568866",
+      "path_alias_replacements": 47,
+      "source_sha256": "a585ebfa4dac29ec1561ec70da41beff0414202a7b16d66f9465b41e93e0cc35"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s005/phase2_cycle_decision_s005.json",
+      "exported_sha256": "3e1459fcda7864e729ec439685920750566689c29dff39cae924fe7f2f104d2a",
+      "path_alias_replacements": 4,
+      "source_sha256": "33163a7860cf90f3b53ffe2faa77be655a157d56f764b4628f633a3f3b0bbb0e"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s005/phase2_cycle_update_s005.json",
+      "exported_sha256": "960faefe140bdc30ab91684d6da3c6b3c1e91587a2d1ee450306a6b5fbd27eca",
+      "path_alias_replacements": 7,
+      "source_sha256": "3081d6e6d014141da1f5ee152186aea7e52889de48dfc92a53f77826a10ad475"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s005/phase2_law_design_contract_s005.json",
+      "exported_sha256": "7bffeedd911b4a0e8d31981d1347ae7e89ba817300ba9c2c2887de188df196e6",
+      "path_alias_replacements": 21,
+      "source_sha256": "101f9fbffd0598608cc7589ed2e827b7eda0ff7830a3074874890b144ee152b3"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s006/cycle_observation_state.json",
+      "exported_sha256": "9108a88e923d1c501dc0de61064cdfb1aa057fbcb31d2038483f79169c769f2e",
+      "path_alias_replacements": 3,
+      "source_sha256": "e6aedd8dcfe2818b60a577582c5782c91bc773a4c37df99ee396d770460b4b3c"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s006/geometry_gate.json",
+      "exported_sha256": "8d93fbd4358f72fd7cf3fbd270eec35d3b73d9dbfee49b54188b991283964c8c",
+      "path_alias_replacements": 5,
+      "source_sha256": "3ea095149bbb30487fbe53a79834f9919ba0aebab15ff15561a248988e6270f5"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s006/law_application_plan_s006.json",
+      "exported_sha256": "e3ea8f508008d04bf2ef0e438607060764a4099283d5b18a4abb1f1232fc6b80",
+      "path_alias_replacements": 20,
+      "source_sha256": "50348cd2d7a646c624e78f743f0636d672f4504f71bf5f11eefc2a192ebe8e2f"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s006/phase2_cycle_contract_s006.json",
+      "exported_sha256": "0c394c229d2dd359b56094736f965596df8942e25b0e81e2b44c62c737fd9dd9",
+      "path_alias_replacements": 60,
+      "source_sha256": "1d3ec1421b0a4dd71c93805ddb16172f6216076e866c70033c06600f92dd1860"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s006/phase2_cycle_decision_s006.json",
+      "exported_sha256": "9b5f643e0592fb7976212731e1c887b1aaeb37192eb37c3572642ecd5038bdda",
+      "path_alias_replacements": 4,
+      "source_sha256": "75d6a0ec984aae92d359cdee57f2d99bc618a091fff04eff5ecd71f6d3dbfacb"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s006/phase2_cycle_update_s006.json",
+      "exported_sha256": "57dcf27a002b335f4a641ce9b7cc43ed370269aef8eb665ddfa98dfa929b0a05",
+      "path_alias_replacements": 7,
+      "source_sha256": "7cea4c31717c7ae25d3b4fbe47a0c24dbae9063ac0a9c606e2b98c98e9e79a41"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s006/phase2_law_design_contract_s006.json",
+      "exported_sha256": "0b14f268d9e6104467dd89f46c34ce792240257bfd301c92776ff31aacad7a44",
+      "path_alias_replacements": 21,
+      "source_sha256": "5553f7584385bf00811175d362d56a5e6c282ddd9acb735540059a28229aadb0"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s007/cycle_observation_state.json",
+      "exported_sha256": "554e0d331e03ee6bcc4cb6c2145a4bcf9b8129c6aaa4fb09f9ea4ff7c5e3ee27",
+      "path_alias_replacements": 3,
+      "source_sha256": "cac2061d02398bb73c3093b6312b63458d22f8432ce821fe61fb3cc7b089d6f1"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s007/geometry_gate.json",
+      "exported_sha256": "ce88f03b97add8b453f35a6c9c958e18e59c39e4faad473fdb64e741ae4324a2",
+      "path_alias_replacements": 5,
+      "source_sha256": "7d2dbb9b86b3a744e55ebfa7e9329a92139da246a10c40de90374bcad6f3932a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s007/law_application_plan_s007.json",
+      "exported_sha256": "9717a18a19cdd9f0d97dadc0eaa1a2985ba05ec96b49eb45991ca5f7049291d0",
+      "path_alias_replacements": 20,
+      "source_sha256": "37bc16f329cfb6272cece39b5f843fd91cf5db7aa7110d17af6d2c5c31ba1e5c"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s007/phase2_cycle_contract_s007.json",
+      "exported_sha256": "038d2ae710389f19a8ee8737f6a5ed68c97873fc4cf53b083860f75ec0a44ae5",
+      "path_alias_replacements": 60,
+      "source_sha256": "16a190988605536e8603dddf0999a9fd9a1158aeae0dd115d2405b4c53e541bd"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s007/phase2_cycle_decision_s007.json",
+      "exported_sha256": "09179ad3fceb034a8f037bf4ee2d3af1954f20d7a71d07b3bfb34f2edcdb67d9",
+      "path_alias_replacements": 4,
+      "source_sha256": "0893678738a3b962e02eea12c1981539f17b4eff1e14675389123c1f7e5deff6"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s007/phase2_cycle_update_s007.json",
+      "exported_sha256": "fece34358aacb5f875c9a0107f7c49c9e5b59ba0f1ae2685368238f3b2a1c2ab",
+      "path_alias_replacements": 7,
+      "source_sha256": "420d5ee8d611f024dcc6d4ea4fdeccdee876cbc9b1aa78cd1d0e5c8714004575"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s007/phase2_law_design_contract_s007.json",
+      "exported_sha256": "a1f2802683fefcc672e31f41f8046beac30baf87019fd05e1104e52f07a35732",
+      "path_alias_replacements": 21,
+      "source_sha256": "a9500ff8e357cac7e755860f73cddf1e215c85d20783313c1d90707fbec5a299"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s008/cycle_observation_state.json",
+      "exported_sha256": "cdcd3c07475c7b841f1092466450939f8cd7342ee05e04187db1d0cf385b9ab7",
+      "path_alias_replacements": 3,
+      "source_sha256": "7d1aacbf2b7a076587df90ab5c49fae60271db9e4b5de527b902abac39441d05"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s008/geometry_gate.json",
+      "exported_sha256": "d45a7ab64e3deefbc9d5c8f115c8d6142beb1d8b3570dd4c0b16f070415b719a",
+      "path_alias_replacements": 5,
+      "source_sha256": "4d466aed39df89095f0b47c28460d9f28a8d35a274226b7f5b137c9f45a3a608"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s008/law_application_plan_s008.json",
+      "exported_sha256": "1b44552a3d38db40b7c9bfa7b77d691ca29873f4870660c8e04c13ad0ea2ffc0",
+      "path_alias_replacements": 20,
+      "source_sha256": "c1dbe80281a7dca2b9fc23ef7154dc4c2a9710a4c0a4c556c54fa47cd51b50d5"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s008/phase2_cycle_contract_s008.json",
+      "exported_sha256": "5f1215d502fc2de06e821d406d9ba8e0615122ec7987f0f00166794d560112aa",
+      "path_alias_replacements": 60,
+      "source_sha256": "b031f14bc97beb9817d65ed6fbe0162ce34a8433fecf0836ac84c7c4180cd23a"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s008/phase2_cycle_decision_s008.json",
+      "exported_sha256": "a3b8b55c03d4f5d199a57c777caf2fbcf195687adf91ac0e9dacd14f5393e869",
+      "path_alias_replacements": 4,
+      "source_sha256": "5641be7e8daf23ee5d70bb2d8385d24dfec628e7674112b3f4114d639609d917"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s008/phase2_cycle_update_s008.json",
+      "exported_sha256": "df02330d9a3f731bdfdf5ea467a69eb2e6d6c04a3a393b1cc3aa278c1075ec5b",
+      "path_alias_replacements": 7,
+      "source_sha256": "78a4f55451db166cf18c8a86b69370226368a7d75dc09ff2caf6c56678bdb2f3"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s008/phase2_law_design_contract_s008.json",
+      "exported_sha256": "ff2553d7c2fce9840128ae56669a5f5031a9b8515372a300b150b2d76abdfd01",
+      "path_alias_replacements": 21,
+      "source_sha256": "564176b9afb465b692a6d54a7320483a3205b34b9c65a2ef58efd4e1896e9829"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s009/cycle_observation_state.json",
+      "exported_sha256": "91e36781c0ee6c118ded7be99582e012f526b698cdaf2bc4453d5dc38c79ae50",
+      "path_alias_replacements": 3,
+      "source_sha256": "661833ca5f2269b36e9ede2734a8fc8c569405af4322d9a90c3334ab40e0f099"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s009/geometry_gate.json",
+      "exported_sha256": "2cfa64429d963c08321cb6c7a706254bae72bb74a19738edb701deefd2895db9",
+      "path_alias_replacements": 5,
+      "source_sha256": "cf6f74dcd20e7eee34bc253a3dd13223e376b4309b0ebebf6b42c58682d4b1b8"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s009/law_application_plan_s009.json",
+      "exported_sha256": "60e8c8a6894de22f4776fc5ac97c709fffb1e5e986e4bd266051f9a070b48f56",
+      "path_alias_replacements": 20,
+      "source_sha256": "5be2b155b5fec13f040effbc5f7939cbe34e98bcf2e07881df240155d433c144"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s009/phase2_cycle_contract_s009.json",
+      "exported_sha256": "8dc6ebe41400abacb1871c1c5ced929aebc48563bfe9bd5989d6fe1c8acbb66b",
+      "path_alias_replacements": 60,
+      "source_sha256": "23a90caad885a96d8e9c007817ed28a0f64eb580e7dfb5afdad475bea7f1654c"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s009/phase2_cycle_decision_s009.json",
+      "exported_sha256": "065a3037f689a4069d964b1a352ed09bc153a657e441c94d03d379c6471a9d7e",
+      "path_alias_replacements": 4,
+      "source_sha256": "f6d502bd58271f1fbe06739d75f3802f472a1851f7151cdcfa16129eb05fef18"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s009/phase2_cycle_update_s009.json",
+      "exported_sha256": "2f1d00cc4258f26ba79ac0f98b28118c95108f9cfe7325afd720f285ee07246e",
+      "path_alias_replacements": 7,
+      "source_sha256": "d10b981735d734de9c1b053ac116bfc705e7e007c055275afc2d698d8f44182e"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/cycles/s009/phase2_law_design_contract_s009.json",
+      "exported_sha256": "fe8ed10836133ab1f5e3cf81cb6904132b224aeff1ac6db1519fb843f04e7834",
+      "path_alias_replacements": 21,
+      "source_sha256": "ef5d061b64b7b7a11cc3061be910ed87d3f5f2fefa8c6e7486d5b85a96bf3620"
+    },
+    {
+      "destination": "records/campaigns/stage_II/p2_c015/phase2_campaign_state.json",
+      "exported_sha256": "0faeeb2f59a2ad04e891eb1ad6064a5852fc383aa4073a2ad362976705394918",
+      "path_alias_replacements": 34,
+      "source_sha256": "c00daa3141b837aebdff970cfe531929c772772cd82897b7215fa14d5c8e1f82"
+    },
+    {
+      "destination": "records/fem_evidence/figure_cases/phase1/c002/s000/b1/original_llm_reflection.json",
+      "exported_sha256": "05e7e3c3ef2dd1456af20cbd5437c1251056838a0f3347cc35a51bde029e48ba",
+      "path_alias_replacements": 118,
+      "source_sha256": "9f049cc2f1ee344268d383a6f91847e1babc38b4a327639ebb305556f984b4b1"
+    },
+    {
+      "destination": "records/game_validation/README.md",
+      "exported_sha256": "294c68fc78957ecc3bdd17803e1af8593db8ffb602e5bd233cbec0bf71044025",
+      "path_alias_replacements": 1,
+      "source_sha256": "f57500cbcc28038dad021cb8fb7cef3836a13d1ef2464d0b237a3ffe9cb6d645"
+    },
+    {
+      "destination": "records/game_validation/raw/homogeneous/manifest.json",
+      "exported_sha256": "cbb2fa9d0c1659214f9cabbc630ddafe92c1fef047a6fe3de4b4025788947892",
+      "path_alias_replacements": 2,
+      "source_sha256": "bc3822fe0e3ebd309311da307962468e102b42a6af25109b6cfb19cad712160c"
+    },
+    {
+      "destination": "records/game_validation/raw/homogeneous/metadata.json",
+      "exported_sha256": "18be3bc8d2aca82f9b1e9fb556a8ce5a2eacd70040e3cd4a67d71cebb5151d5a",
+      "path_alias_replacements": 11,
+      "source_sha256": "22ad4eb69d7406dcbfbe5c65b9b52cdfe441b5fbb9bec823bcd10df4e5850097"
+    },
+    {
+      "destination": "records/game_validation/raw/homogeneous/source_availability.json",
+      "exported_sha256": "0e5e64b646aaca650b62af76c277eee56d368a2451a1cdaa04ca655744a8a7ea",
+      "path_alias_replacements": 2,
+      "source_sha256": "880cb5b5f381200d9394f9377e72b824e0d360ae85eea5a225df5ce03dac24db"
+    },
+    {
+      "destination": "records/game_validation/source_notes/12_diagonal_mirror_audit.md",
+      "exported_sha256": "0695eedd6e874a6ee0bf3b10aed6c4f46f792811ad11aacbca36afbe1c4db6ad",
+      "path_alias_replacements": 2,
+      "source_sha256": "be2c8d0530dc5c118b85bbc806bec7990ddbc57e9ca6d0bd9be1dcb45a5aff4f"
+    },
+    {
+      "destination": "records/game_validation/source_notes/14_quad20x9_suite_results.md",
+      "exported_sha256": "adf5eefa36da53303150d36b373516d88bb42bc2384a78caac4085b9edcfe49e",
+      "path_alias_replacements": 1,
+      "source_sha256": "3d78bc1d1bb4d9a853a52d982211d7cb235c9dc5c3402d0bbf031d63c4ec99b6"
+    },
+    {
+      "destination": "records/shared_phase2/global_phase2_memory.json",
+      "exported_sha256": "b65e132ef881f0421532f417c872e1eb97f09c46d2f8e52708be8e16d9d39b1d",
+      "path_alias_replacements": 262,
+      "source_sha256": "33b0c5b02036adf24a793a1435a40d7d32b8fec70d6d266ce9bec227b530a6fb"
+    },
+    {
+      "destination": "records/shared_phase2/phase2_reinterpreted_phase1_evidence.json",
+      "exported_sha256": "81439ee360d73d3053f7371e4adbc5430c7c76fb67b270045f0948660be33eb4",
+      "path_alias_replacements": 79,
+      "source_sha256": "d9a67188e07ddeb117d0b1c5b9dd1d80a77d235839a8410831bb42c9dbdc2f99"
+    },
+    {
+      "destination": "records/shared_phase2/phase2_target_benchmark.json",
+      "exported_sha256": "6b82618d1097916b48128a48b295908829331e15b3d09f17fcdc7f9d12a1bd53",
+      "path_alias_replacements": 1,
+      "source_sha256": "562f9677fa2377869b0bbe781d4777d85de00b1f959c992b15a24fff41072cab"
+    }
+  ],
+  "files_transformed": 328,
+  "path_alias_replacements": 5420,
+  "rule": "Known local source roots are replaced by logical archive identifiers.",
+  "schema_version": 1
+}

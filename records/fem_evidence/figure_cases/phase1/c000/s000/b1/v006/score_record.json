@@ -1,0 +1,88 @@
+{
+  "batch": "b1",
+  "campaign": "c000",
+  "crack_path_design_grid": {
+    "combined_material_crack_ascii": [
+      "11111111111111111111",
+      "11111121122221111111",
+      "11111222222222111111",
+      "11111222222222111111",
+      "-----xX2222222ssssss",
+      "111122XX22222ss11111",
+      "1111122XXX22ss111111",
+      "11111122Xx2ss1111111",
+      "11ssssssssss11111111"
+    ],
+    "row_order": "top_to_bottom",
+    "summary": {
+      "active_cell_count": 31,
+      "all_activity_bbox": {
+        "ix_max": 19,
+        "ix_min": 2,
+        "iy_max": 4,
+        "iy_min": 0
+      },
+      "edge_crack_cell_count": 1,
+      "initial_crack_cell_count": 5,
+      "main_crack_bbox": {
+        "ix_max": 9,
+        "ix_min": 5,
+        "iy_max": 4,
+        "iy_min": 1
+      },
+      "main_crack_cell_count": 9,
+      "secondary_or_off_path_cell_count": 22,
+      "surface_length_nm_total": 330.2510086052994
+    }
+  },
+  "cycle": "s000",
+  "design_id": "midspan_staggered_process_zone_v006_tetris52",
+  "failure_mode": "functional_bypass_fracture",
+  "feedback_text": "Projected crack surfaces nearly cover the effective ligament and residual reaction force is small (F_final/F_peak=0.016); this is treated as mechanically failed even though the connected-crack terminal criterion was not reached. Branch-aware classification marks this as functional bypass fracture: projected crack coverage is 1.2, but seed-connected forward progress is only 0.355 of target. Secondary disconnected crack components detected: 1.",
+  "metrics": {
+    "final_to_peak_force_ratio": 0.015966971216978116,
+    "largest_snap_nm": 8.0
+  },
+  "phase": "phase1",
+  "score": 0.523291264566511,
+  "score_protocol": "design_v4",
+  "score_terms": {
+    "branch_reliability": 0.616218586608197,
+    "contained_branching_score": 0.7741477272727273,
+    "crack_surface_creation": 0.8387799564270186,
+    "daughter_crack_score": 1.0,
+    "delayed_damage_onset": 0.0,
+    "designable_crack_surface_fraction": 1.0,
+    "edge_artifact_score": 0.25974025974025977,
+    "edge_failure_penalty": 0.06233766233766234,
+    "energy_balance_effective_75nm": 0.5295415691160267,
+    "energy_per_designable_deleted_element": 0.8455432497621502,
+    "growth_increment_score": 0.3333333333333333,
+    "instability_penalty": 0.11428571428571428,
+    "interface_penalty": 0.1268882175226586,
+    "manufacturing_complexity": 0.07613293051359517,
+    "manufacturing_simplicity": 0.9238670694864048,
+    "off_path_penalty": 0.7480519480519481,
+    "peak_force_reference": 3000000.0,
+    "peak_reaction_force": 0.5683234026435431,
+    "phase2_cluster_count": 1,
+    "phase2_cluster_norm": 0.0,
+    "projected_fracture_progress": 1.0,
+    "residual_final_force_curvature": 0.35,
+    "residual_final_force_reference_nN": 3000000.0,
+    "residual_final_force_score": 0.09733328998428137,
+    "residual_load_capacity": 0.07832286593796511,
+    "residual_load_capacity_raw": 0.015966971216978116,
+    "residual_ratio_curvature": 0.25,
+    "residual_ratio_score": 0.06302541843317049,
+    "stable_crack_growth": 0.6095238095238095,
+    "target_progress": 0.35476190476142855,
+    "total_crack_surface": 0.8387799564270186,
+    "work_to_target_extension": 0.10143278118269573
+  },
+  "source_feedback_path": "backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c000_s000_fem_b1/round_000/tetris_fem_feedback.json",
+  "source_run": "tetris52_paper_v2_learning_contract_gpt54_v2_c000_s000",
+  "source_variant_index": 6,
+  "status": "ok",
+  "variant_id": "midspan_staggered_process_zone_v006"
+}

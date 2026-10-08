@@ -1,0 +1,51 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c014",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-09-24T01:48:13.789978+00:00",
+  "cycle_id": "s004",
+  "protocol": "tetris52_paper_v2_phase2_law_design_gate_v1",
+  "reasons": [],
+  "required_tests": [
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "Score beats the current accepted design while maintaining projected_fracture_progress=1.0 and preserving at least cycle-reference-level residual/work support.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": false,
+      "purpose": "A compact/tighter descendant outperforms the broadened control and shows better target-coupled balance than the broadened y_shift=0 bypass case.",
+      "test_role": "diagnostic_control"
+    },
+    {
+      "design_role": "validity",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "minimum_required": true,
+      "purpose": "One branch-governing setting produces better full score and better joint path/residual evidence than the other, clarifying whether secondary fracture is useful or excessive here.",
+      "test_role": "ablation"
+    }
+  ],
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only if FEM shows a hard protected/support/boundary-region fracture or explicit rule violation.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "neutral_secondary_fracture",
+    "productive_if": "A nonzero branch/off-path pattern is productive only if score rises while target_progress improves or holds high, and residual_load_capacity/work_to_target_extension remain strong without boundary/rule events."
+  },
+  "status": "pass",
+  "warnings": []
+}

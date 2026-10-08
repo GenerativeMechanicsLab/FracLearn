@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="410.0" y="32" text-anchor="middle" font-size="22" font-family="Arial">Expert: Crack Event Counts</text>
+<line x1="95" y1="320" x2="790" y2="320" stroke="black"/>
+<line x1="95" y1="55" x2="95" y2="320" stroke="black"/>
+<line x1="95" y1="320.000" x2="790" y2="320.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="89" y1="320.000" x2="95" y2="320.000" stroke="black"/>
+<text x="85" y="324.000" text-anchor="end" font-size="12" font-family="Arial">0.000</text>
+<line x1="95" y1="253.750" x2="790" y2="253.750" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="89" y1="253.750" x2="95" y2="253.750" stroke="black"/>
+<text x="85" y="257.750" text-anchor="end" font-size="12" font-family="Arial">6.25</text>
+<line x1="95" y1="187.500" x2="790" y2="187.500" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="89" y1="187.500" x2="95" y2="187.500" stroke="black"/>
+<text x="85" y="191.500" text-anchor="end" font-size="12" font-family="Arial">12.5</text>
+<line x1="95" y1="121.250" x2="790" y2="121.250" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="89" y1="121.250" x2="95" y2="121.250" stroke="black"/>
+<text x="85" y="125.250" text-anchor="end" font-size="12" font-family="Arial">18.8</text>
+<line x1="95" y1="55.000" x2="790" y2="55.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="89" y1="55.000" x2="95" y2="55.000" stroke="black"/>
+<text x="85" y="59.000" text-anchor="end" font-size="12" font-family="Arial">25.0</text>
+<rect x="114.460" y="298.800" width="100.080" height="21.200" fill="#2563eb"/>
+<text x="164.500" y="292.800" text-anchor="middle" font-size="12" font-family="Arial">2</text>
+<text x="164.500" y="338.000" text-anchor="end" font-size="11" font-family="Arial" transform="rotate(-35 164.500 338.000)">edge_failure</text>
+<rect x="253.460" y="55.000" width="100.080" height="265.000" fill="#2563eb"/>
+<text x="303.500" y="49.000" text-anchor="middle" font-size="12" font-family="Arial">25</text>
+<text x="303.500" y="338.000" text-anchor="end" font-size="11" font-family="Arial" transform="rotate(-35 303.500 338.000)">elastic_or_arrest</text>
+<rect x="392.460" y="118.600" width="100.080" height="201.400" fill="#2563eb"/>
+<text x="442.500" y="112.600" text-anchor="middle" font-size="12" font-family="Arial">19</text>
+<text x="442.500" y="338.000" text-anchor="end" font-size="11" font-family="Arial" transform="rotate(-35 442.500 338.000)">secondary_crack</text>
+<rect x="531.460" y="288.200" width="100.080" height="31.800" fill="#2563eb"/>
+<text x="581.500" y="282.200" text-anchor="middle" font-size="12" font-family="Arial">3</text>
+<text x="581.500" y="338.000" text-anchor="end" font-size="11" font-family="Arial" transform="rotate(-35 581.500 338.000)">snap_through</text>
+<rect x="670.460" y="161.000" width="100.080" height="159.000" fill="#2563eb"/>
+<text x="720.500" y="155.000" text-anchor="middle" font-size="12" font-family="Arial">15</text>
+<text x="720.500" y="338.000" text-anchor="end" font-size="11" font-family="Arial" transform="rotate(-35 720.500 338.000)">stable_crack_advance</text>
+</svg>

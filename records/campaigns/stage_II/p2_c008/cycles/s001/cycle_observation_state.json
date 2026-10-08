@@ -1,0 +1,1342 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "agent",
+  "batch_best_scores": [
+    0.48187841174638485,
+    0.5071470614653104,
+    0.4808875580992036
+  ],
+  "batch_records": [
+    {
+      "batch_id": "b0",
+      "best_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          ".....22222222.......",
+          ".....2222.22222222..",
+          ".......222222222.2..",
+          ".....2222.22222222..",
+          "......2222.....222..",
+          "...............222..",
+          "...................."
+        ],
+        "design_id": "interior_guided_corridor_with_local_handoff_refinement_v000_tetris52",
+        "dof_state": {
+          "handoff_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "interior_guidance_span",
+              "downstream_right_release"
+            ],
+            "value": 0
+          },
+          "release_strength": {
+            "parameter": "density_bias",
+            "region_names": [
+              "downstream_right_release"
+            ],
+            "value": -1
+          }
+        },
+        "objective_value": 0.48187841174638485,
+        "region_allocation": [
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 10,
+            "region": "interior_guidance_span",
+            "requested_blocks": 10
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 3,
+            "region": "downstream_right_release",
+            "requested_blocks": 3
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.32362459546925565,
+          "energy_balance_effective_75nm": 0.595874999836883,
+          "instability_penalty": 0.15714285714285714,
+          "largest_snap_nm": 11.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 8.134059379365357e-10,
+          "score": 0.48187841174638485,
+          "stable_crack_growth": 0.6950134770889488,
+          "total_crack_surface": 0.6732026143790883,
+          "work_to_target_extension": 0.12633677840841726
+        },
+        "source_variant_index": 0,
+        "status": "ok",
+        "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v000"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c008_s001_fem_b0/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          "......22222222......",
+          ".....2222.2222.22...",
+          "......222222222.22..",
+          ".....222..222.2222..",
+          ".....222222222.2222.",
+          "....................",
+          "...................."
+        ],
+        "design_id": "interior_guided_corridor_with_local_handoff_refinement_v023_tetris52",
+        "dof_state": {
+          "handoff_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "interior_guidance_span",
+              "downstream_right_release"
+            ],
+            "value": 1
+          },
+          "release_strength": {
+            "parameter": "density_bias",
+            "region_names": [
+              "downstream_right_release"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.4261964033515295,
+        "region_allocation": [
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 10,
+            "region": "interior_guidance_span",
+            "requested_blocks": 10
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 3,
+            "region": "downstream_right_release",
+            "requested_blocks": 3
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.38910505836575876,
+          "energy_balance_effective_75nm": 0.5431203104553531,
+          "instability_penalty": 0.23809523809571428,
+          "largest_snap_nm": 16.6666666667,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 5.050119704846923e-10,
+          "score": 0.4261964033515295,
+          "stable_crack_growth": 0.6501831501829121,
+          "total_crack_surface": 0.5599128540305013,
+          "work_to_target_extension": 0.10706251923171092
+        },
+        "source_variant_index": 23,
+        "status": "ok",
+        "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v023"
+      }
+    },
+    {
+      "batch_id": "b1",
+      "best_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          ".....22.22222.......",
+          ".....222222222.22...",
+          "......2222.222.222..",
+          ".....22.222222222...",
+          ".....22222222.222...",
+          "..............22....",
+          "...................."
+        ],
+        "design_id": "interior_guided_corridor_with_local_handoff_refinement_v011_tetris52",
+        "dof_state": {
+          "handoff_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "interior_guidance_span",
+              "downstream_right_release"
+            ],
+            "value": 1
+          },
+          "release_strength": {
+            "parameter": "density_bias",
+            "region_names": [
+              "downstream_right_release"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.5071470614653104,
+        "region_allocation": [
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 10,
+            "region": "interior_guidance_span",
+            "requested_blocks": 10
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 3,
+            "region": "downstream_right_release",
+            "requested_blocks": 3
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.2702702702702703,
+          "energy_balance_effective_75nm": 0.5553153930636694,
+          "instability_penalty": 0.24285714285714285,
+          "largest_snap_nm": 17.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.06693763862479807,
+          "score": 0.5071470614653104,
+          "stable_crack_growth": 0.633673469387755,
+          "total_crack_surface": 0.8061002178649317,
+          "work_to_target_extension": 0.11184826856606835
+        },
+        "source_variant_index": 11,
+        "status": "ok",
+        "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v011"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c008_s001_fem_b1/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          ".....22222..........",
+          ".....2222.222222....",
+          ".......222222222.2..",
+          ".....22222.2222222..",
+          ".....2222222..22222.",
+          "..............222...",
+          "...................."
+        ],
+        "design_id": "interior_guided_corridor_with_local_handoff_refinement_v016_tetris52",
+        "dof_state": {
+          "handoff_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "interior_guidance_span",
+              "downstream_right_release"
+            ],
+            "value": 0
+          },
+          "release_strength": {
+            "parameter": "density_bias",
+            "region_names": [
+              "downstream_right_release"
+            ],
+            "value": -1
+          }
+        },
+        "objective_value": 0.3730592853200833,
+        "region_allocation": [
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 10,
+            "region": "interior_guidance_span",
+            "requested_blocks": 10
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 3,
+            "region": "downstream_right_release",
+            "requested_blocks": 3
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.42372881355932207,
+          "energy_balance_effective_75nm": 0.3753282786318609,
+          "instability_penalty": 0.12857142857142856,
+          "largest_snap_nm": 9.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 3.934022525072416e-10,
+          "score": 0.3730592853200833,
+          "stable_crack_growth": 0.725187969924812,
+          "total_crack_surface": 0.5141612200435715,
+          "work_to_target_extension": 0.06209709242928923
+        },
+        "source_variant_index": 16,
+        "status": "ok",
+        "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v016"
+      }
+    },
+    {
+      "batch_id": "b2",
+      "best_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          "....222222..........",
+          "....222222222.......",
+          "......222222222.22..",
+          ".....222222222.222..",
+          ".....2222222.22222..",
+          "..............22....",
+          "...................."
+        ],
+        "design_id": "interior_guided_corridor_with_local_handoff_refinement_v003_tetris52",
+        "dof_state": {
+          "handoff_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "interior_guidance_span",
+              "downstream_right_release"
+            ],
+            "value": 1
+          },
+          "release_strength": {
+            "parameter": "density_bias",
+            "region_names": [
+              "downstream_right_release"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.4808875580992036,
+        "region_allocation": [
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 10,
+            "region": "interior_guidance_span",
+            "requested_blocks": 10
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 3,
+            "region": "downstream_right_release",
+            "requested_blocks": 3
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.2932551319648094,
+          "energy_balance_effective_75nm": 0.46657021989171027,
+          "instability_penalty": 0.18571428571428572,
+          "largest_snap_nm": 13.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.09250664111443077,
+          "score": 0.4808875580992036,
+          "stable_crack_growth": 0.6966165413533835,
+          "total_crack_surface": 0.7429193899782159,
+          "work_to_target_extension": 0.08511016266148311
+        },
+        "source_variant_index": 3,
+        "status": "ok",
+        "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v003"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c008_s001_fem_b2/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          "......2222..........",
+          "....22222.222222....",
+          "....222222.222222...",
+          "....22222.222222222.",
+          "......2222....2222..",
+          "..............222...",
+          "...................."
+        ],
+        "design_id": "interior_guided_corridor_with_local_handoff_refinement_v006_tetris52",
+        "dof_state": {
+          "handoff_width": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "interior_guidance_span",
+              "downstream_right_release"
+            ],
+            "value": 0
+          },
+          "release_strength": {
+            "parameter": "density_bias",
+            "region_names": [
+              "downstream_right_release"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.4391093784650169,
+        "region_allocation": [
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 10,
+            "region": "interior_guidance_span",
+            "requested_blocks": 10
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 3,
+            "region": "downstream_right_release",
+            "requested_blocks": 3
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.39215686274509803,
+          "energy_balance_effective_75nm": 0.5978864824241228,
+          "instability_penalty": 0.17142857142857143,
+          "largest_snap_nm": 12.0,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 2.7713873671975444e-10,
+          "score": 0.4391093784650169,
+          "stable_crack_growth": 0.6642857142857143,
+          "total_crack_surface": 0.555555555555558,
+          "work_to_target_extension": 0.12652174271004976
+        },
+        "source_variant_index": 6,
+        "status": "ok",
+        "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v006"
+      }
+    }
+  ],
+  "can_feed_agent": true,
+  "confirmed_useful_features": [
+    "champion keeps phase2_cluster_count=1",
+    "champion edge_artifact_score=0.2703",
+    "champion DOF handoff_width:corridor_width=1",
+    "champion DOF release_strength:density_bias=0"
+  ],
+  "current_cycle_champion": {
+    "batch_id": "b1",
+    "design_ascii_preview": [
+      "....................",
+      "....................",
+      ".....22.22222.......",
+      ".....222222222.22...",
+      "......2222.222.222..",
+      ".....22.222222222...",
+      ".....22222222.222...",
+      "..............22....",
+      "...................."
+    ],
+    "design_id": "interior_guided_corridor_with_local_handoff_refinement_v011_tetris52",
+    "dof_state": {
+      "handoff_width": {
+        "parameter": "corridor_width",
+        "region_names": [
+          "interior_guidance_span",
+          "downstream_right_release"
+        ],
+        "value": 1
+      },
+      "release_strength": {
+        "parameter": "density_bias",
+        "region_names": [
+          "downstream_right_release"
+        ],
+        "value": 0
+      }
+    },
+    "objective_value": 0.5071470614653104,
+    "region_allocation": [
+      {
+        "canonical_pattern": "horizontal_stagger",
+        "pattern": "horizontal_stagger",
+        "placed_blocks": 10,
+        "region": "interior_guidance_span",
+        "requested_blocks": 10
+      },
+      {
+        "canonical_pattern": "compact_cluster",
+        "pattern": "compact_cluster",
+        "placed_blocks": 3,
+        "region": "downstream_right_release",
+        "requested_blocks": 3
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.2702702702702703,
+      "energy_balance_effective_75nm": 0.5553153930636694,
+      "instability_penalty": 0.24285714285714285,
+      "largest_snap_nm": 17.0,
+      "phase2_cluster_count": 1,
+      "residual_load_capacity": 0.06693763862479807,
+      "score": 0.5071470614653104,
+      "stable_crack_growth": 0.633673469387755,
+      "total_crack_surface": 0.8061002178649317,
+      "work_to_target_extension": 0.11184826856606835
+    },
+    "source_variant_index": 11,
+    "status": "ok",
+    "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v011"
+  },
+  "current_cycle_worst_case": {
+    "batch_id": "b1",
+    "design_ascii_preview": [
+      "....................",
+      "....................",
+      ".....22222..........",
+      ".....2222.222222....",
+      ".......222222222.2..",
+      ".....22222.2222222..",
+      ".....2222222..22222.",
+      "..............222...",
+      "...................."
+    ],
+    "design_id": "interior_guided_corridor_with_local_handoff_refinement_v016_tetris52",
+    "dof_state": {
+      "handoff_width": {
+        "parameter": "corridor_width",
+        "region_names": [
+          "interior_guidance_span",
+          "downstream_right_release"
+        ],
+        "value": 0
+      },
+      "release_strength": {
+        "parameter": "density_bias",
+        "region_names": [
+          "downstream_right_release"
+        ],
+        "value": -1
+      }
+    },
+    "objective_value": 0.3730592853200833,
+    "region_allocation": [
+      {
+        "canonical_pattern": "horizontal_stagger",
+        "pattern": "horizontal_stagger",
+        "placed_blocks": 10,
+        "region": "interior_guidance_span",
+        "requested_blocks": 10
+      },
+      {
+        "canonical_pattern": "compact_cluster",
+        "pattern": "compact_cluster",
+        "placed_blocks": 3,
+        "region": "downstream_right_release",
+        "requested_blocks": 3
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.42372881355932207,
+      "energy_balance_effective_75nm": 0.3753282786318609,
+      "instability_penalty": 0.12857142857142856,
+      "largest_snap_nm": 9.0,
+      "phase2_cluster_count": 1,
+      "residual_load_capacity": 3.934022525072416e-10,
+      "score": 0.3730592853200833,
+      "stable_crack_growth": 0.725187969924812,
+      "total_crack_surface": 0.5141612200435715,
+      "work_to_target_extension": 0.06209709242928923
+    },
+    "source_variant_index": 16,
+    "status": "ok",
+    "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v016"
+  },
+  "evaluated_representatives": [
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".....22.22222.......",
+        ".....222222222.22...",
+        "......2222.222.222..",
+        ".....22.222222222...",
+        ".....22222222.222...",
+        "..............22....",
+        "...................."
+      ],
+      "design_id": "interior_guided_corridor_with_local_handoff_refinement_v011_tetris52",
+      "dof_state": {
+        "handoff_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "interior_guidance_span",
+            "downstream_right_release"
+          ],
+          "value": 1
+        },
+        "release_strength": {
+          "parameter": "density_bias",
+          "region_names": [
+            "downstream_right_release"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5071470614653104,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 10,
+          "region": "interior_guidance_span",
+          "requested_blocks": 10
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "downstream_right_release",
+          "requested_blocks": 3
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2702702702702703,
+        "energy_balance_effective_75nm": 0.5553153930636694,
+        "instability_penalty": 0.24285714285714285,
+        "largest_snap_nm": 17.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.06693763862479807,
+        "score": 0.5071470614653104,
+        "stable_crack_growth": 0.633673469387755,
+        "total_crack_surface": 0.8061002178649317,
+        "work_to_target_extension": 0.11184826856606835
+      },
+      "source_variant_index": 11,
+      "status": "ok",
+      "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v011"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".....222222.........",
+        ".....22222222....2..",
+        ".......222222222.22.",
+        ".....22.222222222.2.",
+        "....22222222...222..",
+        "...............222..",
+        "...................."
+      ],
+      "design_id": "interior_guided_corridor_with_local_handoff_refinement_v021_tetris52",
+      "dof_state": {
+        "handoff_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "interior_guidance_span",
+            "downstream_right_release"
+          ],
+          "value": 1
+        },
+        "release_strength": {
+          "parameter": "density_bias",
+          "region_names": [
+            "downstream_right_release"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.49588244984280855,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 10,
+          "region": "interior_guidance_span",
+          "requested_blocks": 10
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "downstream_right_release",
+          "requested_blocks": 3
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.31645569620253167,
+        "energy_balance_effective_75nm": 0.5409742739395326,
+        "instability_penalty": 0.2571428571428571,
+        "largest_snap_nm": 18.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.276535738130745,
+        "score": 0.49588244984280855,
+        "stable_crack_growth": 0.6492063492063492,
+        "total_crack_surface": 0.6884531590413965,
+        "work_to_target_extension": 0.11509010885109613
+      },
+      "source_variant_index": 21,
+      "status": "ok",
+      "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v021"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".....22222222.......",
+        ".....222222222.222..",
+        "....222222.222222...",
+        "......22222222.222..",
+        ".......22222...222..",
+        "................2...",
+        "...................."
+      ],
+      "design_id": "interior_guided_corridor_with_local_handoff_refinement_v004_tetris52",
+      "dof_state": {
+        "handoff_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "interior_guidance_span",
+            "downstream_right_release"
+          ],
+          "value": 0
+        },
+        "release_strength": {
+          "parameter": "density_bias",
+          "region_names": [
+            "downstream_right_release"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.48568283890281155,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 10,
+          "region": "interior_guidance_span",
+          "requested_blocks": 10
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "downstream_right_release",
+          "requested_blocks": 3
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2824858757062147,
+        "energy_balance_effective_75nm": 0.5089215458224086,
+        "instability_penalty": 0.21428571428571427,
+        "largest_snap_nm": 15.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.0750927122500641,
+        "score": 0.48568283890281155,
+        "stable_crack_growth": 0.6479591836734694,
+        "total_crack_surface": 0.7712418300653638,
+        "work_to_target_extension": 0.09730100873353147
+      },
+      "source_variant_index": 4,
+      "status": "ok",
+      "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v004"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".....22222222.......",
+        ".....2222.22222222..",
+        ".......222222222.2..",
+        ".....2222.22222222..",
+        "......2222.....222..",
+        "...............222..",
+        "...................."
+      ],
+      "design_id": "interior_guided_corridor_with_local_handoff_refinement_v000_tetris52",
+      "dof_state": {
+        "handoff_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "interior_guidance_span",
+            "downstream_right_release"
+          ],
+          "value": 0
+        },
+        "release_strength": {
+          "parameter": "density_bias",
+          "region_names": [
+            "downstream_right_release"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.48187841174638485,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 10,
+          "region": "interior_guidance_span",
+          "requested_blocks": 10
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "downstream_right_release",
+          "requested_blocks": 3
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.32362459546925565,
+        "energy_balance_effective_75nm": 0.595874999836883,
+        "instability_penalty": 0.15714285714285714,
+        "largest_snap_nm": 11.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 8.134059379365357e-10,
+        "score": 0.48187841174638485,
+        "stable_crack_growth": 0.6950134770889488,
+        "total_crack_surface": 0.6732026143790883,
+        "work_to_target_extension": 0.12633677840841726
+      },
+      "source_variant_index": 0,
+      "status": "ok",
+      "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v000"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "....222222..........",
+        "....222222222.......",
+        "......222222222.22..",
+        ".....222222222.222..",
+        ".....2222222.22222..",
+        "..............22....",
+        "...................."
+      ],
+      "design_id": "interior_guided_corridor_with_local_handoff_refinement_v003_tetris52",
+      "dof_state": {
+        "handoff_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "interior_guidance_span",
+            "downstream_right_release"
+          ],
+          "value": 1
+        },
+        "release_strength": {
+          "parameter": "density_bias",
+          "region_names": [
+            "downstream_right_release"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.4808875580992036,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 10,
+          "region": "interior_guidance_span",
+          "requested_blocks": 10
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "downstream_right_release",
+          "requested_blocks": 3
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2932551319648094,
+        "energy_balance_effective_75nm": 0.46657021989171027,
+        "instability_penalty": 0.18571428571428572,
+        "largest_snap_nm": 13.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.09250664111443077,
+        "score": 0.4808875580992036,
+        "stable_crack_growth": 0.6966165413533835,
+        "total_crack_surface": 0.7429193899782159,
+        "work_to_target_extension": 0.08511016266148311
+      },
+      "source_variant_index": 3,
+      "status": "ok",
+      "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v003"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".....222222222......",
+        ".......2222222......",
+        "....22222222.22222..",
+        "....22.222.2222222..",
+        ".....22222....2222..",
+        "...............22...",
+        "...................."
+      ],
+      "design_id": "interior_guided_corridor_with_local_handoff_refinement_v022_tetris52",
+      "dof_state": {
+        "handoff_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "interior_guidance_span",
+            "downstream_right_release"
+          ],
+          "value": 0
+        },
+        "release_strength": {
+          "parameter": "density_bias",
+          "region_names": [
+            "downstream_right_release"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.4741400918772096,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 10,
+          "region": "interior_guidance_span",
+          "requested_blocks": 10
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "downstream_right_release",
+          "requested_blocks": 3
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2710027100271003,
+        "energy_balance_effective_75nm": 0.4550022319372188,
+        "instability_penalty": 0.11428571428571428,
+        "largest_snap_nm": 8.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.10664636984941493,
+        "score": 0.4741400918772096,
+        "stable_crack_growth": 0.5142857142857142,
+        "total_crack_surface": 0.8039215686274601,
+        "work_to_target_extension": 0.08088897389918286
+      },
+      "source_variant_index": 22,
+      "status": "ok",
+      "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v022"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".....2222222........",
+        "....22.2222222...2..",
+        ".......222222222.2..",
+        "....22222.22222222..",
+        "......2222....2222..",
+        "..............2222..",
+        "...................."
+      ],
+      "design_id": "interior_guided_corridor_with_local_handoff_refinement_v007_tetris52",
+      "dof_state": {
+        "handoff_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "interior_guidance_span",
+            "downstream_right_release"
+          ],
+          "value": 1
+        },
+        "release_strength": {
+          "parameter": "density_bias",
+          "region_names": [
+            "downstream_right_release"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.4597983312011365,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 10,
+          "region": "interior_guidance_span",
+          "requested_blocks": 10
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "downstream_right_release",
+          "requested_blocks": 3
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.28735632183908044,
+        "energy_balance_effective_75nm": 0.42497619018782434,
+        "instability_penalty": 0.2809523809528572,
+        "largest_snap_nm": 19.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.07129179189326795,
+        "score": 0.4597983312011365,
+        "stable_crack_growth": 0.6287545787543407,
+        "total_crack_surface": 0.7581699346405286,
+        "work_to_target_extension": 0.07420783692332475
+      },
+      "source_variant_index": 7,
+      "status": "ok",
+      "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v007"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".....2222222........",
+        "....22.22222222.....",
+        ".......222222222..2.",
+        ".....2222.222222222.",
+        "......2222...222222.",
+        "..............22....",
+        "...................."
+      ],
+      "design_id": "interior_guided_corridor_with_local_handoff_refinement_v019_tetris52",
+      "dof_state": {
+        "handoff_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "interior_guidance_span",
+            "downstream_right_release"
+          ],
+          "value": 1
+        },
+        "release_strength": {
+          "parameter": "density_bias",
+          "region_names": [
+            "downstream_right_release"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.45815857674904,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 10,
+          "region": "interior_guidance_span",
+          "requested_blocks": 10
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "downstream_right_release",
+          "requested_blocks": 3
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.28735632183908044,
+        "energy_balance_effective_75nm": 0.4130970902793729,
+        "instability_penalty": 0.2809523809528572,
+        "largest_snap_nm": 19.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.07155897521994489,
+        "score": 0.45815857674904,
+        "stable_crack_growth": 0.6373015873013492,
+        "total_crack_surface": 0.7581699346405277,
+        "work_to_target_extension": 0.07087880786628704
+      },
+      "source_variant_index": 19,
+      "status": "ok",
+      "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v019"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "......2222..........",
+        "......222222222..2..",
+        ".......222222222.22.",
+        ".....2222.222222222.",
+        ".....222222222..22..",
+        "...............222..",
+        "...................."
+      ],
+      "design_id": "interior_guided_corridor_with_local_handoff_refinement_v017_tetris52",
+      "dof_state": {
+        "handoff_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "interior_guidance_span",
+            "downstream_right_release"
+          ],
+          "value": 1
+        },
+        "release_strength": {
+          "parameter": "density_bias",
+          "region_names": [
+            "downstream_right_release"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.4567314224179995,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 10,
+          "region": "interior_guidance_span",
+          "requested_blocks": 10
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "downstream_right_release",
+          "requested_blocks": 3
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.33003300330033003,
+        "energy_balance_effective_75nm": 0.49784562303693525,
+        "instability_penalty": 0.18571428571428572,
+        "largest_snap_nm": 13.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.043559638975148626,
+        "score": 0.4567314224179995,
+        "stable_crack_growth": 0.6849206349206349,
+        "total_crack_surface": 0.6601307189542468,
+        "work_to_target_extension": 0.0915209889707855
+      },
+      "source_variant_index": 17,
+      "status": "ok",
+      "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v017"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".....22222222.......",
+        "....22.22222222.....",
+        ".......22222222.222.",
+        ".....22222222.22222.",
+        ".....222.222..2222..",
+        "....................",
+        "...................."
+      ],
+      "design_id": "interior_guided_corridor_with_local_handoff_refinement_v014_tetris52",
+      "dof_state": {
+        "handoff_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "interior_guidance_span",
+            "downstream_right_release"
+          ],
+          "value": 0
+        },
+        "release_strength": {
+          "parameter": "density_bias",
+          "region_names": [
+            "downstream_right_release"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.45459189376872755,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 10,
+          "region": "interior_guidance_span",
+          "requested_blocks": 10
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "downstream_right_release",
+          "requested_blocks": 3
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2932551319648094,
+        "energy_balance_effective_75nm": 0.3975750582747812,
+        "instability_penalty": 0.21428571428571427,
+        "largest_snap_nm": 15.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.09534699438397291,
+        "score": 0.45459189376872755,
+        "stable_crack_growth": 0.6746753246753247,
+        "total_crack_surface": 0.7429193899782196,
+        "work_to_target_extension": 0.0677441214931105
+      },
+      "source_variant_index": 14,
+      "status": "ok",
+      "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v014"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".....22222222.......",
+        "......22222222......",
+        "......222222222.222.",
+        ".....222..222..2222.",
+        ".....222222222.2222.",
+        "................2...",
+        "...................."
+      ],
+      "design_id": "interior_guided_corridor_with_local_handoff_refinement_v008_tetris52",
+      "dof_state": {
+        "handoff_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "interior_guidance_span",
+            "downstream_right_release"
+          ],
+          "value": 0
+        },
+        "release_strength": {
+          "parameter": "density_bias",
+          "region_names": [
+            "downstream_right_release"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.45102274877131454,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 10,
+          "region": "interior_guidance_span",
+          "requested_blocks": 10
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "downstream_right_release",
+          "requested_blocks": 3
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2958579881656805,
+        "energy_balance_effective_75nm": 0.42290673993153766,
+        "instability_penalty": 0.2952380952385714,
+        "largest_snap_nm": 20.6666666667,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.07012275465426131,
+        "score": 0.45102274877131454,
+        "stable_crack_growth": 0.6170868347336556,
+        "total_crack_surface": 0.7363834422657992,
+        "work_to_target_extension": 0.072373085630673
+      },
+      "source_variant_index": 8,
+      "status": "ok",
+      "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v008"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "......2222222.......",
+        ".....222222222......",
+        ".......22222222.22..",
+        "......222222222.22..",
+        ".....2222222..2222..",
+        "..............2222..",
+        "...................."
+      ],
+      "design_id": "interior_guided_corridor_with_local_handoff_refinement_v020_tetris52",
+      "dof_state": {
+        "handoff_width": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "interior_guidance_span",
+            "downstream_right_release"
+          ],
+          "value": 0
+        },
+        "release_strength": {
+          "parameter": "density_bias",
+          "region_names": [
+            "downstream_right_release"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.44205216172507156,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 10,
+          "region": "interior_guidance_span",
+          "requested_blocks": 10
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "downstream_right_release",
+          "requested_blocks": 3
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.35714285714285715,
+        "energy_balance_effective_75nm": 0.5036705379942205,
+        "instability_penalty": 0.2857142857142857,
+        "largest_snap_nm": 20.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.1033327204843707,
+        "score": 0.44205216172507156,
+        "stable_crack_growth": 0.6349206349206349,
+        "total_crack_surface": 0.6100217864923797,
+        "work_to_target_extension": 0.1023192871212858
+      },
+      "source_variant_index": 20,
+      "status": "ok",
+      "variant_id": "interior_guided_corridor_with_local_handoff_refinement_v020"
+    }
+  ],
+  "protocol": "tetris52_paper_v2_cycle_observation_state_v1",
+  "purpose": "Cumulative within-cycle observation record. It may inform later reflections and next-cycle memory, but it does not authorize geometry redesign inside the current cycle.",
+  "role_boundary": {
+    "agent_design": "cycle_boundary_only",
+    "no_within_cycle_redesign": true,
+    "optimizer_action": "select_batches_inside_fixed_compiled_subspace",
+    "reflection_action": "record_and_interpret_evidence_only"
+  },
+  "suspect_or_harmful_features": [
+    "worst-case instability_penalty=0.1286",
+    "worst-case edge_artifact_score=0.4237"
+  ],
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  }
+}

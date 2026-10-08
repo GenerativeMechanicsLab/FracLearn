@@ -1,0 +1,58 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c008",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-12T21:51:42.907226+00:00",
+  "cycle_id": "s002",
+  "protocol": "tetris52_paper_v2_phase2_law_design_gate_v1",
+  "reasons": [],
+  "required_tests": [
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "Primary probe beats the diagnostic control on score and materially improves residual_load_capacity without losing target-reaching.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": false,
+      "purpose": "Recombined release geometry increases residual_load_capacity and full score relative to the control while keeping edge_artifact_score and instability within a tolerable tradeoff band.",
+      "test_role": "recombination_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": false,
+      "purpose": "At least one noncontrol variant improves score while preserving usable target-reaching and recovering residual support.",
+      "test_role": "diagnostic_control"
+    },
+    {
+      "design_role": "validity",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "minimum_required": true,
+      "purpose": "Ablation underperforms the recombination probe on score or residual capacity, supporting the usefulness of the restored release behavior.",
+      "test_role": "ablation"
+    }
+  ],
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only a hard protected/support/boundary-region fracture or explicit rule violation would make restored secondary fracture artifactual.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "neutral_secondary_fracture",
+    "productive_if": "If a recombined downstream-right release raises score and residual_load_capacity while preserving acceptable target-reaching and without a hard invalid event, then any returned daughter/off-path activity is productive secondary fracture evidence rather than a defect."
+  },
+  "status": "pass",
+  "warnings": []
+}

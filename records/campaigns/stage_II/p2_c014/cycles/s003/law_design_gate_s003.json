@@ -1,0 +1,58 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c014",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-09-24T01:11:18.428256+00:00",
+  "cycle_id": "s003",
+  "protocol": "tetris52_paper_v2_phase2_law_design_gate_v1",
+  "reasons": [],
+  "required_tests": [
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "A primary variant exceeds 0.59536 and preferably approaches or beats 0.600 while keeping high residual_load_capacity/work_to_target_extension and improving target_progress or reducing off-path evidence.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": false,
+      "purpose": "A locally refined realization improves score or preserves score within 0.005 while improving target_progress and reducing at least one warning term among off_path_penalty, daughter_crack_score, or edge_artifact_score.",
+      "test_role": "diagnostic_control"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": false,
+      "purpose": "Variant selection is justified by full-score improvement or near-improvement with better path-quality evidence, not by isolated edge or residual changes.",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "design_role": "validity",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "minimum_required": true,
+      "purpose": "The comparison clarifies causality: either the preserved branching branch wins on full score, or the weakened-branch ablation nearly matches or beats it while improving target-coupled progress.",
+      "test_role": "ablation"
+    }
+  ],
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only if FEM shows a hard protected/support/boundary-region fracture or explicit rule violation.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "neutral_secondary_fracture",
+    "productive_if": "Secondary fracture is productive if the refined terminal interaction retains or improves score and residual/work support while increasing target_progress and keeping projected_fracture_progress at 1.0, with no hard invalid event."
+  },
+  "status": "pass",
+  "warnings": []
+}

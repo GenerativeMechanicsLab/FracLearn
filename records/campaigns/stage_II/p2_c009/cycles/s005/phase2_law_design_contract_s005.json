@@ -1,0 +1,488 @@
+{
+  "active_law_roles": [
+    {
+      "controlled_region_or_dof": "primary_right_exit_field geometry and corridor_width in the primary region",
+      "design_role": "primary_productive",
+      "expected_fem_signature": "Higher residual_load_capacity and work_to_target_extension than v022, with target_progress=1.0, projected_fracture_progress=1.0, phase2_cluster_count=1, and score improvement without needing off-path fracture.",
+      "failure_condition": "Residual_load_capacity remains near v022 or worse, or the added support dead-blocks crack advance and reduces target-reaching behavior or full score.",
+      "geometry_realization": "Translate the primary region from a simple right-exit throat into a compact throat-plus-buttress field that still exits near the right corridor but leaves a thicker residual support bridge behind the intended crack path.",
+      "law_id": "core_law_guided_main_path_interaction",
+      "mechanics_role": "The current family already keeps admissible target-reaching fracture, so the next gain must come from improving how the guided crack interacts with a load-bearing residual ligament rather than from more obstruction alone.",
+      "required_test_role": "primary_law_probe",
+      "success_condition": "Score exceeds v022 and residual_load_capacity improves materially toward the campaign champion while off_path_penalty and daughter_crack_score remain 0."
+    },
+    {
+      "controlled_region_or_dof": "overlap placement between primary_right_exit_field and interior_stagger_ladder_band; x-span of the primary field near centerline-to-exit corridor",
+      "design_role": "secondary_productive",
+      "expected_fem_signature": "Energy_balance_effective_75nm and total_crack_surface hold at least near the current control while edge_artifact_score and instability_penalty do not worsen, indicating productive engagement rather than boundary-dominated blocking.",
+      "failure_condition": "The new overlap simply moves crack interaction away from the productive corridor, producing lower energy/work or higher edge artifact without residual benefit.",
+      "geometry_realization": "Keep the interior stagger-ladder band but slightly shift its overlap density so it engages the thicker buttress shoulder rather than only the narrow throat edge.",
+      "law_id": "core_law_realized_interaction_field",
+      "mechanics_role": "Recent evidence shows strong sensitivity to small local realization changes, so the recombined support field must be tested with a controlled overlap placement rather than assumed productive.",
+      "required_test_role": "secondary_law_probe",
+      "success_condition": "A recombined descendant improves score with equal or better energy_balance_effective_75nm than weak width-3 regressions and no route-quality collapse."
+    },
+    {
+      "controlled_region_or_dof": "comparison across control, primary probe, and explicit ablations",
+      "design_role": "validity",
+      "expected_fem_signature": "A true advance ranks first on score and improves the residual/work deficit; false advances show isolated crack-surface or edge gains without score recovery.",
+      "failure_condition": "Any candidate is selected only because of higher total_crack_surface, lower edge_artifact_score, or lower instability_penalty while full score remains below control.",
+      "geometry_realization": "Include a preserved local control, a recombined support probe, and explicit ablations that separately weaken support or widen the corridor.",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "mechanics_role": "The last cycle showed that crack-surface or edge gains alone can mislead; the next subspace must explicitly test full-score-first with residual recovery as the key audit term.",
+      "required_test_role": "ablation",
+      "success_condition": "Best descendant wins on score and shows a jointly favorable residual-energy-work pattern rather than a single-term extremum."
+    }
+  ],
+  "agent_test_matrix": [
+    {
+      "expected_score_terms": [
+        "score",
+        "residual_load_capacity",
+        "energy_balance_effective_75nm",
+        "work_to_target_extension",
+        "edge_artifact_score",
+        "instability_penalty"
+      ],
+      "failure_condition": "If the control cannot be represented closely enough to v022, the subspace is too drifted for interpretable comparison.",
+      "geometry_or_dof": "Nearest in-subspace control preserving current cycle reference family with corridor_width=2 and unchanged compact primary cluster plus interior stagger-ladder band.",
+      "law_id": "baseline",
+      "test_role": "diagnostic_control"
+    },
+    {
+      "expected_score_terms": [
+        "score",
+        "residual_load_capacity",
+        "work_to_target_extension",
+        "target_progress",
+        "off_path_penalty"
+      ],
+      "failure_condition": "Residual does not improve materially over control or score drops despite added support.",
+      "geometry_or_dof": "Recombined buttressed right-exit primary field with corridor_width=2 and preserved interior stagger-ladder band.",
+      "law_id": "core_law_guided_main_path_interaction",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "expected_score_terms": [
+        "score",
+        "energy_balance_effective_75nm",
+        "total_crack_surface",
+        "edge_artifact_score",
+        "instability_penalty"
+      ],
+      "failure_condition": "Overlap perturbation worsens edge/stability or loses energy without residual gain.",
+      "geometry_or_dof": "Same recombined primary field as the primary probe, but with one local overlap-density shift of the interior stagger-ladder band toward the buttress shoulder.",
+      "law_id": "core_law_realized_interaction_field",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "expected_score_terms": [
+        "score",
+        "residual_load_capacity",
+        "work_to_target_extension"
+      ],
+      "failure_condition": "If buttress removal does not hurt residual/work at all, the support hypothesis is weakened.",
+      "geometry_or_dof": "Recombined primary field with the buttress weakened or removed while keeping the rest of the mechanism fixed.",
+      "law_id": "core_law_guided_main_path_interaction",
+      "test_role": "ablation"
+    },
+    {
+      "expected_score_terms": [
+        "score",
+        "residual_load_capacity",
+        "edge_artifact_score",
+        "instability_penalty"
+      ],
+      "failure_condition": "Width-3 remains broadly inferior and still fails to recover the campaign-champion signature.",
+      "geometry_or_dof": "Recombined primary field with corridor_width=3 as an explicit branch challenge against the width-2 diagnostic control.",
+      "law_id": "core_law_guided_main_path_interaction",
+      "test_role": "ablation"
+    }
+  ],
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c009",
+  "can_feed_agent": true,
+  "champion_reference_use": {
+    "active_reference_mode": "both",
+    "exact_replay_requested": false,
+    "exact_replay_source_path": "",
+    "expected_fem_signature": "Success should appear as score above the current cycle reference 0.4395 and movement back toward the campaign champion 0.5634, with target_progress=1.0, projected_fracture_progress=1.0, phase2_cluster_count=1, off_path_penalty=0, daughter_crack_score=0, and specifically improved residual_load_capacity and work_to_target_extension relative to v022 while not worsening edge_artifact_score and instability_penalty beyond clearly compensating score gains.",
+    "failure_to_avoid": "Avoid repeating the width-2 local-overlap regression pattern where route quality stayed valid but residual_load_capacity, work_to_target_extension, and edge/stability all degraded relative to the campaign champion.",
+    "ingredients_to_preserve_or_translate": "Preserve the same campaign mechanism family: near_right_exit, intersects_centerline_y4, intersects_crack_corridor_y3_y5, uses_secondary_material_region, compact primary cluster, horizontal-stagger interior band, and target-reaching single-cluster behavior. Translate the champion idea from a simple throat field into a throat-plus-buttress right-exit field while keeping the interior stagger-ladder band as the guidance partner.",
+    "rationale": "The cycle reference is the latest accepted local evidence, but the campaign champion is much better and must be compared explicitly. Using both references supports a rethink move that remains scientifically anchored.",
+    "reference_policy": "recall_only",
+    "relation": "translate",
+    "relation_to_campaign_champion": "translate",
+    "relation_to_cycle_reference": "challenge",
+    "score_terms_to_protect": [
+      "score",
+      "target_progress",
+      "projected_fracture_progress",
+      "phase2_cluster_count",
+      "off_path_penalty",
+      "daughter_crack_score",
+      "residual_load_capacity",
+      "energy_balance_effective_75nm",
+      "work_to_target_extension"
+    ],
+    "source_cycle_id": "s003",
+    "source_design_id": "phase2_right_exit_throat_with_interior_stagger_ladder_band_v014_tetris52",
+    "why_this_reference": "The current cycle reference is the best recent executable design but is regressed; the campaign champion is the stronger scientific target because it demonstrates the missing residual/energy/work signature."
+  },
+  "created_at_utc": "2026-06-13T08:25:46.731872+00:00",
+  "cycle_id": "s005",
+  "historical_champion_reference": {
+    "available": true,
+    "can_feed_agent": true,
+    "design_id": "phase2_right_exit_throat_with_interior_stagger_ladder_band_v014_tetris52",
+    "design_json_path": "",
+    "exact_replay_requested": false,
+    "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s003_fem_b1/round_000/tetris_fem_feedback.json",
+    "figure_paths": {},
+    "note": "Best accepted valid design found in current campaign cycle updates.",
+    "objective_value": 0.5634129360924021,
+    "reference_kind": "campaign_champion_reference",
+    "reference_policy": "recall_only",
+    "score_terms": {
+      "branch_reliability": 0.9790209790209791,
+      "contained_branching_score": 0.6582167832167832,
+      "crack_surface_creation": 0.6230936819172104,
+      "daughter_crack_score": 0.0,
+      "delayed_damage_onset": 0.0,
+      "designable_crack_surface_fraction": 1.0,
+      "edge_artifact_score": 0.3496503496503497,
+      "edge_failure_penalty": 0.08391608391608392,
+      "energy_balance_effective_75nm": 0.4816286822750666,
+      "energy_per_designable_deleted_element": 0.8588164361326882,
+      "growth_increment_score": 0.5384615384615384,
+      "instability_penalty": 0.1666666666671428,
+      "interface_penalty": 0.14501510574018128,
+      "manufacturing_complexity": 0.08700906344410876,
+      "manufacturing_simplicity": 0.9129909365558913,
+      "off_path_penalty": 0.0,
+      "peak_force_reference": 3000000.0,
+      "peak_reaction_force": 0.5263598385832142,
+      "phase2_cluster_count": 1,
+      "phase2_cluster_norm": 0.0,
+      "projected_fracture_progress": 1.0,
+      "residual_final_force_curvature": 0.35,
+      "residual_final_force_reference_nN": 3000000.0,
+      "residual_final_force_score": 0.8827032145650237,
+      "residual_load_capacity": 0.82341831717313,
+      "residual_load_capacity_raw": 0.350653343448159,
+      "residual_ratio_curvature": 0.25,
+      "residual_ratio_score": 0.7681151647219742,
+      "stable_crack_growth": 0.6858974358971979,
+      "target_progress": 1.0,
+      "total_crack_surface": 0.6230936819172104,
+      "work_to_target_extension": 0.0926175906406453
+    },
+    "source_campaign_id": "p2_c009",
+    "source_cycle_id": "s003",
+    "source_paths": {
+      "cycle_summary": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c009/cycles/s003/cycle_summary.json",
+      "feedback": [
+        "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s003_fem_b0/round_000/tetris_fem_feedback.json",
+        "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s003_fem_b1/round_000/tetris_fem_feedback.json",
+        "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s003_fem_b2/round_000/tetris_fem_feedback.json"
+      ]
+    },
+    "variant_id": "phase2_right_exit_throat_with_interior_stagger_ladder_band_v014"
+  },
+  "law_selection_policy": {
+    "core_law_count": 4,
+    "role_count": 3,
+    "selected_all_core_laws": false,
+    "selected_law_count": 3
+  },
+  "phase1_evidence_use": {
+    "how_it_changes_design_search": "Phase-1 evidence expands the search away from narrow same-family overlap tuning and supports a recombination that preserves guided main-path interaction while explicitly testing whether thicker or buttressed support near the engaged corridor can raise residual support without defaulting to off-path fracture. It motivates using productive high-score support-rich operators as law-role inspiration rather than copying their geometry.",
+    "operator_strategy": "recombine_phase1_operators",
+    "rejected_examples": [
+      "c002:s001:terminal_right_hook_process_zone_right_exit_recenter_band_v005_tetris52 rejected as a direct template because its score relies on neutral off-path secondary fracture and target_progress below 1.0.",
+      "c002:s002:terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v019_tetris52 rejected as a direct template for the same reason: strong score with off-path load-bearing partial behavior, not the default target for this cycle.",
+      "c003:s001:left_entry_ladder_deflector_recenter_repair_v003_tetris52 rejected because it gains through bypass-heavy behavior and high edge artifact, which is opposite the present failure-to-avoid."
+    ],
+    "rethink_escape_source": "c005:s002:interior_diagonal_shear_fuse_control_refinement_v2_v007_tetris52",
+    "used_examples": [
+      "c000:s000:midspan_staggered_process_zone_v001_tetris52",
+      "c005:s002:interior_diagonal_shear_fuse_control_refinement_v2_v007_tetris52",
+      "c001:s002:dual_flank_protected_channel_v004_clean_bias_refinement_v003_tetris52"
+    ]
+  },
+  "phase2_reference_context": {
+    "active_reference": {
+      "available": true,
+      "can_feed_agent": true,
+      "design_id": "phase2_right_exit_throat_with_interior_stagger_ladder_band_v014_tetris52",
+      "design_json_path": "",
+      "exact_replay_requested": false,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s003_fem_b1/round_000/tetris_fem_feedback.json",
+      "figure_paths": {},
+      "note": "Best accepted valid design found in current campaign cycle updates.",
+      "objective_value": 0.5634129360924021,
+      "reference_kind": "campaign_champion_reference",
+      "reference_policy": "recall_only",
+      "score_terms": {
+        "branch_reliability": 0.9790209790209791,
+        "contained_branching_score": 0.6582167832167832,
+        "crack_surface_creation": 0.6230936819172104,
+        "daughter_crack_score": 0.0,
+        "delayed_damage_onset": 0.0,
+        "designable_crack_surface_fraction": 1.0,
+        "edge_artifact_score": 0.3496503496503497,
+        "edge_failure_penalty": 0.08391608391608392,
+        "energy_balance_effective_75nm": 0.4816286822750666,
+        "energy_per_designable_deleted_element": 0.8588164361326882,
+        "growth_increment_score": 0.5384615384615384,
+        "instability_penalty": 0.1666666666671428,
+        "interface_penalty": 0.14501510574018128,
+        "manufacturing_complexity": 0.08700906344410876,
+        "manufacturing_simplicity": 0.9129909365558913,
+        "off_path_penalty": 0.0,
+        "peak_force_reference": 3000000.0,
+        "peak_reaction_force": 0.5263598385832142,
+        "phase2_cluster_count": 1,
+        "phase2_cluster_norm": 0.0,
+        "projected_fracture_progress": 1.0,
+        "residual_final_force_curvature": 0.35,
+        "residual_final_force_reference_nN": 3000000.0,
+        "residual_final_force_score": 0.8827032145650237,
+        "residual_load_capacity": 0.82341831717313,
+        "residual_load_capacity_raw": 0.350653343448159,
+        "residual_ratio_curvature": 0.25,
+        "residual_ratio_score": 0.7681151647219742,
+        "stable_crack_growth": 0.6858974358971979,
+        "target_progress": 1.0,
+        "total_crack_surface": 0.6230936819172104,
+        "work_to_target_extension": 0.0926175906406453
+      },
+      "source_campaign_id": "p2_c009",
+      "source_cycle_id": "s003",
+      "source_paths": {
+        "cycle_summary": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c009/cycles/s003/cycle_summary.json",
+        "feedback": [
+          "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s003_fem_b0/round_000/tetris_fem_feedback.json",
+          "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s003_fem_b1/round_000/tetris_fem_feedback.json",
+          "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s003_fem_b2/round_000/tetris_fem_feedback.json"
+        ]
+      },
+      "variant_id": "phase2_right_exit_throat_with_interior_stagger_ladder_band_v014"
+    },
+    "active_reference_mode": "both",
+    "available": true,
+    "campaign_champion_beats_cycle_reference": true,
+    "campaign_champion_reference": {
+      "available": true,
+      "can_feed_agent": true,
+      "design_id": "phase2_right_exit_throat_with_interior_stagger_ladder_band_v014_tetris52",
+      "design_json_path": "",
+      "exact_replay_requested": false,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s003_fem_b1/round_000/tetris_fem_feedback.json",
+      "figure_paths": {},
+      "note": "Best accepted valid design found in current campaign cycle updates.",
+      "objective_value": 0.5634129360924021,
+      "reference_kind": "campaign_champion_reference",
+      "reference_policy": "recall_only",
+      "score_terms": {
+        "branch_reliability": 0.9790209790209791,
+        "contained_branching_score": 0.6582167832167832,
+        "crack_surface_creation": 0.6230936819172104,
+        "daughter_crack_score": 0.0,
+        "delayed_damage_onset": 0.0,
+        "designable_crack_surface_fraction": 1.0,
+        "edge_artifact_score": 0.3496503496503497,
+        "edge_failure_penalty": 0.08391608391608392,
+        "energy_balance_effective_75nm": 0.4816286822750666,
+        "energy_per_designable_deleted_element": 0.8588164361326882,
+        "growth_increment_score": 0.5384615384615384,
+        "instability_penalty": 0.1666666666671428,
+        "interface_penalty": 0.14501510574018128,
+        "manufacturing_complexity": 0.08700906344410876,
+        "manufacturing_simplicity": 0.9129909365558913,
+        "off_path_penalty": 0.0,
+        "peak_force_reference": 3000000.0,
+        "peak_reaction_force": 0.5263598385832142,
+        "phase2_cluster_count": 1,
+        "phase2_cluster_norm": 0.0,
+        "projected_fracture_progress": 1.0,
+        "residual_final_force_curvature": 0.35,
+        "residual_final_force_reference_nN": 3000000.0,
+        "residual_final_force_score": 0.8827032145650237,
+        "residual_load_capacity": 0.82341831717313,
+        "residual_load_capacity_raw": 0.350653343448159,
+        "residual_ratio_curvature": 0.25,
+        "residual_ratio_score": 0.7681151647219742,
+        "stable_crack_growth": 0.6858974358971979,
+        "target_progress": 1.0,
+        "total_crack_surface": 0.6230936819172104,
+        "work_to_target_extension": 0.0926175906406453
+      },
+      "source_campaign_id": "p2_c009",
+      "source_cycle_id": "s003",
+      "source_paths": {
+        "cycle_summary": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c009/cycles/s003/cycle_summary.json",
+        "feedback": [
+          "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s003_fem_b0/round_000/tetris_fem_feedback.json",
+          "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s003_fem_b1/round_000/tetris_fem_feedback.json",
+          "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s003_fem_b2/round_000/tetris_fem_feedback.json"
+        ]
+      },
+      "variant_id": "phase2_right_exit_throat_with_interior_stagger_ladder_band_v014"
+    },
+    "can_feed_agent": true,
+    "cycle_reference": {
+      "available": true,
+      "can_feed_agent": true,
+      "design_id": "phase2_right_exit_throat_with_interior_stagger_ladder_band_local_overlap_refinement_v3_v022_tetris52",
+      "design_json_path": "",
+      "exact_replay_requested": false,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s004_fem_b0/round_000/tetris_fem_feedback.json",
+      "figure_paths": {},
+      "note": "Historical champion is recalled evidence, not a generated FEM slot.",
+      "objective_value": 0.43948013852850054,
+      "reference_kind": "cycle_reference",
+      "reference_policy": "recall_only",
+      "score_terms": {
+        "branch_reliability": 0.9775280898876404,
+        "contained_branching_score": 0.651685393258427,
+        "crack_surface_creation": 0.5816993464052308,
+        "daughter_crack_score": 0.0,
+        "delayed_damage_onset": 0.0,
+        "designable_crack_surface_fraction": 1.0,
+        "edge_artifact_score": 0.37453183520599254,
+        "edge_failure_penalty": 0.0898876404494382,
+        "energy_balance_effective_75nm": 0.42588770844880114,
+        "energy_per_designable_deleted_element": 0.8387702571471114,
+        "growth_increment_score": 0.5384615384615384,
+        "instability_penalty": 0.19523809523857136,
+        "interface_penalty": 0.16314199395770393,
+        "manufacturing_complexity": 0.09788519637462235,
+        "manufacturing_simplicity": 0.9021148036253777,
+        "off_path_penalty": 0.0,
+        "peak_force_reference": 3000000.0,
+        "peak_reaction_force": 0.5082845831104725,
+        "phase2_cluster_count": 1,
+        "phase2_cluster_norm": 0.0,
+        "projected_fracture_progress": 1.0,
+        "residual_final_force_curvature": 0.35,
+        "residual_final_force_reference_nN": 3000000.0,
+        "residual_final_force_score": 0.2501321606479539,
+        "residual_load_capacity": 0.22760458578366705,
+        "residual_load_capacity_raw": 0.0568232332482128,
+        "residual_ratio_curvature": 0.25,
+        "residual_ratio_score": 0.2071059048766843,
+        "stable_crack_growth": 0.6716117216114835,
+        "target_progress": 1.0,
+        "total_crack_surface": 0.5816993464052308,
+        "work_to_target_extension": 0.07900042424086665
+      },
+      "source_campaign_id": "p2_c009",
+      "source_cycle_id": "s004",
+      "source_paths": {
+        "cycle_summary": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c009/cycles/s004/cycle_summary.json",
+        "feedback": [
+          "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s004_fem_b0/round_000/tetris_fem_feedback.json",
+          "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s004_fem_b1/round_000/tetris_fem_feedback.json",
+          "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s004_fem_b2/round_000/tetris_fem_feedback.json"
+        ]
+      },
+      "variant_id": "phase2_right_exit_throat_with_interior_stagger_ladder_band_local_overlap_refinement_v3_v022"
+    },
+    "note": "Cycle reference is latest accepted evidence; campaign champion is best accepted valid evidence from this Phase-2 campaign. Neither is a generated FEM slot.",
+    "reference_policy": "recall_only"
+  },
+  "protocol": "tetris52_paper_v2_phase2_law_design_contract_v1",
+  "required_tests": [
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "Score exceeds v022 and residual_load_capacity improves materially toward the campaign champion while off_path_penalty and daughter_crack_score remain 0.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": false,
+      "purpose": "A recombined descendant improves score with equal or better energy_balance_effective_75nm than weak width-3 regressions and no route-quality collapse.",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "design_role": "validity",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": true,
+      "purpose": "Best descendant wins on score and shows a jointly favorable residual-energy-work pattern rather than a single-term extremum.",
+      "test_role": "ablation"
+    }
+  ],
+  "requires_exact_test_role_tags": true,
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only a hard protected/support/boundary-region fracture or explicit rule violation would make secondary fracture artifactual.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "none",
+    "productive_if": "A descendant would only justify productive secondary fracture if score rises materially while crack/load history shows beneficial redistribution and no loss of target-reaching reliability."
+  },
+  "shared_task_id": "phase2_reliable_high_score",
+  "target_benchmark": {
+    "artifact_role": "agent_memory",
+    "audience": "agent",
+    "can_feed_agent": true,
+    "created_at_utc": "2026-06-13T07:49:01.507335+00:00",
+    "current_phase2_champion": {},
+    "phase1_best_full_score": {
+      "campaign_id": "c002",
+      "cycle_id": "s001",
+      "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_v005_tetris52",
+      "score": 0.5916454931981011,
+      "source_cycle_summary": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/campaigns/c002/cycles/s001/cycle_summary.json"
+    },
+    "phase2_champion_context_included": false,
+    "progress": {
+      "beats_phase1_benchmark": false,
+      "phase2_best_score": null,
+      "phase2_has_champion": false,
+      "score_gap_to_phase1_benchmark": null
+    },
+    "protocol": "tetris52_paper_v2_phase2_target_benchmark_v1",
+    "scanned_phase1_cycle_count": 18,
+    "secondary_fracture_policy": "Daughter/off-path/branched fracture is allowed as fracture-pattern evidence. Only hard boundary/support/rule events force repair pressure.",
+    "source_campaigns": [
+      "c000",
+      "c001",
+      "c002",
+      "c003",
+      "c004",
+      "c005"
+    ],
+    "system_goal": {
+      "avoid_metrics": [
+        "edge_artifact_score",
+        "instability_penalty"
+      ],
+      "goal_id": "full_score",
+      "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+      "maximize": true,
+      "primary_metric": "score",
+      "secondary_metrics": [
+        "total_crack_surface",
+        "residual_load_capacity",
+        "edge_artifact_score"
+      ]
+    },
+    "target_rule": "Beat the best full-score result from Phase-1 first, then keep improving the Phase-2 champion."
+  },
+  "target_rule": "Beat the best full-score result from Phase-1 first, then keep improving the Phase-2 champion.",
+  "working_hypothesis": "The score collapse from the recalled campaign champion to the recent local-overlap family came mainly from losing residual-load support and some energy/work efficiency, not from route invalidity. A recombined two-region design that preserves the right-exit guided crack corridor and interior stagger-ladder engagement, but thickens and rebalances the primary right-exit field into a more support-preserving throat-plus-buttress realization, can recover residual_load_capacity and work_to_target_extension without giving up target-reaching, single-cluster behavior."
+}

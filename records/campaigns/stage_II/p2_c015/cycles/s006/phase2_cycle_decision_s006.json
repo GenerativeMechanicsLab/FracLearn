@@ -1,0 +1,52 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "blocked_move_patterns": [
+    "same-family-only perturbation",
+    "replay-only control",
+    "single-parameter ablation-only plan"
+  ],
+  "campaign_id": "p2_c015",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-09-24T05:43:32.076424+00:00",
+  "cycle_id": "s006",
+  "decision_rules": {
+    "accepted_improvement_threshold": 0.01,
+    "flat_or_regressed_streak": 1,
+    "plateau_patience": 2
+  },
+  "evidence_state": "valid_regressed",
+  "evidence_summary": {
+    "accepted_best_design_id": "guided_right_exit_hook_recenter_band_constructibility_repair_v007_tetris52",
+    "accepted_best_objective": 0.47862793402033865,
+    "accepted_clean_score_delta": -0.12155729716467867,
+    "accepted_performance_status": "regressed",
+    "accepted_score_delta": -0.12155729716467867,
+    "contamination_warnings": [],
+    "raw_best_design_id": "guided_right_exit_hook_recenter_band_constructibility_repair_v007_tetris52",
+    "raw_best_objective": 0.47862793402033865,
+    "raw_performance_status": "regressed",
+    "raw_secondary_fracture_classification": "neutral_secondary_fracture"
+  },
+  "instruction_to_agent": "Valid performance has regressed or plateaued. Make a bolder agent-chosen move: revise the law mix, rebuild the subspace, or replace the working hypothesis while staying grounded in FEM feedback.",
+  "next_pressure": "rethink",
+  "plateaued_context": {
+    "accepted_champion": "guided_right_exit_hook_recenter_band_constructibility_repair_v007_tetris52",
+    "flat_or_regressed_streak": 1,
+    "raw_artifact_champion": "guided_right_exit_hook_recenter_band_constructibility_repair_v007_tetris52"
+  },
+  "pressure_reason": "valid performance is plateaued or regressed; local refinement is not enough",
+  "protocol": "tetris52_paper_v2_phase2_cycle_decision_v1",
+  "required_change_level": [
+    "mechanism_recombination",
+    "hypothesis_replacement"
+  ],
+  "source_paths": {
+    "cycle_summary": "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c015/cycles/s006/cycle_summary.json",
+    "feedback": [
+      "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c015_s006_fem_b0/round_000/tetris_fem_feedback.json",
+      "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c015_s006_fem_b1/round_000/tetris_fem_feedback.json",
+      "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c015_s006_fem_b2/round_000/tetris_fem_feedback.json"
+    ]
+  }
+}

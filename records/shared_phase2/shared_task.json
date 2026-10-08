@@ -1,0 +1,39 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "can_feed_agent": true,
+  "core_textbook_path": "experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_master_agent/core_textbook_c000_c005_openai_v3/core_mechanics_textbook.json",
+  "created_at_utc": "2026-06-12T19:12:10.134570+00:00",
+  "forbidden_shortcuts": [
+    "do not treat high score as mechanism validation without crack/load evidence",
+    "do not treat daughter or off-path fracture as invalid unless it violates a hard boundary or rule",
+    "do not follow a Phase-1 geometry motif unless the mechanics reason is explicit",
+    "do not optimize one score term while ignoring reliability and artifact checks"
+  ],
+  "knowledge_condition": "random_cluster_v1",
+  "mechanism_policy": "The harness does not prescribe mechanisms. The agent chooses law use and design strategy.",
+  "protocol": "tetris52_paper_v2_phase2_shared_task_v1",
+  "run_id": "tetris52_paper_v2_learning_contract_gpt54_v2",
+  "success_criteria": {
+    "fracture_pattern": "interpret daughter/off-path/branched paths as FEM fracture patterns unless a hard boundary/rule event appears",
+    "learning": "update law roles and design rules from concrete FEM feedback",
+    "performance": "beat the best Phase-1 full-score benchmark first, then improve the current Phase-2 champion"
+  },
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  },
+  "task_id": "phase2_reliable_high_score",
+  "task_text": "Use everything learned from the fracture game to produce a reliable, high-scoring Tetris-52 design. Select, combine, revise, or reject learned laws as needed, but base every design move on expected FEM evidence. First beat the best Phase-1 full-score benchmark, then keep improving the Phase-2 champion. Treat daughter, off-path, branched, or mixed fracture as fracture-pattern evidence unless it violates a hard boundary or rule."
+}

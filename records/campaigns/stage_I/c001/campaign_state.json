@@ -1,0 +1,17 @@
+{
+  "artifact_role": "campaign_summary",
+  "audience": "runner",
+  "best_cycle": "s002",
+  "best_design": "dual_flank_protected_channel_v004_clean_bias_refinement_v003_tetris52",
+  "best_objective_value": 0.5498640659785385,
+  "campaign_id": "c001",
+  "can_feed_agent": true,
+  "cycle_summary_files": [
+    "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/campaigns/c001/cycles/s000/cycle_summary.json",
+    "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/campaigns/c001/cycles/s001/cycle_summary.json",
+    "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/campaigns/c001/cycles/s002/cycle_summary.json"
+  ],
+  "protocol": "tetris52_paper_v2_campaign_state_v1",
+  "support_status": "unclear",
+  "within_campaign_improvement_status": "improved"
+}

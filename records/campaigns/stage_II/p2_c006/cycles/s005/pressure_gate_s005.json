@@ -1,0 +1,25 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "blocked_move_patterns": [],
+  "campaign_id": "p2_c006",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-12T17:37:00.346534+00:00",
+  "cycle_id": "s005",
+  "observed_change_level": "local_refinement",
+  "plateaued_context": {
+    "accepted_champion": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v012_tetris52",
+    "flat_or_regressed_streak": 1,
+    "raw_artifact_champion": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v012_tetris52"
+  },
+  "pressure": "refine",
+  "pressure_reason": "baseline or valid-improvement state supports controlled refinement",
+  "protocol": "tetris52_paper_v2_phase2_pressure_gate_v1",
+  "reasons": [],
+  "required_change_level": [
+    "local_refinement",
+    "diagnostic_test"
+  ],
+  "status": "pass",
+  "warnings": []
+}

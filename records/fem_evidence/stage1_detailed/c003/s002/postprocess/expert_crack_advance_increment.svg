@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="34" text-anchor="middle" font-size="22" font-family="Arial">Expert: Incremental Crack Advance</text>
+<line x1="105" y1="472" x2="870" y2="472" stroke="black"/>
+<line x1="105" y1="60" x2="105" y2="472" stroke="black"/>
+<line x1="105.000" y1="60" x2="105.000" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="105.000" y1="472" x2="105.000" y2="478" stroke="black"/>
+<text x="105.000" y="495" text-anchor="middle" font-size="12" font-family="Arial">0.000</text>
+<line x1="296.250" y1="60" x2="296.250" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="296.250" y1="472" x2="296.250" y2="478" stroke="black"/>
+<text x="296.250" y="495" text-anchor="middle" font-size="12" font-family="Arial">16.0</text>
+<line x1="487.500" y1="60" x2="487.500" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="487.500" y1="472" x2="487.500" y2="478" stroke="black"/>
+<text x="487.500" y="495" text-anchor="middle" font-size="12" font-family="Arial">32.0</text>
+<line x1="678.750" y1="60" x2="678.750" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="678.750" y1="472" x2="678.750" y2="478" stroke="black"/>
+<text x="678.750" y="495" text-anchor="middle" font-size="12" font-family="Arial">48.0</text>
+<line x1="870.000" y1="60" x2="870.000" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="870.000" y1="472" x2="870.000" y2="478" stroke="black"/>
+<text x="870.000" y="495" text-anchor="middle" font-size="12" font-family="Arial">64.0</text>
+<line x1="105" y1="472.000" x2="870" y2="472.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="472.000" x2="105" y2="472.000" stroke="black"/>
+<text x="95" y="476.000" text-anchor="end" font-size="12" font-family="Arial">-0.880</text>
+<line x1="105" y1="369.000" x2="870" y2="369.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="369.000" x2="105" y2="369.000" stroke="black"/>
+<text x="95" y="373.000" text-anchor="end" font-size="12" font-family="Arial">3.23</text>
+<line x1="105" y1="266.000" x2="870" y2="266.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="266.000" x2="105" y2="266.000" stroke="black"/>
+<text x="95" y="270.000" text-anchor="end" font-size="12" font-family="Arial">7.33</text>
+<line x1="105" y1="163.000" x2="870" y2="163.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="163.000" x2="105" y2="163.000" stroke="black"/>
+<text x="95" y="167.000" text-anchor="end" font-size="12" font-family="Arial">11.4</text>
+<line x1="105" y1="60.000" x2="870" y2="60.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="60.000" x2="105" y2="60.000" stroke="black"/>
+<text x="95" y="64.000" text-anchor="end" font-size="12" font-family="Arial">15.5</text>
+<polyline fill="none" stroke="#7c3aed" stroke-width="2.4" points="105.000,449.929 116.953,449.929 128.906,449.929 140.859,449.929 152.812,449.929 164.766,449.929 176.719,449.929 188.672,449.929 200.625,449.929 212.578,449.929 224.531,449.929 236.484,449.929 248.438,449.929 260.391,449.929 272.344,449.929 284.297,437.388 296.250,449.929 308.203,449.929 320.156,449.929 332.109,449.929 344.062,449.929 356.016,274.360 367.969,349.604 379.922,399.766 391.875,449.929 403.828,449.929 415.781,416.487 427.734,82.071 439.688,424.847 451.641,399.766 463.594,424.847 475.547,424.847 487.500,266.000 499.453,449.929 511.406,449.929 523.359,424.847 535.312,374.685 547.266,433.208 559.219,449.929 571.172,449.929 583.125,374.685 595.078,424.847 607.031,424.847 618.984,449.929 630.938,374.685 642.891,424.847 654.844,399.766 666.797,424.847 678.750,399.766 690.703,424.847 702.656,399.766 714.609,424.847 726.562,399.766 738.516,424.847 750.469,399.766 762.422,424.847 774.375,399.766 786.328,424.847 798.281,416.487 810.234,449.929 822.188,449.929 834.141,449.929 846.094,449.929 858.047,449.929 870.000,449.929"/>
+<text x="450.0" y="536" text-anchor="middle" font-size="16" font-family="Arial">accepted load index</text>
+<g transform="translate(26 280.0) rotate(-90)"><text text-anchor="middle" font-size="16" font-family="Arial">advance [nm]</text></g>
+<line x1="119" y1="78" x2="145" y2="78" stroke="#7c3aed" stroke-width="3"/>
+<text x="153" y="83" font-size="13" font-family="Arial">delta crack advance</text>
+</svg>

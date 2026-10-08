@@ -1,0 +1,1522 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "agent",
+  "batch_best_scores": [
+    0.4703251758343145,
+    0.5953274445351703,
+    0.4890411742742992
+  ],
+  "batch_records": [
+    {
+      "batch_id": "b0",
+      "best_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          ".............2.2222.",
+          "............2222222.",
+          ".........2..2222222.",
+          "........22..22.22222",
+          ".........22222.22222",
+          ".........222..22222.",
+          "..........22..2..22.",
+          "...................."
+        ],
+        "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v022_tetris52",
+        "dof_state": {
+          "family_anchor_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_guide_hook_field",
+              "terminal_overlap_pair",
+              "terminal_context_cloud"
+            ],
+            "value": 0
+          },
+          "terminal_engagement_bias": {
+            "parameter": "density_bias",
+            "region_names": [
+              "terminal_overlap_pair",
+              "terminal_context_cloud"
+            ],
+            "value": -1
+          }
+        },
+        "objective_value": 0.4703251758343145,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 8,
+            "region": "primary_guide_hook_field",
+            "requested_blocks": 8
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 3,
+            "region": "terminal_overlap_pair",
+            "requested_blocks": 3
+          },
+          {
+            "canonical_pattern": "fragmented_cloud",
+            "pattern": "fragmented_cloud",
+            "placed_blocks": 2,
+            "region": "terminal_context_cloud",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.37878787878787884,
+          "energy_balance_effective_75nm": 0.3912615524164793,
+          "instability_penalty": 0.08571428571428572,
+          "largest_snap_nm": 6.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.3377619675575538,
+          "score": 0.4703251758343145,
+          "stable_crack_growth": 0.6904761904761905,
+          "total_crack_surface": 0.6710239651416102,
+          "work_to_target_extension": 0.07282897057949221
+        },
+        "source_variant_index": 22,
+        "status": "ok",
+        "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v022"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c015_s008_fem_b0/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "............22.2.2..",
+          "............2222222.",
+          "........22...222222.",
+          "........222.22.2222.",
+          "........2222.22.222.",
+          "..........22222.222.",
+          "..........22222.2.2.",
+          "...................."
+        ],
+        "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v020_tetris52",
+        "dof_state": {
+          "family_anchor_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_guide_hook_field",
+              "terminal_overlap_pair",
+              "terminal_context_cloud"
+            ],
+            "value": 0
+          },
+          "terminal_engagement_bias": {
+            "parameter": "density_bias",
+            "region_names": [
+              "terminal_overlap_pair",
+              "terminal_context_cloud"
+            ],
+            "value": -1
+          }
+        },
+        "objective_value": 0.4290695181463156,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 8,
+            "region": "primary_guide_hook_field",
+            "requested_blocks": 8
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 3,
+            "region": "terminal_overlap_pair",
+            "requested_blocks": 3
+          },
+          {
+            "canonical_pattern": "fragmented_cloud",
+            "pattern": "fragmented_cloud",
+            "placed_blocks": 2,
+            "region": "terminal_context_cloud",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3703703703703704,
+          "energy_balance_effective_75nm": 0.4963534567387501,
+          "instability_penalty": 0.17619047619000006,
+          "largest_snap_nm": 12.333333333300004,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 7.786849204149116e-10,
+          "score": 0.4290695181463156,
+          "stable_crack_growth": 0.6811355311357692,
+          "total_crack_surface": 0.5882352941176449,
+          "work_to_target_extension": 0.08999405515785042
+        },
+        "source_variant_index": 20,
+        "status": "ok",
+        "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v020"
+      }
+    },
+    {
+      "batch_id": "b1",
+      "best_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          ".............2..222.",
+          "...........22222222.",
+          ".........2..2.222222",
+          ".........22.22222222",
+          ".........222.222222.",
+          ".........2222.22222.",
+          "..........22..2...2.",
+          "...................."
+        ],
+        "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v006_tetris52",
+        "dof_state": {
+          "family_anchor_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_guide_hook_field",
+              "terminal_overlap_pair",
+              "terminal_context_cloud"
+            ],
+            "value": 0
+          },
+          "terminal_engagement_bias": {
+            "parameter": "density_bias",
+            "region_names": [
+              "terminal_overlap_pair",
+              "terminal_context_cloud"
+            ],
+            "value": -1
+          }
+        },
+        "objective_value": 0.5953274445351703,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 8,
+            "region": "primary_guide_hook_field",
+            "requested_blocks": 8
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 3,
+            "region": "terminal_overlap_pair",
+            "requested_blocks": 3
+          },
+          {
+            "canonical_pattern": "fragmented_cloud",
+            "pattern": "fragmented_cloud",
+            "placed_blocks": 2,
+            "region": "terminal_context_cloud",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.23696682464454977,
+          "energy_balance_effective_75nm": 0.5234119315457876,
+          "instability_penalty": 0.07142857142857142,
+          "largest_snap_nm": 5.0,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.31417951528430954,
+          "score": 0.5953274445351703,
+          "stable_crack_growth": 0.6976190476190476,
+          "total_crack_surface": 1.0,
+          "work_to_target_extension": 0.10560318218117608
+        },
+        "source_variant_index": 6,
+        "status": "ok",
+        "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v006"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c015_s008_fem_b1/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "..............22....",
+          "........2...2.22222.",
+          "........22.22222222.",
+          "........22.22222222.",
+          "........222222.2222.",
+          "..........22222.22..",
+          "..........22222.2...",
+          "...................."
+        ],
+        "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v017_tetris52",
+        "dof_state": {
+          "family_anchor_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_guide_hook_field",
+              "terminal_overlap_pair",
+              "terminal_context_cloud"
+            ],
+            "value": 0
+          },
+          "terminal_engagement_bias": {
+            "parameter": "density_bias",
+            "region_names": [
+              "terminal_overlap_pair",
+              "terminal_context_cloud"
+            ],
+            "value": 1
+          }
+        },
+        "objective_value": 0.42238177856477366,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 8,
+            "region": "primary_guide_hook_field",
+            "requested_blocks": 8
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 3,
+            "region": "terminal_overlap_pair",
+            "requested_blocks": 3
+          },
+          {
+            "canonical_pattern": "fragmented_cloud",
+            "pattern": "fragmented_cloud",
+            "placed_blocks": 2,
+            "region": "terminal_context_cloud",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.36630036630036633,
+          "energy_balance_effective_75nm": 0.4643405935845197,
+          "instability_penalty": 0.11428571428571428,
+          "largest_snap_nm": 8.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 2.550604079400442e-10,
+          "score": 0.42238177856477366,
+          "stable_crack_growth": 0.7164420485175202,
+          "total_crack_surface": 0.5947712418300651,
+          "work_to_target_extension": 0.0805952776368754
+        },
+        "source_variant_index": 17,
+        "status": "ok",
+        "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v017"
+      }
+    },
+    {
+      "batch_id": "b2",
+      "best_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          ".............222.2..",
+          "............2222222.",
+          "........2..22222222.",
+          "........22.222.2.22.",
+          "........2.222222222.",
+          ".........222222.222.",
+          "..........22..2.2.2.",
+          "...................."
+        ],
+        "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v015_tetris52",
+        "dof_state": {
+          "family_anchor_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_guide_hook_field",
+              "terminal_overlap_pair",
+              "terminal_context_cloud"
+            ],
+            "value": 0
+          },
+          "terminal_engagement_bias": {
+            "parameter": "density_bias",
+            "region_names": [
+              "terminal_overlap_pair",
+              "terminal_context_cloud"
+            ],
+            "value": 1
+          }
+        },
+        "objective_value": 0.4890411742742992,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 8,
+            "region": "primary_guide_hook_field",
+            "requested_blocks": 8
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 3,
+            "region": "terminal_overlap_pair",
+            "requested_blocks": 3
+          },
+          {
+            "canonical_pattern": "fragmented_cloud",
+            "pattern": "fragmented_cloud",
+            "placed_blocks": 2,
+            "region": "terminal_context_cloud",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.2949852507374631,
+          "energy_balance_effective_75nm": 0.41098909303458087,
+          "instability_penalty": 0.07142857142857142,
+          "largest_snap_nm": 5.0,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.25005326409104817,
+          "score": 0.4890411742742992,
+          "stable_crack_growth": 0.6976190476190476,
+          "total_crack_surface": 0.7385620915032676,
+          "work_to_target_extension": 0.07410864454271564
+        },
+        "source_variant_index": 15,
+        "status": "ok",
+        "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v015"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c015_s008_fem_b2/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          "...............2222.",
+          ".............222222.",
+          ".........22.2222222.",
+          "........222222.2222.",
+          ".........222.222222.",
+          "..........22222.222.",
+          "..........22222..2..",
+          "...................."
+        ],
+        "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v016_tetris52",
+        "dof_state": {
+          "family_anchor_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_guide_hook_field",
+              "terminal_overlap_pair",
+              "terminal_context_cloud"
+            ],
+            "value": 0
+          },
+          "terminal_engagement_bias": {
+            "parameter": "density_bias",
+            "region_names": [
+              "terminal_overlap_pair",
+              "terminal_context_cloud"
+            ],
+            "value": -1
+          }
+        },
+        "objective_value": 0.46321354237052975,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 8,
+            "region": "primary_guide_hook_field",
+            "requested_blocks": 8
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 3,
+            "region": "terminal_overlap_pair",
+            "requested_blocks": 3
+          },
+          {
+            "canonical_pattern": "fragmented_cloud",
+            "pattern": "fragmented_cloud",
+            "placed_blocks": 2,
+            "region": "terminal_context_cloud",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.37393162393162394,
+          "energy_balance_effective_75nm": 0.39436096738217036,
+          "instability_penalty": 0.1,
+          "largest_snap_nm": 7.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.2985100552685717,
+          "score": 0.46321354237052975,
+          "stable_crack_growth": 0.6833333333333333,
+          "total_crack_surface": 0.6797385620915048,
+          "work_to_target_extension": 0.07177901231766007
+        },
+        "source_variant_index": 16,
+        "status": "ok",
+        "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v016"
+      }
+    }
+  ],
+  "can_feed_agent": true,
+  "confirmed_useful_features": [
+    "champion reaches normalized total_crack_surface=1.0",
+    "champion edge_artifact_score=0.237",
+    "champion DOF family_anchor_shift:x_shift=0",
+    "champion DOF terminal_engagement_bias:density_bias=-1"
+  ],
+  "current_cycle_champion": {
+    "batch_id": "b1",
+    "design_ascii_preview": [
+      "....................",
+      ".............2..222.",
+      "...........22222222.",
+      ".........2..2.222222",
+      ".........22.22222222",
+      ".........222.222222.",
+      ".........2222.22222.",
+      "..........22..2...2.",
+      "...................."
+    ],
+    "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v006_tetris52",
+    "dof_state": {
+      "family_anchor_shift": {
+        "parameter": "x_shift",
+        "region_names": [
+          "primary_guide_hook_field",
+          "terminal_overlap_pair",
+          "terminal_context_cloud"
+        ],
+        "value": 0
+      },
+      "terminal_engagement_bias": {
+        "parameter": "density_bias",
+        "region_names": [
+          "terminal_overlap_pair",
+          "terminal_context_cloud"
+        ],
+        "value": -1
+      }
+    },
+    "objective_value": 0.5953274445351703,
+    "region_allocation": [
+      {
+        "canonical_pattern": "vertical_stagger",
+        "pattern": "vertical_stagger",
+        "placed_blocks": 8,
+        "region": "primary_guide_hook_field",
+        "requested_blocks": 8
+      },
+      {
+        "canonical_pattern": "compact_cluster",
+        "pattern": "compact_cluster",
+        "placed_blocks": 3,
+        "region": "terminal_overlap_pair",
+        "requested_blocks": 3
+      },
+      {
+        "canonical_pattern": "fragmented_cloud",
+        "pattern": "fragmented_cloud",
+        "placed_blocks": 2,
+        "region": "terminal_context_cloud",
+        "requested_blocks": 2
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.23696682464454977,
+      "energy_balance_effective_75nm": 0.5234119315457876,
+      "instability_penalty": 0.07142857142857142,
+      "largest_snap_nm": 5.0,
+      "phase2_cluster_count": 2,
+      "residual_load_capacity": 0.31417951528430954,
+      "score": 0.5953274445351703,
+      "stable_crack_growth": 0.6976190476190476,
+      "total_crack_surface": 1.0,
+      "work_to_target_extension": 0.10560318218117608
+    },
+    "source_variant_index": 6,
+    "status": "ok",
+    "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v006"
+  },
+  "current_cycle_worst_case": {
+    "batch_id": "b1",
+    "design_ascii_preview": [
+      "....................",
+      "..............22....",
+      "........2...2.22222.",
+      "........22.22222222.",
+      "........22.22222222.",
+      "........222222.2222.",
+      "..........22222.22..",
+      "..........22222.2...",
+      "...................."
+    ],
+    "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v017_tetris52",
+    "dof_state": {
+      "family_anchor_shift": {
+        "parameter": "x_shift",
+        "region_names": [
+          "primary_guide_hook_field",
+          "terminal_overlap_pair",
+          "terminal_context_cloud"
+        ],
+        "value": 0
+      },
+      "terminal_engagement_bias": {
+        "parameter": "density_bias",
+        "region_names": [
+          "terminal_overlap_pair",
+          "terminal_context_cloud"
+        ],
+        "value": 1
+      }
+    },
+    "objective_value": 0.42238177856477366,
+    "region_allocation": [
+      {
+        "canonical_pattern": "vertical_stagger",
+        "pattern": "vertical_stagger",
+        "placed_blocks": 8,
+        "region": "primary_guide_hook_field",
+        "requested_blocks": 8
+      },
+      {
+        "canonical_pattern": "compact_cluster",
+        "pattern": "compact_cluster",
+        "placed_blocks": 3,
+        "region": "terminal_overlap_pair",
+        "requested_blocks": 3
+      },
+      {
+        "canonical_pattern": "fragmented_cloud",
+        "pattern": "fragmented_cloud",
+        "placed_blocks": 2,
+        "region": "terminal_context_cloud",
+        "requested_blocks": 2
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.36630036630036633,
+      "energy_balance_effective_75nm": 0.4643405935845197,
+      "instability_penalty": 0.11428571428571428,
+      "largest_snap_nm": 8.0,
+      "phase2_cluster_count": 1,
+      "residual_load_capacity": 2.550604079400442e-10,
+      "score": 0.42238177856477366,
+      "stable_crack_growth": 0.7164420485175202,
+      "total_crack_surface": 0.5947712418300651,
+      "work_to_target_extension": 0.0805952776368754
+    },
+    "source_variant_index": 17,
+    "status": "ok",
+    "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v017"
+  },
+  "evaluated_representatives": [
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".............2..222.",
+        "...........22222222.",
+        ".........2..2.222222",
+        ".........22.22222222",
+        ".........222.222222.",
+        ".........2222.22222.",
+        "..........22..2...2.",
+        "...................."
+      ],
+      "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v006_tetris52",
+      "dof_state": {
+        "family_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        },
+        "terminal_engagement_bias": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.5953274445351703,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 8,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "terminal_overlap_pair",
+          "requested_blocks": 3
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.23696682464454977,
+        "energy_balance_effective_75nm": 0.5234119315457876,
+        "instability_penalty": 0.07142857142857142,
+        "largest_snap_nm": 5.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.31417951528430954,
+        "score": 0.5953274445351703,
+        "stable_crack_growth": 0.6976190476190476,
+        "total_crack_surface": 1.0,
+        "work_to_target_extension": 0.10560318218117608
+      },
+      "source_variant_index": 6,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v006"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".............22222..",
+        "...........22.22222.",
+        ".........2.22222222.",
+        "........22..2222222.",
+        "........2222222.222.",
+        "..........22.22.222.",
+        "..........22..2.2.2.",
+        "...................."
+      ],
+      "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v012_tetris52",
+      "dof_state": {
+        "family_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        },
+        "terminal_engagement_bias": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.5891398939638435,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 8,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "terminal_overlap_pair",
+          "requested_blocks": 3
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2336448598130841,
+        "energy_balance_effective_75nm": 0.5465424191529009,
+        "instability_penalty": 0.12380952380999995,
+        "largest_snap_nm": 8.666666666699996,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.1821880721191691,
+        "score": 0.5891398939638435,
+        "stable_crack_growth": 0.7275689223055264,
+        "total_crack_surface": 1.0,
+        "work_to_target_extension": 0.11099721137783741
+      },
+      "source_variant_index": 12,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v012"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "............2..2222.",
+        "...........2222222..",
+        "........2....2.2222.",
+        "........22..2222222.",
+        ".........22.2222222.",
+        "..........22.222222.",
+        "..........2..222222.",
+        ".............2......"
+      ],
+      "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v013_tetris52",
+      "dof_state": {
+        "family_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        },
+        "terminal_engagement_bias": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.5749030146621767,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 8,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "terminal_overlap_pair",
+          "requested_blocks": 3
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3593890386343217,
+        "energy_balance_effective_75nm": 0.5256071639418818,
+        "instability_penalty": 0.12380952380999995,
+        "largest_snap_nm": 8.666666666699996,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.32282068162877514,
+        "score": 0.5749030146621767,
+        "stable_crack_growth": 0.7238095238092856,
+        "total_crack_surface": 1.0,
+        "work_to_target_extension": 0.09545723498588944
+      },
+      "source_variant_index": 13,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v013"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        ".............222.2..",
+        "............2222222.",
+        "........2..22222222.",
+        "........22.222.2.22.",
+        "........2.222222222.",
+        ".........222222.222.",
+        "..........22..2.2.2.",
+        "...................."
+      ],
+      "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v015_tetris52",
+      "dof_state": {
+        "family_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        },
+        "terminal_engagement_bias": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.4890411742742992,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 8,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "terminal_overlap_pair",
+          "requested_blocks": 3
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2949852507374631,
+        "energy_balance_effective_75nm": 0.41098909303458087,
+        "instability_penalty": 0.07142857142857142,
+        "largest_snap_nm": 5.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.25005326409104817,
+        "score": 0.4890411742742992,
+        "stable_crack_growth": 0.6976190476190476,
+        "total_crack_surface": 0.7385620915032676,
+        "work_to_target_extension": 0.07410864454271564
+      },
+      "source_variant_index": 15,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v015"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".............22.222.",
+        "............2222222.",
+        "........2.2.2222222.",
+        "........222222.2222.",
+        "........2222222.222.",
+        "........2.22.22.222.",
+        "...........2..2..2..",
+        "...................."
+      ],
+      "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v001_tetris52",
+      "dof_state": {
+        "family_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        },
+        "terminal_engagement_bias": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.4881206262712974,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 8,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "terminal_overlap_pair",
+          "requested_blocks": 3
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.34930139720558884,
+        "energy_balance_effective_75nm": 0.4263283595371945,
+        "instability_penalty": 0.09523809523857148,
+        "largest_snap_nm": 6.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.2943978477818509,
+        "score": 0.4881206262712974,
+        "stable_crack_growth": 0.6796536796534415,
+        "total_crack_surface": 0.7276688453159039,
+        "work_to_target_extension": 0.07934091486242416
+      },
+      "source_variant_index": 1,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v001"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        ".............2222...",
+        ".............222222.",
+        "..........2..2222222",
+        ".........22.22222222",
+        ".........2.22222222.",
+        "..........22222.222.",
+        "..........22222.2.2.",
+        "...................."
+      ],
+      "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v011_tetris52",
+      "dof_state": {
+        "family_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        },
+        "terminal_engagement_bias": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.4795017262711726,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 8,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "terminal_overlap_pair",
+          "requested_blocks": 3
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3257328990228013,
+        "energy_balance_effective_75nm": 0.38213759665511404,
+        "instability_penalty": 0.1,
+        "largest_snap_nm": 7.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.341750016975157,
+        "score": 0.4795017262711726,
+        "stable_crack_growth": 0.6772727272727272,
+        "total_crack_surface": 0.6688453159041391,
+        "work_to_target_extension": 0.0718881130478175
+      },
+      "source_variant_index": 11,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v011"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "............2222....",
+        "............2.2222..",
+        ".........2.222.2222.",
+        "........22.222222222",
+        "........2.2.2.222222",
+        "..........22.222222.",
+        "..........2..222222.",
+        "...................."
+      ],
+      "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v010_tetris52",
+      "dof_state": {
+        "family_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        },
+        "terminal_engagement_bias": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.4744500153656144,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 8,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "terminal_overlap_pair",
+          "requested_blocks": 3
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3289473684210526,
+        "energy_balance_effective_75nm": 0.38253171458377766,
+        "instability_penalty": 0.09047619047571424,
+        "largest_snap_nm": 6.333333333299997,
+        "phase2_cluster_count": 3,
+        "residual_load_capacity": 0.36171611375880713,
+        "score": 0.4744500153656144,
+        "stable_crack_growth": 0.6547619047621429,
+        "total_crack_surface": 0.6623093681917216,
+        "work_to_target_extension": 0.07328595116709961
+      },
+      "source_variant_index": 10,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v010"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        ".............2.2222.",
+        "............2222222.",
+        ".........2..2222222.",
+        "........22..22.22222",
+        ".........22222.22222",
+        ".........222..22222.",
+        "..........22..2..22.",
+        "...................."
+      ],
+      "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v022_tetris52",
+      "dof_state": {
+        "family_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        },
+        "terminal_engagement_bias": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.4703251758343145,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 8,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "terminal_overlap_pair",
+          "requested_blocks": 3
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.37878787878787884,
+        "energy_balance_effective_75nm": 0.3912615524164793,
+        "instability_penalty": 0.08571428571428572,
+        "largest_snap_nm": 6.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.3377619675575538,
+        "score": 0.4703251758343145,
+        "stable_crack_growth": 0.6904761904761905,
+        "total_crack_surface": 0.6710239651416102,
+        "work_to_target_extension": 0.07282897057949221
+      },
+      "source_variant_index": 22,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v022"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "...............2222.",
+        ".............222222.",
+        ".........2..22222222",
+        ".........2..2222222.",
+        "........22.2.222.22.",
+        "..........22.222222.",
+        "...........2.222222.",
+        "..............2..2.."
+      ],
+      "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v018_tetris52",
+      "dof_state": {
+        "family_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        },
+        "terminal_engagement_bias": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.46797065535688975,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 8,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "terminal_overlap_pair",
+          "requested_blocks": 3
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3691983122362869,
+        "energy_balance_effective_75nm": 0.38506362708063613,
+        "instability_penalty": 0.08095238095285709,
+        "largest_snap_nm": 5.666666666699996,
+        "phase2_cluster_count": 3,
+        "residual_load_capacity": 0.31661223454989046,
+        "score": 0.46797065535688975,
+        "stable_crack_growth": 0.714625850339898,
+        "total_crack_surface": 0.6884531590413957,
+        "work_to_target_extension": 0.07131122653094676
+      },
+      "source_variant_index": 18,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v018"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        ".............2.2222.",
+        "............2222.22.",
+        "..........2.2222222.",
+        ".........22.2222222.",
+        ".........222222222..",
+        ".........222.222222.",
+        "..........22..2222..",
+        "...................."
+      ],
+      "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v023_tetris52",
+      "dof_state": {
+        "family_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        },
+        "terminal_engagement_bias": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.46703575180628837,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 8,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "terminal_overlap_pair",
+          "requested_blocks": 3
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3875968992248062,
+        "energy_balance_effective_75nm": 0.38842626962793103,
+        "instability_penalty": 0.07619047618999995,
+        "largest_snap_nm": 5.333333333299997,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.326205636602765,
+        "score": 0.46703575180628837,
+        "stable_crack_growth": 0.7010351966876087,
+        "total_crack_surface": 0.655773420479302,
+        "work_to_target_extension": 0.07180727327551756
+      },
+      "source_variant_index": 23,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v023"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "...............2222.",
+        ".............222222.",
+        ".........22.2222222.",
+        "........222222.2222.",
+        ".........222.222222.",
+        "..........22222.222.",
+        "..........22222..2..",
+        "...................."
+      ],
+      "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v016_tetris52",
+      "dof_state": {
+        "family_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        },
+        "terminal_engagement_bias": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.46321354237052975,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 8,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "terminal_overlap_pair",
+          "requested_blocks": 3
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.37393162393162394,
+        "energy_balance_effective_75nm": 0.39436096738217036,
+        "instability_penalty": 0.1,
+        "largest_snap_nm": 7.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.2985100552685717,
+        "score": 0.46321354237052975,
+        "stable_crack_growth": 0.6833333333333333,
+        "total_crack_surface": 0.6797385620915048,
+        "work_to_target_extension": 0.07177901231766007
+      },
+      "source_variant_index": 16,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v016"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "...........2222.....",
+        "...........2..2222..",
+        "........2.2.2.22222.",
+        "........22222.222222",
+        "........22.22222222.",
+        "........2.22.222222.",
+        "...........2.222.2..",
+        "...................."
+      ],
+      "design_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v021_tetris52",
+      "dof_state": {
+        "family_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        },
+        "terminal_engagement_bias": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_overlap_pair",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.4408682087356599,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 8,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 8
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 3,
+          "region": "terminal_overlap_pair",
+          "requested_blocks": 3
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.36900369003690037,
+        "energy_balance_effective_75nm": 0.4942512702504879,
+        "instability_penalty": 0.1809523809528571,
+        "largest_snap_nm": 12.666666666699996,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.09067142073198378,
+        "score": 0.4408682087356599,
+        "stable_crack_growth": 0.6646258503398981,
+        "total_crack_surface": 0.5904139433551174,
+        "work_to_target_extension": 0.09164241262096098
+      },
+      "source_variant_index": 21,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_overlap_pair_interface_smoothing_v021"
+    }
+  ],
+  "protocol": "tetris52_paper_v2_cycle_observation_state_v1",
+  "purpose": "Cumulative within-cycle observation record. It may inform later reflections and next-cycle memory, but it does not authorize geometry redesign inside the current cycle.",
+  "role_boundary": {
+    "agent_design": "cycle_boundary_only",
+    "no_within_cycle_redesign": true,
+    "optimizer_action": "select_batches_inside_fixed_compiled_subspace",
+    "reflection_action": "record_and_interpret_evidence_only"
+  },
+  "suspect_or_harmful_features": [
+    "worst-case instability_penalty=0.1143",
+    "worst-case edge_artifact_score=0.3663"
+  ],
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  }
+}

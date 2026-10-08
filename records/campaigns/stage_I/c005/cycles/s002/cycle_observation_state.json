@@ -1,0 +1,1341 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "agent",
+  "batch_best_scores": [
+    0.5211436643450076,
+    0.5103624603208801,
+    0.5394556956819201
+  ],
+  "batch_records": [
+    {
+      "batch_id": "b0",
+      "best_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "....2222............",
+          "....2222.2..22......",
+          "....222222..222.....",
+          "....222222..222.....",
+          "........22..22222.2.",
+          ".........2..2.22222.",
+          "..............2.2222",
+          "................222."
+        ],
+        "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v005_tetris52",
+        "dof_state": {
+          "chain_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "diagonal_shear_chain",
+              "mid_chain_notch"
+            ],
+            "value": 1
+          },
+          "notch_width_tuning": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "mid_chain_notch"
+            ],
+            "value": 2
+          }
+        },
+        "objective_value": 0.5211436643450076,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "diagonal_shear_chain",
+            "requested_blocks": 13
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "mid_chain_notch",
+            "requested_blocks": 0
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.2457002457002457,
+          "energy_balance_effective_75nm": 0.5152234810374381,
+          "instability_penalty": 0.13809523809571428,
+          "largest_snap_nm": 9.6666666667,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.17620309785644195,
+          "score": 0.5211436643450076,
+          "stable_crack_growth": 0.5673160173157792,
+          "total_crack_surface": 0.8867102396514231,
+          "work_to_target_extension": 0.09770504641690735
+        },
+        "source_variant_index": 5,
+        "status": "ok",
+        "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v005"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c005_s002_fem_b0/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "....22.2............",
+          "....2222.2..........",
+          "....222222..........",
+          ".....2..22....222...",
+          ".........2...22222.2",
+          "........22..22222222",
+          "............22222222",
+          ".............2222222"
+        ],
+        "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v011_tetris52",
+        "dof_state": {
+          "chain_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "diagonal_shear_chain",
+              "mid_chain_notch"
+            ],
+            "value": 1
+          },
+          "notch_width_tuning": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "mid_chain_notch"
+            ],
+            "value": 3
+          }
+        },
+        "objective_value": 0.3667218599544674,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "diagonal_shear_chain",
+            "requested_blocks": 13
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "mid_chain_notch",
+            "requested_blocks": 0
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.40816326530612246,
+          "energy_balance_effective_75nm": 0.3525681885636101,
+          "instability_penalty": 0.16190476190428568,
+          "largest_snap_nm": 11.333333333299997,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 1.5277813829898508e-09,
+          "score": 0.3667218599544674,
+          "stable_crack_growth": 0.7190476190478572,
+          "total_crack_surface": 0.533769063180828,
+          "work_to_target_extension": 0.05482465016971115
+        },
+        "source_variant_index": 11,
+        "status": "ok",
+        "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v011"
+      }
+    },
+    {
+      "batch_id": "b1",
+      "best_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "...222222...........",
+          "....22222...2.......",
+          "...222222..222......",
+          ".......22..2222.....",
+          "........2..2222.....",
+          "...........2222222..",
+          "............2222222.",
+          ".............222222."
+        ],
+        "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v012_tetris52",
+        "dof_state": {
+          "chain_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "diagonal_shear_chain",
+              "mid_chain_notch"
+            ],
+            "value": 0
+          },
+          "notch_width_tuning": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "mid_chain_notch"
+            ],
+            "value": 2
+          }
+        },
+        "objective_value": 0.5103624603208801,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "diagonal_shear_chain",
+            "requested_blocks": 13
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "mid_chain_notch",
+            "requested_blocks": 0
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3246753246753247,
+          "energy_balance_effective_75nm": 0.3745682451569955,
+          "instability_penalty": 0.15714285714285714,
+          "largest_snap_nm": 11.0,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.6875225407893106,
+          "score": 0.5103624603208801,
+          "stable_crack_growth": 0.7109022556390978,
+          "total_crack_surface": 0.671023965141614,
+          "work_to_target_extension": 0.08078583426850243
+        },
+        "source_variant_index": 12,
+        "status": "ok",
+        "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v012"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c005_s002_fem_b1/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "....22.222..........",
+          "....222222..........",
+          "....222222..........",
+          ".....2.222...2.2....",
+          ".......222...2222...",
+          "..........22222222..",
+          "..........2..2222222",
+          ".............222.222"
+        ],
+        "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v003_tetris52",
+        "dof_state": {
+          "chain_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "diagonal_shear_chain",
+              "mid_chain_notch"
+            ],
+            "value": 1
+          },
+          "notch_width_tuning": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "mid_chain_notch"
+            ],
+            "value": 3
+          }
+        },
+        "objective_value": 0.373934903180271,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "diagonal_shear_chain",
+            "requested_blocks": 13
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "mid_chain_notch",
+            "requested_blocks": 0
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.37453183520599254,
+          "energy_balance_effective_75nm": 0.3514917414453209,
+          "instability_penalty": 0.10476190476142853,
+          "largest_snap_nm": 7.333333333299997,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 1.383582699906381e-09,
+          "score": 0.373934903180271,
+          "stable_crack_growth": 0.737092731829812,
+          "total_crack_surface": 0.5816993464052301,
+          "work_to_target_extension": 0.05334214914892517
+        },
+        "source_variant_index": 3,
+        "status": "ok",
+        "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v003"
+      }
+    },
+    {
+      "batch_id": "b2",
+      "best_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          ".....22.............",
+          "....222222..........",
+          "....222222...22.....",
+          "....222.22...22.2...",
+          ".........2...222222.",
+          "...........222222222",
+          "...........22222222.",
+          "..............222.2."
+        ],
+        "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v007_tetris52",
+        "dof_state": {
+          "chain_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "diagonal_shear_chain",
+              "mid_chain_notch"
+            ],
+            "value": 1
+          },
+          "notch_width_tuning": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "mid_chain_notch"
+            ],
+            "value": 3
+          }
+        },
+        "objective_value": 0.5394556956819201,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "diagonal_shear_chain",
+            "requested_blocks": 13
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "mid_chain_notch",
+            "requested_blocks": 0
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.2994011976047904,
+          "energy_balance_effective_75nm": 0.430408325910542,
+          "instability_penalty": 0.17142857142857143,
+          "largest_snap_nm": 12.0,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.631662422208984,
+          "score": 0.5394556956819201,
+          "stable_crack_growth": 0.692063492063492,
+          "total_crack_surface": 0.7276688453159067,
+          "work_to_target_extension": 0.08872439568780799
+        },
+        "source_variant_index": 7,
+        "status": "ok",
+        "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v007"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c005_s002_fem_b2/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          "....2222............",
+          "...222222...........",
+          ".....2222..2........",
+          ".....2222..22222....",
+          ".......22..22222....",
+          "...........22222222.",
+          "...........22222222.",
+          ".............22222.."
+        ],
+        "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v008_tetris52",
+        "dof_state": {
+          "chain_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "diagonal_shear_chain",
+              "mid_chain_notch"
+            ],
+            "value": 0
+          },
+          "notch_width_tuning": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "mid_chain_notch"
+            ],
+            "value": 2
+          }
+        },
+        "objective_value": 0.3765680361532166,
+        "region_allocation": [
+          {
+            "canonical_pattern": "diagonal_chain",
+            "pattern": "diagonal_chain",
+            "placed_blocks": 13,
+            "region": "diagonal_shear_chain",
+            "requested_blocks": 13
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "mid_chain_notch",
+            "requested_blocks": 0
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.36101083032490977,
+          "energy_balance_effective_75nm": 0.33377759303210364,
+          "instability_penalty": 0.10476190476142853,
+          "largest_snap_nm": 7.333333333299997,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 9.26609884243994e-10,
+          "score": 0.3765680361532166,
+          "stable_crack_growth": 0.737092731829812,
+          "total_crack_surface": 0.6034858387799568,
+          "work_to_target_extension": 0.04968751029610837
+        },
+        "source_variant_index": 8,
+        "status": "ok",
+        "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v008"
+      }
+    }
+  ],
+  "can_feed_agent": true,
+  "confirmed_useful_features": [
+    "champion edge_artifact_score=0.2994",
+    "champion DOF chain_x_recentering:x_shift=1",
+    "champion DOF notch_width_tuning:corridor_width=3"
+  ],
+  "current_cycle_champion": {
+    "batch_id": "b2",
+    "design_ascii_preview": [
+      "....................",
+      ".....22.............",
+      "....222222..........",
+      "....222222...22.....",
+      "....222.22...22.2...",
+      ".........2...222222.",
+      "...........222222222",
+      "...........22222222.",
+      "..............222.2."
+    ],
+    "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v007_tetris52",
+    "dof_state": {
+      "chain_x_recentering": {
+        "parameter": "x_shift",
+        "region_names": [
+          "diagonal_shear_chain",
+          "mid_chain_notch"
+        ],
+        "value": 1
+      },
+      "notch_width_tuning": {
+        "parameter": "corridor_width",
+        "region_names": [
+          "mid_chain_notch"
+        ],
+        "value": 3
+      }
+    },
+    "objective_value": 0.5394556956819201,
+    "region_allocation": [
+      {
+        "canonical_pattern": "diagonal_chain",
+        "pattern": "diagonal_chain",
+        "placed_blocks": 13,
+        "region": "diagonal_shear_chain",
+        "requested_blocks": 13
+      },
+      {
+        "canonical_pattern": "empty_cluster",
+        "pattern": "empty_cluster",
+        "placed_blocks": 0,
+        "region": "mid_chain_notch",
+        "requested_blocks": 0
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.2994011976047904,
+      "energy_balance_effective_75nm": 0.430408325910542,
+      "instability_penalty": 0.17142857142857143,
+      "largest_snap_nm": 12.0,
+      "phase2_cluster_count": 2,
+      "residual_load_capacity": 0.631662422208984,
+      "score": 0.5394556956819201,
+      "stable_crack_growth": 0.692063492063492,
+      "total_crack_surface": 0.7276688453159067,
+      "work_to_target_extension": 0.08872439568780799
+    },
+    "source_variant_index": 7,
+    "status": "ok",
+    "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v007"
+  },
+  "current_cycle_worst_case": {
+    "batch_id": "b0",
+    "design_ascii_preview": [
+      "....................",
+      "....22.2............",
+      "....2222.2..........",
+      "....222222..........",
+      ".....2..22....222...",
+      ".........2...22222.2",
+      "........22..22222222",
+      "............22222222",
+      ".............2222222"
+    ],
+    "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v011_tetris52",
+    "dof_state": {
+      "chain_x_recentering": {
+        "parameter": "x_shift",
+        "region_names": [
+          "diagonal_shear_chain",
+          "mid_chain_notch"
+        ],
+        "value": 1
+      },
+      "notch_width_tuning": {
+        "parameter": "corridor_width",
+        "region_names": [
+          "mid_chain_notch"
+        ],
+        "value": 3
+      }
+    },
+    "objective_value": 0.3667218599544674,
+    "region_allocation": [
+      {
+        "canonical_pattern": "diagonal_chain",
+        "pattern": "diagonal_chain",
+        "placed_blocks": 13,
+        "region": "diagonal_shear_chain",
+        "requested_blocks": 13
+      },
+      {
+        "canonical_pattern": "empty_cluster",
+        "pattern": "empty_cluster",
+        "placed_blocks": 0,
+        "region": "mid_chain_notch",
+        "requested_blocks": 0
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.40816326530612246,
+      "energy_balance_effective_75nm": 0.3525681885636101,
+      "instability_penalty": 0.16190476190428568,
+      "largest_snap_nm": 11.333333333299997,
+      "phase2_cluster_count": 2,
+      "residual_load_capacity": 1.5277813829898508e-09,
+      "score": 0.3667218599544674,
+      "stable_crack_growth": 0.7190476190478572,
+      "total_crack_surface": 0.533769063180828,
+      "work_to_target_extension": 0.05482465016971115
+    },
+    "source_variant_index": 11,
+    "status": "ok",
+    "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v011"
+  },
+  "evaluated_representatives": [
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        ".....22.............",
+        "....222222..........",
+        "....222222...22.....",
+        "....222.22...22.2...",
+        ".........2...222222.",
+        "...........222222222",
+        "...........22222222.",
+        "..............222.2."
+      ],
+      "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v007_tetris52",
+      "dof_state": {
+        "chain_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "diagonal_shear_chain",
+            "mid_chain_notch"
+          ],
+          "value": 1
+        },
+        "notch_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "mid_chain_notch"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.5394556956819201,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "diagonal_shear_chain",
+          "requested_blocks": 13
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "mid_chain_notch",
+          "requested_blocks": 0
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2994011976047904,
+        "energy_balance_effective_75nm": 0.430408325910542,
+        "instability_penalty": 0.17142857142857143,
+        "largest_snap_nm": 12.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.631662422208984,
+        "score": 0.5394556956819201,
+        "stable_crack_growth": 0.692063492063492,
+        "total_crack_surface": 0.7276688453159067,
+        "work_to_target_extension": 0.08872439568780799
+      },
+      "source_variant_index": 7,
+      "status": "ok",
+      "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v007"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....2222............",
+        "....2222.2..22......",
+        "....222222..222.....",
+        "....222222..222.....",
+        "........22..22222.2.",
+        ".........2..2.22222.",
+        "..............2.2222",
+        "................222."
+      ],
+      "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v005_tetris52",
+      "dof_state": {
+        "chain_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "diagonal_shear_chain",
+            "mid_chain_notch"
+          ],
+          "value": 1
+        },
+        "notch_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "mid_chain_notch"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.5211436643450076,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "diagonal_shear_chain",
+          "requested_blocks": 13
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "mid_chain_notch",
+          "requested_blocks": 0
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2457002457002457,
+        "energy_balance_effective_75nm": 0.5152234810374381,
+        "instability_penalty": 0.13809523809571428,
+        "largest_snap_nm": 9.6666666667,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.17620309785644195,
+        "score": 0.5211436643450076,
+        "stable_crack_growth": 0.5673160173157792,
+        "total_crack_surface": 0.8867102396514231,
+        "work_to_target_extension": 0.09770504641690735
+      },
+      "source_variant_index": 5,
+      "status": "ok",
+      "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v005"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "...222222...........",
+        "....22222...2.......",
+        "...222222..222......",
+        ".......22..2222.....",
+        "........2..2222.....",
+        "...........2222222..",
+        "............2222222.",
+        ".............222222."
+      ],
+      "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v012_tetris52",
+      "dof_state": {
+        "chain_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "diagonal_shear_chain",
+            "mid_chain_notch"
+          ],
+          "value": 0
+        },
+        "notch_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "mid_chain_notch"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.5103624603208801,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "diagonal_shear_chain",
+          "requested_blocks": 13
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "mid_chain_notch",
+          "requested_blocks": 0
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3246753246753247,
+        "energy_balance_effective_75nm": 0.3745682451569955,
+        "instability_penalty": 0.15714285714285714,
+        "largest_snap_nm": 11.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.6875225407893106,
+        "score": 0.5103624603208801,
+        "stable_crack_growth": 0.7109022556390978,
+        "total_crack_surface": 0.671023965141614,
+        "work_to_target_extension": 0.08078583426850243
+      },
+      "source_variant_index": 12,
+      "status": "ok",
+      "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v012"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....22222...........",
+        "...222222..2........",
+        "...222222..22.......",
+        "....22222..22.......",
+        "......22...2222.2...",
+        "...........22222222.",
+        "...........222.2222.",
+        "............2...22.."
+      ],
+      "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v000_tetris52",
+      "dof_state": {
+        "chain_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "diagonal_shear_chain",
+            "mid_chain_notch"
+          ],
+          "value": 0
+        },
+        "notch_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "mid_chain_notch"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.49223600996439276,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "diagonal_shear_chain",
+          "requested_blocks": 13
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "mid_chain_notch",
+          "requested_blocks": 0
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2890173410404624,
+        "energy_balance_effective_75nm": 0.49005122993171363,
+        "instability_penalty": 0.17142857142857137,
+        "largest_snap_nm": 11.999999999999996,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.18289486580817604,
+        "score": 0.49223600996439276,
+        "stable_crack_growth": 0.6835164835164835,
+        "total_crack_surface": 0.7538126361655827,
+        "work_to_target_extension": 0.08988331735245218
+      },
+      "source_variant_index": 0,
+      "status": "ok",
+      "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v000"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".....22.............",
+        "....222222..2.......",
+        "....222222..22......",
+        ".......222..22......",
+        ".......222..22222222",
+        "............2.222222",
+        "..............222222",
+        "..............222222"
+      ],
+      "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v017_tetris52",
+      "dof_state": {
+        "chain_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "diagonal_shear_chain",
+            "mid_chain_notch"
+          ],
+          "value": 1
+        },
+        "notch_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "mid_chain_notch"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.404830062758002,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "diagonal_shear_chain",
+          "requested_blocks": 13
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "mid_chain_notch",
+          "requested_blocks": 0
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3460207612456747,
+        "energy_balance_effective_75nm": 0.39383641133763964,
+        "instability_penalty": 0.1,
+        "largest_snap_nm": 7.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 6.731935749388841e-10,
+        "score": 0.404830062758002,
+        "stable_crack_growth": 0.75,
+        "total_crack_surface": 0.6296296296296312,
+        "work_to_target_extension": 0.06034431013610373
+      },
+      "source_variant_index": 17,
+      "status": "ok",
+      "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v017"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "...222..............",
+        "...22222...2........",
+        ".....222...22.......",
+        ".....222...222......",
+        "......22...2222222..",
+        "...........22222222.",
+        "...........22222222.",
+        "............2222222."
+      ],
+      "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v002_tetris52",
+      "dof_state": {
+        "chain_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "diagonal_shear_chain",
+            "mid_chain_notch"
+          ],
+          "value": 0
+        },
+        "notch_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "mid_chain_notch"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.401228356723513,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "diagonal_shear_chain",
+          "requested_blocks": 13
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "mid_chain_notch",
+          "requested_blocks": 0
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.35587188612099646,
+        "energy_balance_effective_75nm": 0.4146797753014572,
+        "instability_penalty": 0.10476190476142853,
+        "largest_snap_nm": 7.333333333299997,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 1.44419042535943e-10,
+        "score": 0.401228356723513,
+        "stable_crack_growth": 0.7333333333335714,
+        "total_crack_surface": 0.6122004357298492,
+        "work_to_target_extension": 0.06667732726992365
+      },
+      "source_variant_index": 2,
+      "status": "ok",
+      "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v002"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "...222222...........",
+        "...222222...........",
+        "...222222..222......",
+        "...222222..222......",
+        "...........2222..2..",
+        "...........22222222.",
+        "............2.22222.",
+        "...............2.22."
+      ],
+      "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v016_tetris52",
+      "dof_state": {
+        "chain_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "diagonal_shear_chain",
+            "mid_chain_notch"
+          ],
+          "value": 0
+        },
+        "notch_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "mid_chain_notch"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.3982466987567687,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "diagonal_shear_chain",
+          "requested_blocks": 13
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "mid_chain_notch",
+          "requested_blocks": 0
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3508771929824561,
+        "energy_balance_effective_75nm": 0.34947916199659124,
+        "instability_penalty": 0.14285714285714285,
+        "largest_snap_nm": 10.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.05122217805185537,
+        "score": 0.3982466987567687,
+        "stable_crack_growth": 0.7142857142857143,
+        "total_crack_surface": 0.6209150326797414,
+        "work_to_target_extension": 0.05452170925942164
+      },
+      "source_variant_index": 16,
+      "status": "ok",
+      "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v016"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".....222222.........",
+        "....222222..........",
+        "....222222....2.....",
+        "....222222..22222...",
+        "............222222..",
+        "...........2222222..",
+        "............222.2222",
+        "................22.."
+      ],
+      "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v009_tetris52",
+      "dof_state": {
+        "chain_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "diagonal_shear_chain",
+            "mid_chain_notch"
+          ],
+          "value": 1
+        },
+        "notch_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "mid_chain_notch"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.39638908759693264,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "diagonal_shear_chain",
+          "requested_blocks": 13
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "mid_chain_notch",
+          "requested_blocks": 0
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3636363636363637,
+        "energy_balance_effective_75nm": 0.3548509111525118,
+        "instability_penalty": 0.15238095238142857,
+        "largest_snap_nm": 10.6666666667,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.07752021354310377,
+        "score": 0.39638908759693264,
+        "stable_crack_growth": 0.7056277056274676,
+        "total_crack_surface": 0.5991285403050107,
+        "work_to_target_extension": 0.05633848460773041
+      },
+      "source_variant_index": 9,
+      "status": "ok",
+      "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v009"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....22222...........",
+        "....222222..........",
+        ".....22222...2......",
+        ".......222..22222...",
+        ".........2..2222222.",
+        ".............2222222",
+        "............22222222",
+        "..............2.2.22"
+      ],
+      "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v001_tetris52",
+      "dof_state": {
+        "chain_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "diagonal_shear_chain",
+            "mid_chain_notch"
+          ],
+          "value": 1
+        },
+        "notch_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "mid_chain_notch"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.3962062589940983,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "diagonal_shear_chain",
+          "requested_blocks": 13
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "mid_chain_notch",
+          "requested_blocks": 0
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.35211267605633806,
+        "energy_balance_effective_75nm": 0.3375270069791335,
+        "instability_penalty": 0.15714285714285714,
+        "largest_snap_nm": 11.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.10153458280404573,
+        "score": 0.3962062589940983,
+        "stable_crack_growth": 0.7180387409200968,
+        "total_crack_surface": 0.6187363834422681,
+        "work_to_target_extension": 0.051427184800893755
+      },
+      "source_variant_index": 1,
+      "status": "ok",
+      "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v001"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....22..............",
+        "...22222............",
+        "...22222...22.......",
+        "....2222...222222...",
+        "...........22222....",
+        ".........22222222.2.",
+        "...........22222222.",
+        ".............222222."
+      ],
+      "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v014_tetris52",
+      "dof_state": {
+        "chain_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "diagonal_shear_chain",
+            "mid_chain_notch"
+          ],
+          "value": 0
+        },
+        "notch_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "mid_chain_notch"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.39491036337397856,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "diagonal_shear_chain",
+          "requested_blocks": 13
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "mid_chain_notch",
+          "requested_blocks": 0
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3636363636363637,
+        "energy_balance_effective_75nm": 0.3565793332253211,
+        "instability_penalty": 0.2333333333328571,
+        "largest_snap_nm": 16.333333333299997,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.11079948428509101,
+        "score": 0.39491036337397856,
+        "stable_crack_growth": 0.6690476190478571,
+        "total_crack_surface": 0.5991285403050123,
+        "work_to_target_extension": 0.057883232648047095
+      },
+      "source_variant_index": 14,
+      "status": "ok",
+      "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v014"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "...222222...........",
+        "...22222............",
+        "...2.222...2........",
+        "...22222...222.22...",
+        "...........222222...",
+        ".........22222222...",
+        "...........22222.22.",
+        "...........222..22.."
+      ],
+      "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v018_tetris52",
+      "dof_state": {
+        "chain_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "diagonal_shear_chain",
+            "mid_chain_notch"
+          ],
+          "value": 0
+        },
+        "notch_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "mid_chain_notch"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.3881971596084298,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "diagonal_shear_chain",
+          "requested_blocks": 13
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "mid_chain_notch",
+          "requested_blocks": 0
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3546099290780142,
+        "energy_balance_effective_75nm": 0.3534437913526835,
+        "instability_penalty": 0.2333333333328571,
+        "largest_snap_nm": 16.333333333299997,
+        "phase2_cluster_count": 3,
+        "residual_load_capacity": 0.08944109442324445,
+        "score": 0.3881971596084298,
+        "stable_crack_growth": 0.6651515151517533,
+        "total_crack_surface": 0.6143790849673222,
+        "work_to_target_extension": 0.05736282619682319
+      },
+      "source_variant_index": 18,
+      "status": "ok",
+      "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v018"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....2222............",
+        "...222222...........",
+        ".....2222..2........",
+        ".....2222..22222....",
+        ".......22..22222....",
+        "...........22222222.",
+        "...........22222222.",
+        ".............22222.."
+      ],
+      "design_id": "interior_diagonal_shear_fuse_control_refinement_v2_v008_tetris52",
+      "dof_state": {
+        "chain_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "diagonal_shear_chain",
+            "mid_chain_notch"
+          ],
+          "value": 0
+        },
+        "notch_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "mid_chain_notch"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.3765680361532166,
+      "region_allocation": [
+        {
+          "canonical_pattern": "diagonal_chain",
+          "pattern": "diagonal_chain",
+          "placed_blocks": 13,
+          "region": "diagonal_shear_chain",
+          "requested_blocks": 13
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "mid_chain_notch",
+          "requested_blocks": 0
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.36101083032490977,
+        "energy_balance_effective_75nm": 0.33377759303210364,
+        "instability_penalty": 0.10476190476142853,
+        "largest_snap_nm": 7.333333333299997,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 9.26609884243994e-10,
+        "score": 0.3765680361532166,
+        "stable_crack_growth": 0.737092731829812,
+        "total_crack_surface": 0.6034858387799568,
+        "work_to_target_extension": 0.04968751029610837
+      },
+      "source_variant_index": 8,
+      "status": "ok",
+      "variant_id": "interior_diagonal_shear_fuse_control_refinement_v2_v008"
+    }
+  ],
+  "protocol": "tetris52_paper_v2_cycle_observation_state_v1",
+  "purpose": "Cumulative within-cycle observation record. It may inform later reflections and next-cycle memory, but it does not authorize geometry redesign inside the current cycle.",
+  "role_boundary": {
+    "agent_design": "cycle_boundary_only",
+    "no_within_cycle_redesign": true,
+    "optimizer_action": "select_batches_inside_fixed_compiled_subspace",
+    "reflection_action": "record_and_interpret_evidence_only"
+  },
+  "suspect_or_harmful_features": [
+    "worst-case instability_penalty=0.1619",
+    "worst-case edge_artifact_score=0.4082"
+  ],
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  }
+}

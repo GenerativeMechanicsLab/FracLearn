@@ -1,0 +1,1342 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "agent",
+  "batch_best_scores": [
+    0.4275652234558205,
+    0.48321221514133994,
+    0.5064581841403737
+  ],
+  "batch_records": [
+    {
+      "batch_id": "b0",
+      "best_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          "..........22222222..",
+          "..........222222222.",
+          "...........22222222.",
+          "..........222222222.",
+          ".........2.22222222.",
+          ".........222222222..",
+          "...................."
+        ],
+        "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v023_tetris52",
+        "dof_state": {
+          "field_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_right_exit_field",
+              "centered_braid_band"
+            ],
+            "value": 1
+          },
+          "throat_severity": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "primary_right_exit_field"
+            ],
+            "value": 3
+          }
+        },
+        "objective_value": 0.4275652234558205,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 9,
+            "region": "primary_right_exit_field",
+            "requested_blocks": 9
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 4,
+            "region": "centered_braid_band",
+            "requested_blocks": 4
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.4219409282700422,
+          "energy_balance_effective_75nm": 0.5160487534626784,
+          "instability_penalty": 0.1666666666671429,
+          "largest_snap_nm": 11.666666666700003,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 4.4743168057737766e-10,
+          "score": 0.4275652234558205,
+          "stable_crack_growth": 0.7199453551910187,
+          "total_crack_surface": 0.5163398692810466,
+          "work_to_target_extension": 0.09829595454010885
+        },
+        "source_variant_index": 23,
+        "status": "ok",
+        "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v023"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s001_fem_b0/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          ".............22.222.",
+          ".........222222222.2",
+          ".........2.222222222",
+          ".........22222.22222",
+          ".........2.222222222",
+          ".............2222222",
+          "...................."
+        ],
+        "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v011_tetris52",
+        "dof_state": {
+          "field_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_right_exit_field",
+              "centered_braid_band"
+            ],
+            "value": 1
+          },
+          "throat_severity": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "primary_right_exit_field"
+            ],
+            "value": 3
+          }
+        },
+        "objective_value": 0.3705382534301756,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 9,
+            "region": "primary_right_exit_field",
+            "requested_blocks": 9
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 4,
+            "region": "centered_braid_band",
+            "requested_blocks": 4
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.38552787663107946,
+          "energy_balance_effective_75nm": 0.3095912465981927,
+          "instability_penalty": 0.18571428571428572,
+          "largest_snap_nm": 13.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.0706337374233574,
+          "score": 0.3705382534301756,
+          "stable_crack_growth": 0.6763736263736264,
+          "total_crack_surface": 0.6122004357298519,
+          "work_to_target_extension": 0.046343618611325285
+        },
+        "source_variant_index": 11,
+        "status": "ok",
+        "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v011"
+      }
+    },
+    {
+      "batch_id": "b1",
+      "best_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          ".........222222.22..",
+          "..........222222222.",
+          "..........222222222.",
+          "..........222222222.",
+          ".........222222222..",
+          ".........22222.222..",
+          "...................."
+        ],
+        "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v007_tetris52",
+        "dof_state": {
+          "field_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_right_exit_field",
+              "centered_braid_band"
+            ],
+            "value": 1
+          },
+          "throat_severity": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "primary_right_exit_field"
+            ],
+            "value": 3
+          }
+        },
+        "objective_value": 0.48321221514133994,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 9,
+            "region": "primary_right_exit_field",
+            "requested_blocks": 9
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 4,
+            "region": "centered_braid_band",
+            "requested_blocks": 4
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.2808988764044944,
+          "energy_balance_effective_75nm": 0.43623822103509285,
+          "instability_penalty": 0.2714285714285714,
+          "largest_snap_nm": 19.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.16091423668901284,
+          "score": 0.48321221514133994,
+          "stable_crack_growth": 0.6289915966386554,
+          "total_crack_surface": 0.7755991285403122,
+          "work_to_target_extension": 0.07989876575058694
+        },
+        "source_variant_index": 7,
+        "status": "ok",
+        "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v007"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s001_fem_b1/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          "...........2222.....",
+          ".........222222222..",
+          "........2.222222222.",
+          "........2.222222222.",
+          "........2.222222222.",
+          "........22222222..2.",
+          "...................."
+        ],
+        "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v014_tetris52",
+        "dof_state": {
+          "field_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_right_exit_field",
+              "centered_braid_band"
+            ],
+            "value": 0
+          },
+          "throat_severity": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "primary_right_exit_field"
+            ],
+            "value": 3
+          }
+        },
+        "objective_value": 0.3869775159466804,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 9,
+            "region": "primary_right_exit_field",
+            "requested_blocks": 9
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 4,
+            "region": "centered_braid_band",
+            "requested_blocks": 4
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3773584905660377,
+          "energy_balance_effective_75nm": 0.3211777646816291,
+          "instability_penalty": 0.18571428571428572,
+          "largest_snap_nm": 13.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.14033148944367005,
+          "score": 0.3869775159466804,
+          "stable_crack_growth": 0.6928571428571428,
+          "total_crack_surface": 0.5773420479302858,
+          "work_to_target_extension": 0.054282041755020875
+        },
+        "source_variant_index": 14,
+        "status": "ok",
+        "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v014"
+      }
+    },
+    {
+      "batch_id": "b2",
+      "best_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          ".........2222.22.2..",
+          "..........222222222.",
+          "..........22.222222.",
+          "..........222222222.",
+          ".........222.2222222",
+          ".........222.222222.",
+          "...................."
+        ],
+        "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v009_tetris52",
+        "dof_state": {
+          "field_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_right_exit_field",
+              "centered_braid_band"
+            ],
+            "value": 1
+          },
+          "throat_severity": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "primary_right_exit_field"
+            ],
+            "value": 2
+          }
+        },
+        "objective_value": 0.5064581841403737,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 9,
+            "region": "primary_right_exit_field",
+            "requested_blocks": 9
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 4,
+            "region": "centered_braid_band",
+            "requested_blocks": 4
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.26881720430107525,
+          "energy_balance_effective_75nm": 0.4548817302758787,
+          "instability_penalty": 0.18571428571428572,
+          "largest_snap_nm": 13.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.16202636723942035,
+          "score": 0.5064581841403737,
+          "stable_crack_growth": 0.6763736263736264,
+          "total_crack_surface": 0.8104575163398775,
+          "work_to_target_extension": 0.08504422150806114
+        },
+        "source_variant_index": 9,
+        "status": "ok",
+        "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v009"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s001_fem_b2/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          "............2222222.",
+          "..........222222222.",
+          "..........222222222.",
+          ".........2222.222222",
+          ".........2.222222222",
+          ".........22222..2..2",
+          "...................."
+        ],
+        "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v019_tetris52",
+        "dof_state": {
+          "field_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_right_exit_field",
+              "centered_braid_band"
+            ],
+            "value": 1
+          },
+          "throat_severity": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "primary_right_exit_field"
+            ],
+            "value": 3
+          }
+        },
+        "objective_value": 0.26219382717835943,
+        "region_allocation": [
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 9,
+            "region": "primary_right_exit_field",
+            "requested_blocks": 9
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 4,
+            "region": "centered_braid_band",
+            "requested_blocks": 4
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 1.0,
+          "energy_balance_effective_75nm": 0.3162526728238519,
+          "instability_penalty": 0.17142857142857143,
+          "largest_snap_nm": 12.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.13179069709088873,
+          "score": 0.26219382717835943,
+          "stable_crack_growth": 0.7037593984962406,
+          "total_crack_surface": 0.5969498910675425,
+          "work_to_target_extension": 0.04987446400651689
+        },
+        "source_variant_index": 19,
+        "status": "ok",
+        "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v019"
+      }
+    }
+  ],
+  "can_feed_agent": true,
+  "confirmed_useful_features": [
+    "champion keeps phase2_cluster_count=1",
+    "champion edge_artifact_score=0.2688",
+    "champion DOF field_recentering:x_shift=1",
+    "champion DOF throat_severity:corridor_width=2"
+  ],
+  "current_cycle_champion": {
+    "batch_id": "b2",
+    "design_ascii_preview": [
+      "....................",
+      "....................",
+      ".........2222.22.2..",
+      "..........222222222.",
+      "..........22.222222.",
+      "..........222222222.",
+      ".........222.2222222",
+      ".........222.222222.",
+      "...................."
+    ],
+    "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v009_tetris52",
+    "dof_state": {
+      "field_recentering": {
+        "parameter": "x_shift",
+        "region_names": [
+          "primary_right_exit_field",
+          "centered_braid_band"
+        ],
+        "value": 1
+      },
+      "throat_severity": {
+        "parameter": "corridor_width",
+        "region_names": [
+          "primary_right_exit_field"
+        ],
+        "value": 2
+      }
+    },
+    "objective_value": 0.5064581841403737,
+    "region_allocation": [
+      {
+        "canonical_pattern": "compact_cluster",
+        "pattern": "compact_cluster",
+        "placed_blocks": 9,
+        "region": "primary_right_exit_field",
+        "requested_blocks": 9
+      },
+      {
+        "canonical_pattern": "horizontal_stagger",
+        "pattern": "horizontal_stagger",
+        "placed_blocks": 4,
+        "region": "centered_braid_band",
+        "requested_blocks": 4
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.26881720430107525,
+      "energy_balance_effective_75nm": 0.4548817302758787,
+      "instability_penalty": 0.18571428571428572,
+      "largest_snap_nm": 13.0,
+      "phase2_cluster_count": 1,
+      "residual_load_capacity": 0.16202636723942035,
+      "score": 0.5064581841403737,
+      "stable_crack_growth": 0.6763736263736264,
+      "total_crack_surface": 0.8104575163398775,
+      "work_to_target_extension": 0.08504422150806114
+    },
+    "source_variant_index": 9,
+    "status": "ok",
+    "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v009"
+  },
+  "current_cycle_worst_case": {
+    "batch_id": "b2",
+    "design_ascii_preview": [
+      "....................",
+      "....................",
+      "............2222222.",
+      "..........222222222.",
+      "..........222222222.",
+      ".........2222.222222",
+      ".........2.222222222",
+      ".........22222..2..2",
+      "...................."
+    ],
+    "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v019_tetris52",
+    "dof_state": {
+      "field_recentering": {
+        "parameter": "x_shift",
+        "region_names": [
+          "primary_right_exit_field",
+          "centered_braid_band"
+        ],
+        "value": 1
+      },
+      "throat_severity": {
+        "parameter": "corridor_width",
+        "region_names": [
+          "primary_right_exit_field"
+        ],
+        "value": 3
+      }
+    },
+    "objective_value": 0.26219382717835943,
+    "region_allocation": [
+      {
+        "canonical_pattern": "compact_cluster",
+        "pattern": "compact_cluster",
+        "placed_blocks": 9,
+        "region": "primary_right_exit_field",
+        "requested_blocks": 9
+      },
+      {
+        "canonical_pattern": "horizontal_stagger",
+        "pattern": "horizontal_stagger",
+        "placed_blocks": 4,
+        "region": "centered_braid_band",
+        "requested_blocks": 4
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 1.0,
+      "energy_balance_effective_75nm": 0.3162526728238519,
+      "instability_penalty": 0.17142857142857143,
+      "largest_snap_nm": 12.0,
+      "phase2_cluster_count": 1,
+      "residual_load_capacity": 0.13179069709088873,
+      "score": 0.26219382717835943,
+      "stable_crack_growth": 0.7037593984962406,
+      "total_crack_surface": 0.5969498910675425,
+      "work_to_target_extension": 0.04987446400651689
+    },
+    "source_variant_index": 19,
+    "status": "ok",
+    "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v019"
+  },
+  "evaluated_representatives": [
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".........2222.22.2..",
+        "..........222222222.",
+        "..........22.222222.",
+        "..........222222222.",
+        ".........222.2222222",
+        ".........222.222222.",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v009_tetris52",
+      "dof_state": {
+        "field_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_right_exit_field",
+            "centered_braid_band"
+          ],
+          "value": 1
+        },
+        "throat_severity": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.5064581841403737,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 9,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 4,
+          "region": "centered_braid_band",
+          "requested_blocks": 4
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.26881720430107525,
+        "energy_balance_effective_75nm": 0.4548817302758787,
+        "instability_penalty": 0.18571428571428572,
+        "largest_snap_nm": 13.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.16202636723942035,
+        "score": 0.5064581841403737,
+        "stable_crack_growth": 0.6763736263736264,
+        "total_crack_surface": 0.8104575163398775,
+        "work_to_target_extension": 0.08504422150806114
+      },
+      "source_variant_index": 9,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v009"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".........222222.22..",
+        "..........222222222.",
+        "..........222222222.",
+        "..........222222222.",
+        ".........222222222..",
+        ".........22222.222..",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v007_tetris52",
+      "dof_state": {
+        "field_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_right_exit_field",
+            "centered_braid_band"
+          ],
+          "value": 1
+        },
+        "throat_severity": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.48321221514133994,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 9,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 4,
+          "region": "centered_braid_band",
+          "requested_blocks": 4
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2808988764044944,
+        "energy_balance_effective_75nm": 0.43623822103509285,
+        "instability_penalty": 0.2714285714285714,
+        "largest_snap_nm": 19.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.16091423668901284,
+        "score": 0.48321221514133994,
+        "stable_crack_growth": 0.6289915966386554,
+        "total_crack_surface": 0.7755991285403122,
+        "work_to_target_extension": 0.07989876575058694
+      },
+      "source_variant_index": 7,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v007"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "........222222.22...",
+        ".........222222222..",
+        ".........222222222..",
+        ".........222222222..",
+        "........2222222.2...",
+        ".........222222222..",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v004_tetris52",
+      "dof_state": {
+        "field_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_right_exit_field",
+            "centered_braid_band"
+          ],
+          "value": 0
+        },
+        "throat_severity": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.48182081502424756,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 9,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 4,
+          "region": "centered_braid_band",
+          "requested_blocks": 4
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2724795640326975,
+        "energy_balance_effective_75nm": 0.44181158237199164,
+        "instability_penalty": 0.24285714285714285,
+        "largest_snap_nm": 17.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.08533702970973468,
+        "score": 0.48182081502424756,
+        "stable_crack_growth": 0.652156334231806,
+        "total_crack_surface": 0.799564270152513,
+        "work_to_target_extension": 0.07842295352211526
+      },
+      "source_variant_index": 4,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v004"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".........222222.2222",
+        ".........22222222.2.",
+        "..........222222222.",
+        "..........222222222.",
+        "..........222222222.",
+        "............222222..",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v015_tetris52",
+      "dof_state": {
+        "field_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_right_exit_field",
+            "centered_braid_band"
+          ],
+          "value": 1
+        },
+        "throat_severity": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.4533533398345585,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 9,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 4,
+          "region": "centered_braid_band",
+          "requested_blocks": 4
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.33557046979865773,
+        "energy_balance_effective_75nm": 0.35753673021831844,
+        "instability_penalty": 0.08095238095285719,
+        "largest_snap_nm": 5.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.2880055260033136,
+        "score": 0.4533533398345585,
+        "stable_crack_growth": 0.6668408826943031,
+        "total_crack_surface": 0.6492374727668836,
+        "work_to_target_extension": 0.06316177142886836
+      },
+      "source_variant_index": 15,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v015"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "..........22222222..",
+        "..........222222222.",
+        "...........22222222.",
+        "..........222222222.",
+        ".........2.22222222.",
+        ".........222222222..",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v023_tetris52",
+      "dof_state": {
+        "field_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_right_exit_field",
+            "centered_braid_band"
+          ],
+          "value": 1
+        },
+        "throat_severity": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.4275652234558205,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 9,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 4,
+          "region": "centered_braid_band",
+          "requested_blocks": 4
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.4219409282700422,
+        "energy_balance_effective_75nm": 0.5160487534626784,
+        "instability_penalty": 0.1666666666671429,
+        "largest_snap_nm": 11.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 4.4743168057737766e-10,
+        "score": 0.4275652234558205,
+        "stable_crack_growth": 0.7199453551910187,
+        "total_crack_surface": 0.5163398692810466,
+        "work_to_target_extension": 0.09829595454010885
+      },
+      "source_variant_index": 23,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v023"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "........222222222...",
+        "........222222222...",
+        "........222222222.2.",
+        ".........222.222222.",
+        ".........222222222..",
+        "........22222..2....",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v012_tetris52",
+      "dof_state": {
+        "field_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_right_exit_field",
+            "centered_braid_band"
+          ],
+          "value": 0
+        },
+        "throat_severity": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.4245797016559595,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 9,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 4,
+          "region": "centered_braid_band",
+          "requested_blocks": 4
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.33333333333333337,
+        "energy_balance_effective_75nm": 0.3796160808835033,
+        "instability_penalty": 0.1,
+        "largest_snap_nm": 7.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 7.500912660638814e-10,
+        "score": 0.4245797016559595,
+        "stable_crack_growth": 0.7394736842105263,
+        "total_crack_surface": 0.6535947712418311,
+        "work_to_target_extension": 0.05779274363538749
+      },
+      "source_variant_index": 12,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v012"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".........222222222..",
+        ".........222222222..",
+        ".........222222222..",
+        ".........222222222..",
+        ".........222222222..",
+        "............2222222.",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v022_tetris52",
+      "dof_state": {
+        "field_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_right_exit_field",
+            "centered_braid_band"
+          ],
+          "value": 0
+        },
+        "throat_severity": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.41826062956811444,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 9,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 4,
+          "region": "centered_braid_band",
+          "requested_blocks": 4
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3825136612021858,
+        "energy_balance_effective_75nm": 0.37613581694634135,
+        "instability_penalty": 0.2571428571428571,
+        "largest_snap_nm": 18.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.12824612946054856,
+        "score": 0.41826062956811444,
+        "stable_crack_growth": 0.6532467532467532,
+        "total_crack_surface": 0.6644880174291938,
+        "work_to_target_extension": 0.061388605602137325
+      },
+      "source_variant_index": 22,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v022"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "...........2222..22.",
+        "........2.222222222.",
+        "........2.222222222.",
+        "........2.222222222.",
+        "........22222222.22.",
+        "............222222..",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v010_tetris52",
+      "dof_state": {
+        "field_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_right_exit_field",
+            "centered_braid_band"
+          ],
+          "value": 0
+        },
+        "throat_severity": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.41124114242369225,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 9,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 4,
+          "region": "centered_braid_band",
+          "requested_blocks": 4
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.35635964912280704,
+        "energy_balance_effective_75nm": 0.3579068847778408,
+        "instability_penalty": 0.17142857142857143,
+        "largest_snap_nm": 12.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.13807230189612563,
+        "score": 0.41124114242369225,
+        "stable_crack_growth": 0.6961038961038961,
+        "total_crack_surface": 0.662309368191725,
+        "work_to_target_extension": 0.05779180270146988
+      },
+      "source_variant_index": 10,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v010"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "...........22222222.",
+        ".........2.222222222",
+        ".........2.222222222",
+        ".........2222.222222",
+        ".........222222222..",
+        "...........22222....",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v005_tetris52",
+      "dof_state": {
+        "field_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_right_exit_field",
+            "centered_braid_band"
+          ],
+          "value": 1
+        },
+        "throat_severity": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.4060085141094348,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 9,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 4,
+          "region": "centered_braid_band",
+          "requested_blocks": 4
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3953771289537713,
+        "energy_balance_effective_75nm": 0.32322705381032746,
+        "instability_penalty": 0.09523809523857148,
+        "largest_snap_nm": 6.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.21795572894189347,
+        "score": 0.4060085141094348,
+        "stable_crack_growth": 0.7418546365912406,
+        "total_crack_surface": 0.5969498910675423,
+        "work_to_target_extension": 0.05359223599369989
+      },
+      "source_variant_index": 5,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v005"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "...........2222.....",
+        ".........222222222..",
+        "........2.222222222.",
+        "........2.222222222.",
+        "........2.222222222.",
+        "........22222222..2.",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v014_tetris52",
+      "dof_state": {
+        "field_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_right_exit_field",
+            "centered_braid_band"
+          ],
+          "value": 0
+        },
+        "throat_severity": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.3869775159466804,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 9,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 4,
+          "region": "centered_braid_band",
+          "requested_blocks": 4
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3773584905660377,
+        "energy_balance_effective_75nm": 0.3211777646816291,
+        "instability_penalty": 0.18571428571428572,
+        "largest_snap_nm": 13.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.14033148944367005,
+        "score": 0.3869775159466804,
+        "stable_crack_growth": 0.6928571428571428,
+        "total_crack_surface": 0.5773420479302858,
+        "work_to_target_extension": 0.054282041755020875
+      },
+      "source_variant_index": 14,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v014"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".............222222.",
+        ".........222222222..",
+        ".........222.2222222",
+        ".........22222.22222",
+        ".........22222222.22",
+        "..........2.222222..",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v003_tetris52",
+      "dof_state": {
+        "field_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_right_exit_field",
+            "centered_braid_band"
+          ],
+          "value": 1
+        },
+        "throat_severity": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 3
+        }
+      },
+      "objective_value": 0.38285442189442626,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 9,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 4,
+          "region": "centered_braid_band",
+          "requested_blocks": 4
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3997539975399754,
+        "energy_balance_effective_75nm": 0.33237839289961696,
+        "instability_penalty": 0.17142857142857143,
+        "largest_snap_nm": 12.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.12794547099453085,
+        "score": 0.38285442189442626,
+        "stable_crack_growth": 0.7037593984962406,
+        "total_crack_surface": 0.5904139433551233,
+        "work_to_target_extension": 0.051903076399615604
+      },
+      "source_variant_index": 3,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v003"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "..........2...2222..",
+        "..........222222222.",
+        "..........222222222.",
+        "..........222222222.",
+        ".........22222222.22",
+        ".........22222222.22",
+        "...................."
+      ],
+      "design_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v021_tetris52",
+      "dof_state": {
+        "field_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_right_exit_field",
+            "centered_braid_band"
+          ],
+          "value": 1
+        },
+        "throat_severity": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "primary_right_exit_field"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.3801950336379425,
+      "region_allocation": [
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 9,
+          "region": "primary_right_exit_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 4,
+          "region": "centered_braid_band",
+          "requested_blocks": 4
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3649635036496351,
+        "energy_balance_effective_75nm": 0.34538291080096656,
+        "instability_penalty": 0.14285714285714285,
+        "largest_snap_nm": 10.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 9.792285574008768e-11,
+        "score": 0.3801950336379425,
+        "stable_crack_growth": 0.7180451127819549,
+        "total_crack_surface": 0.5969498910675414,
+        "work_to_target_extension": 0.051496876104572785
+      },
+      "source_variant_index": 21,
+      "status": "ok",
+      "variant_id": "phase2_right_exit_throat_with_centered_braid_band_local_overlap_refinement_v021"
+    }
+  ],
+  "protocol": "tetris52_paper_v2_cycle_observation_state_v1",
+  "purpose": "Cumulative within-cycle observation record. It may inform later reflections and next-cycle memory, but it does not authorize geometry redesign inside the current cycle.",
+  "role_boundary": {
+    "agent_design": "cycle_boundary_only",
+    "no_within_cycle_redesign": true,
+    "optimizer_action": "select_batches_inside_fixed_compiled_subspace",
+    "reflection_action": "record_and_interpret_evidence_only"
+  },
+  "suspect_or_harmful_features": [
+    "worst-case instability_penalty=0.1714",
+    "worst-case edge_artifact_score=1"
+  ],
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  }
+}

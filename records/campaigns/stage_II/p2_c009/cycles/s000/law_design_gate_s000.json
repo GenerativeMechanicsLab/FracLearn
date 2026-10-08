@@ -1,0 +1,51 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c009",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-13T04:14:44.702431+00:00",
+  "cycle_id": "s000",
+  "protocol": "tetris52_paper_v2_phase2_law_design_gate_v1",
+  "reasons": [],
+  "required_tests": [
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "Main crack stays on a useful corridor, accumulates interaction length through the throat, and produces higher full score than the controls without a hard invalid event.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": false,
+      "purpose": "Interiorized overlap variant outperforms its shifted comparator with better balance of score, target_progress, and fracture-path admissibility.",
+      "test_role": "diagnostic_control"
+    },
+    {
+      "design_role": "validity",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "minimum_required": true,
+      "purpose": "Observed secondary fracture, if present, comes with preserved forward progress and equal or improved score over the symmetry ablation.",
+      "test_role": "ablation"
+    }
+  ],
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only if FEM shows a hard protected/support/boundary-region fracture or explicit rule violation.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "neutral_secondary_fracture",
+    "productive_if": "If daughter/off-path activity co-occurs with projected_fracture_progress near 1, materially improved objective_value, and target_progress that is maintained or improved relative to the benchmark mixed-fracture operators, with crack-path evidence showing useful redistribution rather than early bypass."
+  },
+  "status": "pass",
+  "warnings": []
+}

@@ -1,0 +1,1181 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "agent",
+  "batch_best_scores": [
+    0.528904671485605,
+    0.5259864647940204,
+    0.5370032581041457
+  ],
+  "batch_records": [
+    {
+      "batch_id": "b0",
+      "best_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....22.....2........",
+          "....22..2.22222.....",
+          "...222.22.22222.....",
+          "...22.2.2222222.....",
+          "...2222.2222222.....",
+          "....22222.2..22.....",
+          "......22............",
+          "....................",
+          "...................."
+        ],
+        "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v000_tetris52",
+        "dof_state": {
+          "process_zone_x_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": -1
+          },
+          "process_zone_y_shift": {
+            "parameter": "y_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": -1
+          }
+        },
+        "objective_value": 0.528904671485605,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 13,
+            "region": "central_process_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.45871559633027525,
+          "energy_balance_effective_75nm": 0.46388044899244774,
+          "instability_penalty": 0.12380952381000004,
+          "largest_snap_nm": 8.666666666700003,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.5409060846419886,
+          "score": 0.528904671485605,
+          "stable_crack_growth": 0.6137709137706756,
+          "total_crack_surface": 0.8387799564270174,
+          "work_to_target_extension": 0.09793524193768526
+        },
+        "source_variant_index": 0,
+        "status": "ok",
+        "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v000"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c000_s001_fem_b0/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          ".....22.............",
+          ".....22..2.222.2....",
+          ".....22.22.22222....",
+          "....2222.2222222....",
+          "....2.222222222.....",
+          "....222.2.22.222....",
+          ".....22.......22....",
+          "....................",
+          "...................."
+        ],
+        "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v013_tetris52",
+        "dof_state": {
+          "process_zone_x_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": 0
+          },
+          "process_zone_y_shift": {
+            "parameter": "y_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": -1
+          }
+        },
+        "objective_value": 0.41273912201966745,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 13,
+            "region": "central_process_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3460207612456747,
+          "energy_balance_effective_75nm": 0.36106543101856314,
+          "instability_penalty": 0.21904761904714293,
+          "largest_snap_nm": 15.333333333300004,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.12374700611093363,
+          "score": 0.41273912201966745,
+          "stable_crack_growth": 0.6682539682542064,
+          "total_crack_surface": 0.6296296296296318,
+          "work_to_target_extension": 0.06224755316081019
+        },
+        "source_variant_index": 13,
+        "status": "ok",
+        "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v013"
+      }
+    },
+    {
+      "batch_id": "b1",
+      "best_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....2...2...2.......",
+          "...222.222222.......",
+          "...222.222222.2.....",
+          "...2222.2222222.....",
+          "...222222222.22.....",
+          "....2222.22..22.....",
+          "....................",
+          "....................",
+          "...................."
+        ],
+        "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v018_tetris52",
+        "dof_state": {
+          "process_zone_x_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": -1
+          },
+          "process_zone_y_shift": {
+            "parameter": "y_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": -1
+          }
+        },
+        "objective_value": 0.5259864647940204,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 13,
+            "region": "central_process_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.33112582781456956,
+          "energy_balance_effective_75nm": 0.4456244690862029,
+          "instability_penalty": 0.18571428571428572,
+          "largest_snap_nm": 13.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.630612581529264,
+          "score": 0.5259864647940204,
+          "stable_crack_growth": 0.6807277628032344,
+          "total_crack_surface": 0.6579520697167801,
+          "work_to_target_extension": 0.09725213438509177
+        },
+        "source_variant_index": 18,
+        "status": "ok",
+        "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v018"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c000_s001_fem_b1/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "...........22.......",
+          "...22..22222222.....",
+          "...222.22222222.....",
+          "...222222.22222.....",
+          "...2.222222.222.....",
+          ".....22..22..22.....",
+          ".........22.........",
+          "....................",
+          "...................."
+        ],
+        "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v006_tetris52",
+        "dof_state": {
+          "process_zone_x_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": -1
+          },
+          "process_zone_y_shift": {
+            "parameter": "y_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": -1
+          }
+        },
+        "objective_value": 0.4080861705044474,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 13,
+            "region": "central_process_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.33112582781456956,
+          "energy_balance_effective_75nm": 0.3494209943805045,
+          "instability_penalty": 0.20476190476142853,
+          "largest_snap_nm": 14.333333333299997,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.0920081826822793,
+          "score": 0.4080861705044474,
+          "stable_crack_growth": 0.6833333333335714,
+          "total_crack_surface": 0.6579520697167779,
+          "work_to_target_extension": 0.05937949652757004
+        },
+        "source_variant_index": 6,
+        "status": "ok",
+        "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v006"
+      }
+    },
+    {
+      "batch_id": "b2",
+      "best_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          ".......222..........",
+          "....22..22..2222....",
+          "....222.22222222....",
+          "....222.22.22222....",
+          "....22.222222222....",
+          "....22.2..22.222....",
+          "...........2........",
+          "...................."
+        ],
+        "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v003_tetris52",
+        "dof_state": {
+          "process_zone_x_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": 0
+          },
+          "process_zone_y_shift": {
+            "parameter": "y_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.5370032581041457,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 13,
+            "region": "central_process_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3067484662576687,
+          "energy_balance_effective_75nm": 0.48056457086399507,
+          "instability_penalty": 0.15238095238142862,
+          "largest_snap_nm": 10.666666666700003,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.5138725374871026,
+          "score": 0.5370032581041457,
+          "stable_crack_growth": 0.688515406162227,
+          "total_crack_surface": 0.7102396514161237,
+          "work_to_target_extension": 0.10339371179319606
+        },
+        "source_variant_index": 3,
+        "status": "ok",
+        "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v003"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c000_s001_fem_b2/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          ".........2.2........",
+          "...222..222222......",
+          "...2.2.22222222.....",
+          "...222222222.22.....",
+          "...22.222222222.....",
+          "....2.2..22.22......",
+          "....2.......22......",
+          "....................",
+          "...................."
+        ],
+        "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v012_tetris52",
+        "dof_state": {
+          "process_zone_x_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": -1
+          },
+          "process_zone_y_shift": {
+            "parameter": "y_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": -1
+          }
+        },
+        "objective_value": 0.37302042640459204,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 13,
+            "region": "central_process_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.4016064257028113,
+          "energy_balance_effective_75nm": 0.33585078240082844,
+          "instability_penalty": 0.08571428571428572,
+          "largest_snap_nm": 6.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 5.355692230176385e-10,
+          "score": 0.37302042640459204,
+          "stable_crack_growth": 0.7502463054187192,
+          "total_crack_surface": 0.5424836601307204,
+          "work_to_target_extension": 0.05366302082131204
+        },
+        "source_variant_index": 12,
+        "status": "ok",
+        "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v012"
+      }
+    }
+  ],
+  "can_feed_agent": true,
+  "confirmed_useful_features": [
+    "champion edge_artifact_score=0.3067",
+    "champion DOF process_zone_x_shift:x_shift=0",
+    "champion DOF process_zone_y_shift:y_shift=0"
+  ],
+  "current_cycle_champion": {
+    "batch_id": "b2",
+    "design_ascii_preview": [
+      "....................",
+      ".......222..........",
+      "....22..22..2222....",
+      "....222.22222222....",
+      "....222.22.22222....",
+      "....22.222222222....",
+      "....22.2..22.222....",
+      "...........2........",
+      "...................."
+    ],
+    "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v003_tetris52",
+    "dof_state": {
+      "process_zone_x_shift": {
+        "parameter": "x_shift",
+        "region_names": [
+          "central_process_zone"
+        ],
+        "value": 0
+      },
+      "process_zone_y_shift": {
+        "parameter": "y_shift",
+        "region_names": [
+          "central_process_zone"
+        ],
+        "value": 0
+      }
+    },
+    "objective_value": 0.5370032581041457,
+    "region_allocation": [
+      {
+        "canonical_pattern": "vertical_stagger",
+        "pattern": "vertical_stagger",
+        "placed_blocks": 13,
+        "region": "central_process_zone",
+        "requested_blocks": 13
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.3067484662576687,
+      "energy_balance_effective_75nm": 0.48056457086399507,
+      "instability_penalty": 0.15238095238142862,
+      "largest_snap_nm": 10.666666666700003,
+      "phase2_cluster_count": 2,
+      "residual_load_capacity": 0.5138725374871026,
+      "score": 0.5370032581041457,
+      "stable_crack_growth": 0.688515406162227,
+      "total_crack_surface": 0.7102396514161237,
+      "work_to_target_extension": 0.10339371179319606
+    },
+    "source_variant_index": 3,
+    "status": "ok",
+    "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v003"
+  },
+  "current_cycle_worst_case": {
+    "batch_id": "b2",
+    "design_ascii_preview": [
+      ".........2.2........",
+      "...222..222222......",
+      "...2.2.22222222.....",
+      "...222222222.22.....",
+      "...22.222222222.....",
+      "....2.2..22.22......",
+      "....2.......22......",
+      "....................",
+      "...................."
+    ],
+    "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v012_tetris52",
+    "dof_state": {
+      "process_zone_x_shift": {
+        "parameter": "x_shift",
+        "region_names": [
+          "central_process_zone"
+        ],
+        "value": -1
+      },
+      "process_zone_y_shift": {
+        "parameter": "y_shift",
+        "region_names": [
+          "central_process_zone"
+        ],
+        "value": -1
+      }
+    },
+    "objective_value": 0.37302042640459204,
+    "region_allocation": [
+      {
+        "canonical_pattern": "vertical_stagger",
+        "pattern": "vertical_stagger",
+        "placed_blocks": 13,
+        "region": "central_process_zone",
+        "requested_blocks": 13
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.4016064257028113,
+      "energy_balance_effective_75nm": 0.33585078240082844,
+      "instability_penalty": 0.08571428571428572,
+      "largest_snap_nm": 6.0,
+      "phase2_cluster_count": 1,
+      "residual_load_capacity": 5.355692230176385e-10,
+      "score": 0.37302042640459204,
+      "stable_crack_growth": 0.7502463054187192,
+      "total_crack_surface": 0.5424836601307204,
+      "work_to_target_extension": 0.05366302082131204
+    },
+    "source_variant_index": 12,
+    "status": "ok",
+    "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v012"
+  },
+  "evaluated_representatives": [
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        ".......222..........",
+        "....22..22..2222....",
+        "....222.22222222....",
+        "....222.22.22222....",
+        "....22.222222222....",
+        "....22.2..22.222....",
+        "...........2........",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v003_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 0
+        },
+        "process_zone_y_shift": {
+          "parameter": "y_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5370032581041457,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3067484662576687,
+        "energy_balance_effective_75nm": 0.48056457086399507,
+        "instability_penalty": 0.15238095238142862,
+        "largest_snap_nm": 10.666666666700003,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.5138725374871026,
+        "score": 0.5370032581041457,
+        "stable_crack_growth": 0.688515406162227,
+        "total_crack_surface": 0.7102396514161237,
+        "work_to_target_extension": 0.10339371179319606
+      },
+      "source_variant_index": 3,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v003"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....22.....2........",
+        "....22..2.22222.....",
+        "...222.22.22222.....",
+        "...22.2.2222222.....",
+        "...2222.2222222.....",
+        "....22222.2..22.....",
+        "......22............",
+        "....................",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v000_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": -1
+        },
+        "process_zone_y_shift": {
+          "parameter": "y_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.528904671485605,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.45871559633027525,
+        "energy_balance_effective_75nm": 0.46388044899244774,
+        "instability_penalty": 0.12380952381000004,
+        "largest_snap_nm": 8.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.5409060846419886,
+        "score": 0.528904671485605,
+        "stable_crack_growth": 0.6137709137706756,
+        "total_crack_surface": 0.8387799564270174,
+        "work_to_target_extension": 0.09793524193768526
+      },
+      "source_variant_index": 0,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v000"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....2...2...2.......",
+        "...222.222222.......",
+        "...222.222222.2.....",
+        "...2222.2222222.....",
+        "...222222222.22.....",
+        "....2222.22..22.....",
+        "....................",
+        "....................",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v018_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": -1
+        },
+        "process_zone_y_shift": {
+          "parameter": "y_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.5259864647940204,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.33112582781456956,
+        "energy_balance_effective_75nm": 0.4456244690862029,
+        "instability_penalty": 0.18571428571428572,
+        "largest_snap_nm": 13.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.630612581529264,
+        "score": 0.5259864647940204,
+        "stable_crack_growth": 0.6807277628032344,
+        "total_crack_surface": 0.6579520697167801,
+        "work_to_target_extension": 0.09725213438509177
+      },
+      "source_variant_index": 18,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v018"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        ".......2...22.......",
+        "...2.2.22..22.2.....",
+        "...222222.22222.....",
+        "...222222222.22.....",
+        ".....2222222.22.....",
+        ".....2222.2.222.....",
+        ".....2......22......",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v008_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": -1
+        },
+        "process_zone_y_shift": {
+          "parameter": "y_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5148315424894668,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.26737967914438504,
+        "energy_balance_effective_75nm": 0.5636211260863857,
+        "instability_penalty": 0.19523809523857147,
+        "largest_snap_nm": 13.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.059911022167734945,
+        "score": 0.5148315424894668,
+        "stable_crack_growth": 0.6574829931970407,
+        "total_crack_surface": 0.814814814814818,
+        "work_to_target_extension": 0.11438636758146933
+      },
+      "source_variant_index": 8,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v008"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".......2...2........",
+        "...22.222.222.......",
+        "...222222.222.2.....",
+        "...222222222.22.....",
+        "...22222222.222.....",
+        "...22222.22.2.2.....",
+        "......2............."
+      ],
+      "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v016_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": -1
+        },
+        "process_zone_y_shift": {
+          "parameter": "y_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.5109003823282834,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2976190476190476,
+        "energy_balance_effective_75nm": 0.42448786049753034,
+        "instability_penalty": 0.1857142857142858,
+        "largest_snap_nm": 13.000000000000007,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.4599182776399105,
+        "score": 0.5109003823282834,
+        "stable_crack_growth": 0.6889610389610389,
+        "total_crack_surface": 0.7320261437908533,
+        "work_to_target_extension": 0.08516185091658397
+      },
+      "source_variant_index": 16,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v016"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....222..2222222....",
+        "....222.22222222....",
+        "....2.22222222.2....",
+        "....222222222.22....",
+        "....22222.22..2.....",
+        ".......2...2........",
+        "....................",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v019_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 0
+        },
+        "process_zone_y_shift": {
+          "parameter": "y_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.5028766025561018,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.36231884057971014,
+        "energy_balance_effective_75nm": 0.4751187452974868,
+        "instability_penalty": 0.17142857142857143,
+        "largest_snap_nm": 12.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.5199088615671893,
+        "score": 0.5028766025561018,
+        "stable_crack_growth": 0.6789915966386555,
+        "total_crack_surface": 0.601307189542487,
+        "work_to_target_extension": 0.10225379203318365
+      },
+      "source_variant_index": 19,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v019"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "..........222.2.....",
+        "...22...22222.2.....",
+        "...222.22222222.....",
+        "...222222.22222.....",
+        "...2222.2222222.....",
+        "....222..22.22......",
+        "....................",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v002_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": -1
+        },
+        "process_zone_y_shift": {
+          "parameter": "y_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.4719621150786839,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.30581039755351686,
+        "energy_balance_effective_75nm": 0.46041575664102496,
+        "instability_penalty": 0.2619047619042858,
+        "largest_snap_nm": 18.333333333300004,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.24095042097739353,
+        "score": 0.4719621150786839,
+        "stable_crack_growth": 0.6190476190478571,
+        "total_crack_surface": 0.7124183006535957,
+        "work_to_target_extension": 0.08994934677563252
+      },
+      "source_variant_index": 2,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v002"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "............22......",
+        "....2.2..2.22222....",
+        "....222.22.22222....",
+        "....222222.22222....",
+        "....22222222.222....",
+        "....22222.22.22.....",
+        ".......2............"
+      ],
+      "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v017_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 0
+        },
+        "process_zone_y_shift": {
+          "parameter": "y_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.4527674468195629,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3021148036253777,
+        "energy_balance_effective_75nm": 0.41889146515641473,
+        "instability_penalty": 0.17142857142857143,
+        "largest_snap_nm": 12.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.12373032491595203,
+        "score": 0.4527674468195629,
+        "stable_crack_growth": 0.6693877551020408,
+        "total_crack_surface": 0.7211328976034882,
+        "work_to_target_extension": 0.07390688997101733
+      },
+      "source_variant_index": 17,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v017"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "..........222.......",
+        "...2.2.22.22..2.....",
+        "...222222222.22.....",
+        "...22222222.222.....",
+        "...22.222222222.....",
+        "...22.2.2.2.222.....",
+        "..........2........."
+      ],
+      "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v010_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": -1
+        },
+        "process_zone_y_shift": {
+          "parameter": "y_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.43455781078333605,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.33003300330033003,
+        "energy_balance_effective_75nm": 0.4222690519790549,
+        "instability_penalty": 0.25714285714285723,
+        "largest_snap_nm": 18.000000000000007,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.14184647333969153,
+        "score": 0.43455781078333605,
+        "stable_crack_growth": 0.6406593406593406,
+        "total_crack_surface": 0.6601307189542515,
+        "work_to_target_extension": 0.07662719350440435
+      },
+      "source_variant_index": 10,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v010"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".....22.....2.......",
+        "....222..2.222.2....",
+        "....222.22.22222....",
+        "....2222.222.222....",
+        "....2.222222222.....",
+        "....222.22.2.222....",
+        "..............22...."
+      ],
+      "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v011_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 0
+        },
+        "process_zone_y_shift": {
+          "parameter": "y_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.43316265975149837,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3508771929824561,
+        "energy_balance_effective_75nm": 0.42073671476513413,
+        "instability_penalty": 0.18095238095285718,
+        "largest_snap_nm": 12.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.15908184447102164,
+        "score": 0.43316265975149837,
+        "stable_crack_growth": 0.6831087151839488,
+        "total_crack_surface": 0.6209150326797387,
+        "work_to_target_extension": 0.07696710840355346
+      },
+      "source_variant_index": 11,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v011"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        ".....22.............",
+        ".....22..2.222.2....",
+        ".....22.22.22222....",
+        "....2222.2222222....",
+        "....2.222222222.....",
+        "....222.2.22.222....",
+        ".....22.......22....",
+        "....................",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v013_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 0
+        },
+        "process_zone_y_shift": {
+          "parameter": "y_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.41273912201966745,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3460207612456747,
+        "energy_balance_effective_75nm": 0.36106543101856314,
+        "instability_penalty": 0.21904761904714293,
+        "largest_snap_nm": 15.333333333300004,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.12374700611093363,
+        "score": 0.41273912201966745,
+        "stable_crack_growth": 0.6682539682542064,
+        "total_crack_surface": 0.6296296296296318,
+        "work_to_target_extension": 0.06224755316081019
+      },
+      "source_variant_index": 13,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v013"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "...........22.......",
+        "...22..22222222.....",
+        "...222.22222222.....",
+        "...222222.22222.....",
+        "...2.222222.222.....",
+        ".....22..22..22.....",
+        ".........22.........",
+        "....................",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v002_local_left_bias_v006_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": -1
+        },
+        "process_zone_y_shift": {
+          "parameter": "y_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.4080861705044474,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.33112582781456956,
+        "energy_balance_effective_75nm": 0.3494209943805045,
+        "instability_penalty": 0.20476190476142853,
+        "largest_snap_nm": 14.333333333299997,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.0920081826822793,
+        "score": 0.4080861705044474,
+        "stable_crack_growth": 0.6833333333335714,
+        "total_crack_surface": 0.6579520697167779,
+        "work_to_target_extension": 0.05937949652757004
+      },
+      "source_variant_index": 6,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v002_local_left_bias_v006"
+    }
+  ],
+  "protocol": "tetris52_paper_v2_cycle_observation_state_v1",
+  "purpose": "Cumulative within-cycle observation record. It may inform later reflections and next-cycle memory, but it does not authorize geometry redesign inside the current cycle.",
+  "role_boundary": {
+    "agent_design": "cycle_boundary_only",
+    "no_within_cycle_redesign": true,
+    "optimizer_action": "select_batches_inside_fixed_compiled_subspace",
+    "reflection_action": "record_and_interpret_evidence_only"
+  },
+  "suspect_or_harmful_features": [
+    "worst-case instability_penalty=0.08571",
+    "worst-case edge_artifact_score=0.4016"
+  ],
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  }
+}

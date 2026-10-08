@@ -1,0 +1,49 @@
+{
+  "agent_instruction": "Use Phase-2 preferred terms in active design reasoning. Do not instruct the backend to replay a champion unless exact_replay is explicitly requested with exact source paths. Treat off-path/daughter/branched fracture as valid fracture-pattern evidence unless a hard boundary/support/rule event is shown.",
+  "allowed_contexts_for_restricted_terms": [
+    "original Phase-1 wording/provenance fields",
+    "completed debug artifact quotations",
+    "this vocabulary policy's term-replacement table",
+    "human audit discussion explicitly labeling a term as legacy wording"
+  ],
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "can_feed_agent": true,
+  "phase1_framing": "Phase 1 is single-mechanism exploration evidence, not obsolete or invalid evidence.",
+  "preferred_terms": {
+    "ablation": "Constructed current-cycle FEM variant removing or weakening a stated ingredient.",
+    "campaign_champion_reference": "Best accepted valid design in the current Phase-2 campaign; used for campaign-level learning.",
+    "cycle_reference": "Latest accepted valid design in the current Phase-2 campaign; used for local refinement.",
+    "diagnostic_control": "Constructed current-cycle FEM variant used for in-subspace interpretation.",
+    "exact_replay": "Rare explicit rerun mode requiring exact source design/FEM inputs.",
+    "fracture_pattern_tradeoff": "A score/FEM tradeoff caused by fracture morphology, not a categorical failure.",
+    "hard_boundary_or_rule_event": "Protected/support/boundary-region fracture or explicit game-rule violation.",
+    "in_subspace_diagnostic_control": "A current-cycle constructed comparison variant used to test the declared subspace or DOF. It is not the historical champion unless exact_replay is explicitly requested.",
+    "primary_law_probe": "Constructed current-cycle FEM variant testing the primary productive law role.",
+    "recalled_historical_reference": "Prior evidence shown to the agent for comparison only, not a generated FEM row.",
+    "secondary_law_probe": "Constructed current-cycle FEM variant testing a secondary productive law role.",
+    "valid_fracture_pattern": "Normal fracture evidence, including branched/off-path/daughter/projected-through paths."
+  },
+  "protocol": "tetris52_paper_v2_phase2_vocabulary_policy_v1",
+  "purpose": "Keep Phase-2 agent-facing language consistent with the multi-law design objective. Phase 1 remains valid single-mechanism exploration evidence; Phase 2 converts it into transferable mechanics language and testable design roles.",
+  "restricted_active_instruction_terms": [
+    "champion_control",
+    "champion replay",
+    "nearest-valid replay",
+    "nearest valid replay",
+    "contamination",
+    "dirty",
+    "clean requirement",
+    "off-path artifact"
+  ],
+  "runner_instruction": "Scan active Phase-2 prompts and contracts for restricted terms before FEM. High-score archive remains comparison-only and must not feed agent memory.",
+  "term_replacements": {
+    "champion replay": "Use exact_replay only when explicit exact source paths are supplied; otherwise use recalled_historical_reference.",
+    "champion_control": "Use recalled_historical_reference for prior evidence, or in_subspace_diagnostic_control for a constructed current-cycle comparison.",
+    "clean requirement": "Use an explicit score/FEM criterion; do not make clean fracture morphology a default requirement.",
+    "contamination": "Use hard_boundary_or_rule_event only when protected/support/boundary/rule evidence exists.",
+    "dirty": "Use valid_fracture_pattern or fracture_pattern_tradeoff.",
+    "nearest-valid replay": "Use in_subspace_diagnostic_control and state how the constructed comparator differs from the recalled reference.",
+    "off-path artifact": "Use valid_fracture_pattern unless hard_boundary_or_rule_event evidence exists."
+  }
+}

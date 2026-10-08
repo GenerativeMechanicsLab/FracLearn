@@ -1,0 +1,51 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c015",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-09-24T06:58:14.096164+00:00",
+  "cycle_id": "s008",
+  "protocol": "tetris52_paper_v2_phase2_law_design_gate_v1",
+  "reasons": [],
+  "required_tests": [
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": true,
+      "purpose": "Beats v017 on score, or lands within 0.005 with equal-or-better edge_artifact_score and no material loss in total_crack_surface, work_to_target_extension, residual_load_capacity, or off-path cleanliness",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "new_candidate:right_exit_overlap_pair_interface_smoothing",
+      "minimum_required": false,
+      "purpose": "Edge_artifact_score improves materially while score stays competitive and residual/work/crack-surface terms remain in the champion band",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "minimum_required": true,
+      "purpose": "Unexpected secondary fracture is only retained if it truly improves score/package without hard invalid events",
+      "test_role": "ablation"
+    }
+  ],
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only if FEM shows a hard protected/support/boundary-region event or explicit rule violation.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "none",
+    "productive_if": "Not a target this cycle; any secondary fracture would be considered only if it improves score without hard invalid events and with convincing crack/load evidence."
+  },
+  "status": "pass",
+  "warnings": []
+}

@@ -1,0 +1,141 @@
+{
+  "bundle_purpose": "FracLearn Figure S1 homogeneous fracture-test validation",
+  "fracture_law": {
+    "damage_index": "phi=max(0,sigma_1/sigma_c)",
+    "deletion_threshold": "phi>=1",
+    "independent_griffith_surface_energy_parameter": false,
+    "predeletion_stress_scale": "1-phi^4",
+    "type": "maximum-principal-stress element deletion"
+  },
+  "geometry": {
+    "effective_thickness_nm": 1.0,
+    "initial_crack": {
+      "x_end_nm": 25.0,
+      "x_start_nm": 0.0,
+      "y_nm": 25.0
+    },
+    "physical_mesh_y_range_nm": [
+      -5.0,
+      55.0
+    ],
+    "protected_loading_regions": [
+      {
+        "breakable": false,
+        "name": "bottom_grip",
+        "y_range_nm": [
+          -5.0,
+          0.0
+        ]
+      },
+      {
+        "breakable": false,
+        "name": "top_grip",
+        "y_range_nm": [
+          50.0,
+          55.0
+        ]
+      }
+    ],
+    "strip_height_nm": 50.0,
+    "strip_width_nm": 100.0
+  },
+  "gpa_to_fracture_energy_interpretation": [
+    "The nominal E and strength values are 3D effective properties in GPa.",
+    "The backend converts them to 2D membrane resultants by multiplying by the 10-A sheet thickness and the metal-unit factor 1e4.",
+    "strength_2d^2/(2*E_2d) is a critical membrane energy per sheet area, not yet a crack-surface energy.",
+    "Multiplication by h_eff/thickness converts the consumed deletion-band energy to the reported crack-area normalization.",
+    "The large absolute J/m^2 values are therefore consistent with GPa-scale strengths and a roughly 0.7-nm deletion band, but they are mesh- and protocol-dependent effective values, not calibrated macroscopic fracture toughnesses."
+  ],
+  "historical_cases": [
+    "diag_phase1_open070_d10_xm20_r1s60",
+    "diag_phase2_open070_d10_xm20_r1s60"
+  ],
+  "loading": {
+    "adaptive_loading": true,
+    "minimizer": "cg",
+    "ramp_steps": 1,
+    "surf_center_end_nm": 95.0,
+    "surf_center_start_nm": -20.0,
+    "surf_d_nm": 10.0,
+    "surf_open_max_nm": 0.7,
+    "surf_steps": 60,
+    "target_connected_crack_extension_nm": 70.0,
+    "type": "quasi-static translating surfing displacement"
+  },
+  "materials": {
+    "phase1": {
+      "deleted_area_nm2": 55.08,
+      "deleted_elements": 224,
+      "design_id": "homogeneous_phase1_reference",
+      "episode_id": "diag_phase1_open070_d10_xm20_r1s60",
+      "observed_deleted_band_width_nm": 0.736,
+      "phase": 1,
+      "poisson": 0.35,
+      "reported_u0_fj": 5.88,
+      "reported_u1_fj": 99.81,
+      "reported_w0_fj": 5.88,
+      "reported_w1_fj": 655.65,
+      "strength_3d_gpa": 0.25,
+      "youngs_3d_gpa": 5.0
+    },
+    "phase2": {
+      "deleted_area_nm2": 58.28,
+      "deleted_elements": 237,
+      "design_id": "homogeneous_phase2_reference",
+      "episode_id": "diag_phase2_open070_d10_xm20_r1s60",
+      "observed_deleted_band_width_nm": 0.779,
+      "phase": 2,
+      "poisson": 0.28,
+      "reported_u0_fj": 21.09,
+      "reported_u1_fj": 364.13,
+      "reported_w0_fj": 21.09,
+      "reported_w1_fj": 2162.67,
+      "strength_3d_gpa": 1.5,
+      "youngs_3d_gpa": 50.0
+    }
+  },
+  "mesh": {
+    "actual_dx_angstrom": 10.0,
+    "actual_dy_angstrom": 9.836065573770492,
+    "candidate_triangles": 24400,
+    "corner_grid_nodes_x": 101,
+    "corner_grid_nodes_y": 62,
+    "design_grid_cells_x": 20,
+    "design_grid_cells_y": 10,
+    "design_map_mode": "physical",
+    "precrack_removed_triangles": 101,
+    "shared_mesh_provenance": "same_protocol_archived_run_used_only_for_shared_undeformed_mesh",
+    "surviving_triangles": 24299,
+    "target_spacing_angstrom": 10.0,
+    "topology": "center",
+    "total_nodes_including_cell_centers": 12337
+  },
+  "native_units_and_conversions": {
+    "angstrom_to_nm": 0.1,
+    "cumulative_external_work_native": "eV",
+    "eV_per_angstrom2_to_J_per_m2": 16.02176634,
+    "eV_per_angstrom_to_nN": 1.602176634,
+    "eV_to_fJ": 0.0001602176634,
+    "eV_to_joule": 1.602176634e-19,
+    "energy_native": "eV",
+    "length_native": "angstrom",
+    "reaction_force_native": "eV/angstrom",
+    "stored_strain_energy_native": "eV",
+    "surf_center_native": "angstrom"
+  },
+  "source_paths": {
+    "expected_historical_episode_paths": [
+      "archive://fem-source/test/fem_cst_patch/material_design_game/episodes/diag_phase1_open070_d10_xm20_r1s60",
+      "archive://fem-source/test/fem_cst_patch/material_design_game/episodes/diag_phase2_open070_d10_xm20_r1s60"
+    ],
+    "historical_benchmark_note": "archive://fem-source/test/fem_cst_patch/material_design_game/key_results/02_homogeneous_material_benchmark.md",
+    "historical_metric_table": "archive://fem-source/test/fem_cst_patch/material_design_game/key_results/open070_four_case_metrics.csv",
+    "historical_protocol_log": "archive://fem-source/test/fem_cst_patch/material_design_game/key_results/08_open075_d10_xm20_r1s60_run_log.md",
+    "phase1_design": "archive://fem-source/test/fem_cst_patch/material_design_game/baselines/homogeneous_phase1_reference.json",
+    "phase2_design": "archive://fem-source/test/fem_cst_patch/material_design_game/baselines/homogeneous_phase2_reference.json",
+    "phase_library": "archive://fem-source/test/fem_cst_patch/material_design_game/phase_library_bio_moderate.json",
+    "scratch_cleanup_manifest": "archive://fem-source/test/fem_cst_patch/material_design_game/cleanup_manifests/scratch_delete_non_quad20x9_20260514_143852.tsv",
+    "shared_mesh_source": "archive://fem-source/test/fem_cst_patch/material_design_game_HPC/results/open070_hpc_single_phase1_physical_20260515_152139/episodes_agent/hpc_benchmark_diag_phase1_open070_d10_xm20_r1s60",
+    "visual_cleanup_manifest": "archive://fem-source/test/fem_cst_patch/material_design_game/cleanup_manifests/compress_visual_non_quad20x9_20260514_143922.tsv"
+  }
+}

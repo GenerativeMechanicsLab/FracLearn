@@ -1,0 +1,285 @@
+{
+  "active_law_roles": [
+    {
+      "controlled_region_or_dof": "primary_guide_hook_field plus terminal_recenter_band local continuity near the right exit",
+      "design_role": "primary_productive",
+      "expected_fem_signature": "Target-reaching main path with score at or above v019, retained low edge_artifact_score/instability_penalty, and improved total_crack_surface and/or stable_crack_growth without collapse of residual_load_capacity or work_to_target_extension.",
+      "failure_condition": "Rows repeat b1/b2 behavior: lower score with poorer edge_artifact_score, lower work_to_target_extension, or loss of residual support despite cleaner morphology.",
+      "geometry_realization": "Preserve the champion guided hook and right-exit engagement, then locally perturb only the terminal recenter-band continuity/packing while keeping overlap with the primary corridor-crossing spine.",
+      "law_id": "core_law_guided_main_path_interaction",
+      "mechanics_role": "The champion already supports the idea that guided main-path interaction, not simple obstruction, is the strongest current mechanism in this family.",
+      "required_test_role": "primary_law_probe",
+      "success_condition": "A primary-law-probe row beats 0.5494 on score, or lands within 0.005 while improving documented weaknesses such as total_crack_surface or path clarity without worsening edge/stability materially."
+    },
+    {
+      "controlled_region_or_dof": "terminal_recenter_band density/continuity realization under preserved x_shift=1 and preserved cloud-on control",
+      "design_role": "secondary_productive",
+      "expected_fem_signature": "A small local realization change produces measurable score/path effects while preserving interior overlap and champion-level right-exit engagement; successful rows should improve crack-surface/work balance more than coarse placement changes did.",
+      "failure_condition": "Local realization changes produce only regressions similar to v015/v023/v003 or require moving away from the preserved x_shift=1 champion anchor.",
+      "geometry_realization": "Hold x_shift=1 fixed in the main probe set and vary only one local terminal-band realization detail that changes overlap continuity near the right exit without moving the whole family.",
+      "law_id": "core_law_realized_interaction_field",
+      "mechanics_role": "Cycle evidence shows that small realization shifts change score strongly; the successful state is placement- and realization-sensitive, so the next move must control overlap rather than switch topology.",
+      "required_test_role": "secondary_law_probe",
+      "success_condition": "A local realization descendant improves score or gives a cleaner near-equal result while preserving useful right-exit engagement and residual/work support."
+    },
+    {
+      "controlled_region_or_dof": "coupling between primary_guide_hook_field, terminal_recenter_band, and terminal_context_cloud",
+      "design_role": "secondary_productive",
+      "expected_fem_signature": "Compared with the champion replay, successful rows maintain residual_load_capacity near the champion level and keep work_to_target_extension strong while improving score and ideally recovering some total_crack_surface.",
+      "failure_condition": "Any score gain comes only with large artifact/stability worsening, or residual/work support collapses when terminal coupling is altered.",
+      "geometry_realization": "Preserve all three champion regions as the default coupling package and probe whether small terminal-band continuity changes can raise crack-surface terms without losing residual load-sharing.",
+      "law_id": "new_candidate:right_exit_band_load_sharing_recombination",
+      "mechanics_role": "The champion's main advantage over the accepted clean control is the combination of lower edge artifact with higher residual support and work, suggesting a specific right-exit load-sharing recombination effect worth preserving and testing locally.",
+      "required_test_role": "recombination_probe",
+      "success_condition": "Score increase with residual_load_capacity and work_to_target_extension remaining champion-competitive, plus no major rise in edge_artifact_score."
+    },
+    {
+      "controlled_region_or_dof": "effective two-cluster/off-path-capable realization versus a matched cleaner descendant",
+      "design_role": "validity",
+      "expected_fem_signature": "If off-path/two-cluster behavior is unnecessary, the cleaner descendant should match or exceed v019, or stay within 0.005 while preserving edge/stability gains and clarifying the path. If necessary, cleaner descendants will regress materially.",
+      "failure_condition": "Cleaner descendant falls materially below v019 as in the weaker clean packets, implying the champion's current secondary behavior remains admissible and possibly useful.",
+      "geometry_realization": "Include a matched cleaner descendant intended to reduce or remove the champion's small off-path/two-cluster behavior without changing the mechanism family.",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "mechanics_role": "The champion includes small but nonzero off-path/daughter activity, and current evidence says this is unresolved rather than proven productive or harmful.",
+      "required_test_role": "ablation",
+      "success_condition": "Cleaner descendant matches or beats v019, or lands within 0.005 with equal-or-better edge_artifact_score and instability_penalty and no meaningful loss in fracture-energy-related terms."
+    },
+    {
+      "controlled_region_or_dof": "all tagged rows interpreted against score-first matched comparisons",
+      "design_role": "diagnostic",
+      "expected_fem_signature": "Rows are only promoted if they win on score or achieve near-equal score with documented artifact/path benefit; no row is promoted on residual, crack surface, or edge metric alone.",
+      "failure_condition": "Ambiguous interpretation driven by submetrics without score support.",
+      "geometry_realization": "No direct geometry change; this law constrains evaluation of the probe and ablation set.",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "mechanics_role": "Recent regressions showed that cleaner-looking or high-energy submetric rows can still lose on full score, so interpretation must stay tied to matched score comparisons.",
+      "required_test_role": "diagnostic_control",
+      "success_condition": "Decision clarity from matched comparisons against v019 control."
+    }
+  ],
+  "agent_test_matrix": [
+    {
+      "expected_score_terms": [
+        "score",
+        "edge_artifact_score",
+        "instability_penalty",
+        "residual_load_capacity",
+        "work_to_target_extension",
+        "total_crack_surface",
+        "daughter_crack_score",
+        "off_path_penalty"
+      ],
+      "failure_condition": "If replay is not exact, any deviation must be declared and treated as a near-champion replay rather than a silent control substitution.",
+      "geometry_or_dof": "Exact or nearest-valid replay of guided_right_exit_hook_recenter_band_recombination_v002_v019 with x_shift=1, density_bias=1, primary_guide_hook_field preserved, terminal_recenter_band preserved, terminal_context_cloud on",
+      "law_id": "baseline",
+      "test_role": "champion_control"
+    },
+    {
+      "expected_score_terms": [
+        "score",
+        "total_crack_surface",
+        "stable_crack_growth",
+        "work_to_target_extension",
+        "residual_load_capacity",
+        "edge_artifact_score"
+      ],
+      "failure_condition": "Reject if score drops materially below control without clear edge/stability gain, or if residual/work support collapses.",
+      "geometry_or_dof": "Champion replay plus one local terminal_recenter_band continuity/engagement perturbation under fixed x_shift=1, density_bias=1, cloud on",
+      "law_id": "core_law_guided_main_path_interaction",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "expected_score_terms": [
+        "score",
+        "total_crack_surface",
+        "energy_balance_effective_75nm",
+        "work_to_target_extension",
+        "edge_artifact_score",
+        "instability_penalty"
+      ],
+      "failure_condition": "Reject if local realization changes do not outperform or near-match the control and instead repeat the poor x_shift/bias packets.",
+      "geometry_or_dof": "Second matched local terminal-band realization detail around the same x_shift=1, density_bias=1 anchored geometry",
+      "law_id": "core_law_realized_interaction_field",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "expected_score_terms": [
+        "score",
+        "daughter_crack_score",
+        "off_path_penalty",
+        "edge_artifact_score",
+        "instability_penalty",
+        "total_crack_surface",
+        "residual_load_capacity"
+      ],
+      "failure_condition": "Reject the cleaner replacement if score remains materially lower than control or if fracture-energy-related terms degrade as in prior clean regressions.",
+      "geometry_or_dof": "Matched cleaner descendant intended to reduce/remove the champion's effective two-cluster or small off-path-capable realization while preserving mechanism and x_shift=1 anchor",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "test_role": "ablation"
+    },
+    {
+      "expected_score_terms": [
+        "score",
+        "residual_load_capacity",
+        "work_to_target_extension",
+        "total_crack_surface",
+        "edge_artifact_score"
+      ],
+      "failure_condition": "Reject if altered coupling loses the champion's residual/work advantage or gains score only through worse edge/stability tradeoffs.",
+      "geometry_or_dof": "Champion-coupled three-region package preserved, with only local terminal-band engagement tuning",
+      "law_id": "new_candidate:right_exit_band_load_sharing_recombination",
+      "test_role": "recombination_probe"
+    },
+    {
+      "expected_score_terms": [
+        "score",
+        "edge_artifact_score",
+        "instability_penalty",
+        "total_crack_surface",
+        "energy_balance_effective_75nm",
+        "work_to_target_extension"
+      ],
+      "failure_condition": "Reject cloud removal if cloud-off does not match or exceed cloud-on within 0.005 score with equal-or-better edge/stability and no fracture-energy loss.",
+      "geometry_or_dof": "Exact matched cloud-off version of a v019-like geometry; all other champion features preserved as closely as legal",
+      "law_id": "terminal_context_cloud_ablation",
+      "test_role": "ablation"
+    }
+  ],
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c006",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-12T00:57:39.955229+00:00",
+  "cycle_id": "s004",
+  "law_selection_policy": {
+    "core_law_count": 4,
+    "role_count": 5,
+    "selected_all_core_laws": true,
+    "selected_law_count": 5
+  },
+  "phase1_evidence_use": {
+    "how_it_changes_design_search": "Use Phase-1 right-exit recenter-band evidence only as a mechanics notebook: keep the current guided right-exit hook recombination family, but bias the next search toward stronger terminal-right load-sharing continuity and matched preserve/perturb/ablate tests rather than broader placement sweeps. This specifically motivates local continuity/engagement probes around the terminal recenter band while preserving the champion replay.",
+    "operator_strategy": "recombine_phase1_operators",
+    "rejected_examples": [
+      "c003:s002:left_entry_ladder_deflector_recenter_bandwidth_repair_v016_tetris52 - good clean score history but wrong left-entry interaction family for the current preserve-the-mechanism contract.",
+      "c001:s002:dual_flank_protected_channel_v004_clean_bias_refinement_v003_tetris52 - useful clean benchmark logic, but dual-flank topology is too remote from the current right-exit hook recombination mechanism.",
+      "c004:s001:upper_lower_braid_gate_process_zone_refinement_v004_tetris52 - high score with low edge artifact, but braid-gate mechanics do not offer a direct same-mechanism refinement path here."
+    ],
+    "rethink_escape_source": "",
+    "used_examples": [
+      "c002:s001:terminal_right_hook_process_zone_right_exit_recenter_band_v005_tetris52",
+      "c002:s002:terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v019_tetris52",
+      "c000:s002:midspan_staggered_process_zone_v004_interior_bounds_repair_v016_tetris52"
+    ]
+  },
+  "protocol": "tetris52_paper_v2_phase2_law_design_contract_v1",
+  "required_tests": [
+    {
+      "minimum_required": true,
+      "purpose": "keep the previous accepted champion or current baseline available for comparison when feasible",
+      "test_role": "champion_control"
+    },
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "A primary-law-probe row beats 0.5494 on score, or lands within 0.005 while improving documented weaknesses such as total_crack_surface or path clarity without worsening edge/stability materially.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": false,
+      "purpose": "A local realization descendant improves score or gives a cleaner near-equal result while preserving useful right-exit engagement and residual/work support.",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "new_candidate:right_exit_band_load_sharing_recombination",
+      "minimum_required": false,
+      "purpose": "Score increase with residual_load_capacity and work_to_target_extension remaining champion-competitive, plus no major rise in edge_artifact_score.",
+      "test_role": "recombination_probe"
+    },
+    {
+      "design_role": "validity",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "minimum_required": true,
+      "purpose": "Cleaner descendant matches or beats v019, or lands within 0.005 with equal-or-better edge_artifact_score and instability_penalty and no meaningful loss in fracture-energy-related terms.",
+      "test_role": "ablation"
+    },
+    {
+      "design_role": "diagnostic",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": false,
+      "purpose": "Decision clarity from matched comparisons against v019 control.",
+      "test_role": "diagnostic_control"
+    }
+  ],
+  "requires_exact_test_role_tags": true,
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only if FEM shows a hard protected/support/boundary-region event or explicit rule violation; otherwise off-path/daughter activity remains valid fracture-pattern evidence rather than artifact.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "neutral_secondary_fracture",
+    "productive_if": "If a v019-like descendant keeps or improves score while preserving low edge_artifact_score and instability_penalty and shows that nonzero daughter/off-path activity co-occurs with improved work/residual and no hard boundary/support/rule event, then the secondary behavior remains productively admissible."
+  },
+  "shared_task_id": "phase2_reliable_high_score",
+  "target_benchmark": {
+    "artifact_role": "agent_memory",
+    "audience": "agent",
+    "can_feed_agent": true,
+    "created_at_utc": "2026-06-12T00:57:05.435146+00:00",
+    "current_phase2_champion": {},
+    "phase1_best_full_score": {
+      "campaign_id": "c002",
+      "cycle_id": "s001",
+      "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_v005_tetris52",
+      "score": 0.5916454931981011,
+      "source_cycle_summary": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/campaigns/c002/cycles/s001/cycle_summary.json"
+    },
+    "phase2_champion_context_included": false,
+    "progress": {
+      "beats_phase1_benchmark": false,
+      "phase2_best_score": null,
+      "phase2_has_champion": false,
+      "score_gap_to_phase1_benchmark": null
+    },
+    "protocol": "tetris52_paper_v2_phase2_target_benchmark_v1",
+    "scanned_phase1_cycle_count": 18,
+    "secondary_fracture_policy": "Daughter/off-path/branched fracture is allowed as fracture-pattern evidence. Only hard boundary/support/rule events force repair pressure.",
+    "source_campaigns": [
+      "c000",
+      "c001",
+      "c002",
+      "c003",
+      "c004",
+      "c005"
+    ],
+    "system_goal": {
+      "avoid_metrics": [
+        "edge_artifact_score",
+        "instability_penalty"
+      ],
+      "goal_id": "full_score",
+      "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+      "maximize": true,
+      "primary_metric": "score",
+      "secondary_metrics": [
+        "total_crack_surface",
+        "residual_load_capacity",
+        "edge_artifact_score"
+      ]
+    },
+    "target_rule": "Beat the best full-score result from Phase-1 first, then keep improving the Phase-2 champion."
+  },
+  "target_rule": "Beat the best full-score result from Phase-1 first, then keep improving the Phase-2 champion.",
+  "working_hypothesis": "The current best mechanics are produced by a right-shifted guided right-exit hook interacting with a strengthened recentered terminal band and preserved terminal cloud; this combination creates useful load-sharing and low edge artifact. The next likely gain is not a broad placement change but a small continuity/engagement refinement in the terminal-right band that preserves v019's residual/work advantages while recovering crack-surface terms and either clarifying or eliminating the small off-path/two-cluster behavior at near-equal score."
+}

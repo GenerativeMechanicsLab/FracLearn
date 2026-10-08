@@ -1,0 +1,88 @@
+{
+  "batch": "b2",
+  "campaign": "c003",
+  "crack_path_design_grid": {
+    "combined_material_crack_ascii": [
+      "1x11111xxxxx22211111",
+      "1xxxxxxx222XX2211111",
+      "11111xx22222XX211111",
+      "1111xx2222222x211111",
+      "-----X2222221xxxxxxx",
+      "11112222221111111111",
+      "11122222221111111111",
+      "11122222111111111111",
+      "11111111111111111111"
+    ],
+    "row_order": "top_to_bottom",
+    "summary": {
+      "active_cell_count": 30,
+      "all_activity_bbox": {
+        "ix_max": 19,
+        "ix_min": 1,
+        "iy_max": 8,
+        "iy_min": 4
+      },
+      "edge_crack_cell_count": 1,
+      "initial_crack_cell_count": 5,
+      "main_crack_bbox": {
+        "ix_max": 19,
+        "ix_min": 1,
+        "iy_max": 8,
+        "iy_min": 4
+      },
+      "main_crack_cell_count": 30,
+      "secondary_or_off_path_cell_count": 0,
+      "surface_length_nm_total": 351.79694136383546
+    }
+  },
+  "cycle": "s002",
+  "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v016_tetris52",
+  "failure_mode": "target_extension_reached",
+  "feedback_text": "Crack reached the target extension of 70 nm at load index 55. Edge damage is high: 29.96% of damaged/status-tracked points are within 4 nm of the top or bottom edge.",
+  "metrics": {
+    "final_to_peak_force_ratio": 0.008129015591680258,
+    "largest_snap_nm": 14.666666666700003
+  },
+  "phase": "phase1",
+  "score": 0.5253317488211454,
+  "score_protocol": "design_v4",
+  "score_terms": {
+    "branch_reliability": 0.9850374064837906,
+    "contained_branching_score": 0.6845386533665836,
+    "crack_surface_creation": 0.873638344226582,
+    "daughter_crack_score": 0.0,
+    "delayed_damage_onset": 0.0,
+    "designable_crack_surface_fraction": 1.0,
+    "edge_artifact_score": 0.24937655860349128,
+    "edge_failure_penalty": 0.059850374064837904,
+    "energy_balance_effective_75nm": 0.5287939325089718,
+    "energy_per_designable_deleted_element": 0.839746933412676,
+    "growth_increment_score": 0.5714285714285714,
+    "instability_penalty": 0.20952380952428576,
+    "interface_penalty": 0.11782477341389729,
+    "manufacturing_complexity": 0.07069486404833837,
+    "manufacturing_simplicity": 0.9293051359516616,
+    "off_path_penalty": 0.0,
+    "peak_force_reference": 3000000.0,
+    "peak_reaction_force": 0.5208674164495001,
+    "phase2_cluster_count": 1,
+    "phase2_cluster_norm": 0.0,
+    "projected_fracture_progress": 1.0,
+    "residual_final_force_curvature": 0.35,
+    "residual_final_force_reference_nN": 3000000.0,
+    "residual_final_force_score": 0.04206149623037609,
+    "residual_load_capacity": 0.03702410560057289,
+    "residual_load_capacity_raw": 0.008129015591680258,
+    "residual_ratio_curvature": 0.25,
+    "residual_ratio_score": 0.03259000554840976,
+    "stable_crack_growth": 0.6809523809521428,
+    "target_progress": 1.0,
+    "total_crack_surface": 0.873638344226582,
+    "work_to_target_extension": 0.10064288574382178
+  },
+  "source_feedback_path": "backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c003_s002_fem_b2/round_000/tetris_fem_feedback.json",
+  "source_run": "tetris52_paper_v2_learning_contract_gpt54_v2_c003_s002",
+  "source_variant_index": 16,
+  "status": "ok",
+  "variant_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v016"
+}

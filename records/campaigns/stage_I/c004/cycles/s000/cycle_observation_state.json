@@ -1,0 +1,1501 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "agent",
+  "batch_best_scores": [
+    0.31829859552346956,
+    0.31645542081635375,
+    0.3143756322942504
+  ],
+  "batch_records": [
+    {
+      "batch_id": "b0",
+      "best_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          ".....222..22222.....",
+          ".....22222222.2222..",
+          ".....2222.....2222..",
+          "....................",
+          ".....2222....2......",
+          ".....222222.222222..",
+          ".....22.22222.......",
+          "...................."
+        ],
+        "design_id": "upper_lower_braid_gate_process_zone_v008_tetris52",
+        "dof_state": {
+          "gate_width_tuning": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "central_gate"
+            ],
+            "value": 3
+          },
+          "shared_band_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "upper_braid_band",
+              "lower_braid_band",
+              "central_gate"
+            ],
+            "value": 1
+          }
+        },
+        "objective_value": 0.31829859552346956,
+        "region_allocation": [
+          {
+            "canonical_pattern": "horizontal_band",
+            "pattern": "horizontal_band",
+            "placed_blocks": 6,
+            "region": "upper_braid_band",
+            "requested_blocks": 6
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "central_gate",
+            "requested_blocks": 0
+          },
+          {
+            "canonical_pattern": "horizontal_band",
+            "pattern": "horizontal_band",
+            "placed_blocks": 7,
+            "region": "lower_braid_band",
+            "requested_blocks": 7
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.4424778761061947,
+          "energy_balance_effective_75nm": 0.26381429894422265,
+          "instability_penalty": 0.05714285714285714,
+          "largest_snap_nm": 4.0,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 3.091742710195563e-10,
+          "score": 0.31829859552346956,
+          "stable_crack_growth": 0.7839285714285714,
+          "total_crack_surface": 0.492374727668849,
+          "work_to_target_extension": 0.04105159195932813
+        },
+        "source_variant_index": 8,
+        "status": "ok",
+        "variant_id": "upper_lower_braid_gate_process_zone_v008"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c004_s000_fem_b0/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "....2222.22222222...",
+          "....2222....22222...",
+          "....2222......222...",
+          "....................",
+          "....2222........2...",
+          "....22222.2222222...",
+          "....222..2222.......",
+          "...................."
+        ],
+        "design_id": "upper_lower_braid_gate_process_zone_v010_tetris52",
+        "dof_state": {
+          "gate_width_tuning": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "central_gate"
+            ],
+            "value": 4
+          },
+          "shared_band_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "upper_braid_band",
+              "lower_braid_band",
+              "central_gate"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.30674101722758906,
+        "region_allocation": [
+          {
+            "canonical_pattern": "horizontal_band",
+            "pattern": "horizontal_band",
+            "placed_blocks": 6,
+            "region": "upper_braid_band",
+            "requested_blocks": 6
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "central_gate",
+            "requested_blocks": 0
+          },
+          {
+            "canonical_pattern": "horizontal_band",
+            "pattern": "horizontal_band",
+            "placed_blocks": 7,
+            "region": "lower_braid_band",
+            "requested_blocks": 7
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.4424778761061947,
+          "energy_balance_effective_75nm": 0.2659199687719215,
+          "instability_penalty": 0.07142857142857142,
+          "largest_snap_nm": 5.0,
+          "phase2_cluster_count": 4,
+          "residual_load_capacity": 5.139112674709691e-10,
+          "score": 0.30674101722758906,
+          "stable_crack_growth": 0.7796703296703297,
+          "total_crack_surface": 0.49237472766884743,
+          "work_to_target_extension": 0.04062544193617811
+        },
+        "source_variant_index": 10,
+        "status": "ok",
+        "variant_id": "upper_lower_braid_gate_process_zone_v010"
+      }
+    },
+    {
+      "batch_id": "b1",
+      "best_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "...2222.22222222....",
+          "...2222....22222....",
+          "...2222......222....",
+          "....................",
+          "............2222....",
+          "...2222222.22222....",
+          "...2..2222...222....",
+          "...................."
+        ],
+        "design_id": "upper_lower_braid_gate_process_zone_v015_tetris52",
+        "dof_state": {
+          "gate_width_tuning": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "central_gate"
+            ],
+            "value": 4
+          },
+          "shared_band_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "upper_braid_band",
+              "lower_braid_band",
+              "central_gate"
+            ],
+            "value": -1
+          }
+        },
+        "objective_value": 0.31645542081635375,
+        "region_allocation": [
+          {
+            "canonical_pattern": "horizontal_band",
+            "pattern": "horizontal_band",
+            "placed_blocks": 6,
+            "region": "upper_braid_band",
+            "requested_blocks": 6
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "central_gate",
+            "requested_blocks": 0
+          },
+          {
+            "canonical_pattern": "horizontal_band",
+            "pattern": "horizontal_band",
+            "placed_blocks": 7,
+            "region": "lower_braid_band",
+            "requested_blocks": 7
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.4405286343612335,
+          "energy_balance_effective_75nm": 0.2864423544190819,
+          "instability_penalty": 0.07142857142857142,
+          "largest_snap_nm": 5.0,
+          "phase2_cluster_count": 4,
+          "residual_load_capacity": 1.3272388721105817e-10,
+          "score": 0.31645542081635375,
+          "stable_crack_growth": 0.7767857142857143,
+          "total_crack_surface": 0.4945533769063199,
+          "work_to_target_extension": 0.044359038937636285
+        },
+        "source_variant_index": 15,
+        "status": "ok",
+        "variant_id": "upper_lower_braid_gate_process_zone_v015"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c004_s000_fem_b1/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          ".....2222...2222....",
+          ".....2222.22222222..",
+          ".....2222.....2222..",
+          "....................",
+          ".....2.......22222..",
+          ".....22222.2222222..",
+          ".....22....22...22..",
+          "...................."
+        ],
+        "design_id": "upper_lower_braid_gate_process_zone_v002_tetris52",
+        "dof_state": {
+          "gate_width_tuning": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "central_gate"
+            ],
+            "value": 3
+          },
+          "shared_band_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "upper_braid_band",
+              "lower_braid_band",
+              "central_gate"
+            ],
+            "value": 1
+          }
+        },
+        "objective_value": 0.3096684040169801,
+        "region_allocation": [
+          {
+            "canonical_pattern": "horizontal_band",
+            "pattern": "horizontal_band",
+            "placed_blocks": 6,
+            "region": "upper_braid_band",
+            "requested_blocks": 6
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "central_gate",
+            "requested_blocks": 0
+          },
+          {
+            "canonical_pattern": "horizontal_band",
+            "pattern": "horizontal_band",
+            "placed_blocks": 7,
+            "region": "lower_braid_band",
+            "requested_blocks": 7
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.43859649122807015,
+          "energy_balance_effective_75nm": 0.2667792855155598,
+          "instability_penalty": 0.07142857142857142,
+          "largest_snap_nm": 5.0,
+          "phase2_cluster_count": 4,
+          "residual_load_capacity": 4.892268763628379e-10,
+          "score": 0.3096684040169801,
+          "stable_crack_growth": 0.7738095238095238,
+          "total_crack_surface": 0.4967320261437928,
+          "work_to_target_extension": 0.04123893525963188
+        },
+        "source_variant_index": 2,
+        "status": "ok",
+        "variant_id": "upper_lower_braid_gate_process_zone_v002"
+      }
+    },
+    {
+      "batch_id": "b2",
+      "best_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          ".....2222.2222......",
+          "....2222.22222222...",
+          "....2222.....2222...",
+          "....................",
+          "............2222....",
+          "....22222222.2222...",
+          "......22222222......",
+          "...................."
+        ],
+        "design_id": "upper_lower_braid_gate_process_zone_v019_tetris52",
+        "dof_state": {
+          "gate_width_tuning": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "central_gate"
+            ],
+            "value": 3
+          },
+          "shared_band_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "upper_braid_band",
+              "lower_braid_band",
+              "central_gate"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.3143756322942504,
+        "region_allocation": [
+          {
+            "canonical_pattern": "horizontal_band",
+            "pattern": "horizontal_band",
+            "placed_blocks": 6,
+            "region": "upper_braid_band",
+            "requested_blocks": 6
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "central_gate",
+            "requested_blocks": 0
+          },
+          {
+            "canonical_pattern": "horizontal_band",
+            "pattern": "horizontal_band",
+            "placed_blocks": 7,
+            "region": "lower_braid_band",
+            "requested_blocks": 7
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.4444444444444445,
+          "energy_balance_effective_75nm": 0.26452912357589004,
+          "instability_penalty": 0.04285714285714286,
+          "largest_snap_nm": 3.0,
+          "phase2_cluster_count": 3,
+          "residual_load_capacity": 2.502687617432972e-10,
+          "score": 0.3143756322942504,
+          "stable_crack_growth": 0.793956043956044,
+          "total_crack_surface": 0.4901960784313755,
+          "work_to_target_extension": 0.041299583787994816
+        },
+        "source_variant_index": 19,
+        "status": "ok",
+        "variant_id": "upper_lower_braid_gate_process_zone_v019"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c004_s000_fem_b2/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          "...2....222.2222....",
+          "...22222222.2222....",
+          "...2222.....2222....",
+          "....................",
+          "...2........2222....",
+          "...22222.2222222....",
+          "...22....222..22....",
+          "...................."
+        ],
+        "design_id": "upper_lower_braid_gate_process_zone_v012_tetris52",
+        "dof_state": {
+          "gate_width_tuning": {
+            "parameter": "corridor_width",
+            "region_names": [
+              "central_gate"
+            ],
+            "value": 3
+          },
+          "shared_band_x_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "upper_braid_band",
+              "lower_braid_band",
+              "central_gate"
+            ],
+            "value": -1
+          }
+        },
+        "objective_value": 0.30668963556659623,
+        "region_allocation": [
+          {
+            "canonical_pattern": "horizontal_band",
+            "pattern": "horizontal_band",
+            "placed_blocks": 6,
+            "region": "upper_braid_band",
+            "requested_blocks": 6
+          },
+          {
+            "canonical_pattern": "empty_cluster",
+            "pattern": "empty_cluster",
+            "placed_blocks": 0,
+            "region": "central_gate",
+            "requested_blocks": 0
+          },
+          {
+            "canonical_pattern": "horizontal_band",
+            "pattern": "horizontal_band",
+            "placed_blocks": 7,
+            "region": "lower_braid_band",
+            "requested_blocks": 7
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.4424778761061947,
+          "energy_balance_effective_75nm": 0.2668022278595749,
+          "instability_penalty": 0.08571428571428572,
+          "largest_snap_nm": 6.0,
+          "phase2_cluster_count": 4,
+          "residual_load_capacity": 5.26199595627314e-10,
+          "score": 0.30668963556659623,
+          "stable_crack_growth": 0.7696428571428571,
+          "total_crack_surface": 0.4923747276688483,
+          "work_to_target_extension": 0.04146676340341651
+        },
+        "source_variant_index": 12,
+        "status": "ok",
+        "variant_id": "upper_lower_braid_gate_process_zone_v012"
+      }
+    }
+  ],
+  "can_feed_agent": true,
+  "confirmed_useful_features": [
+    "champion edge_artifact_score=0.4425",
+    "champion DOF gate_width_tuning:corridor_width=3",
+    "champion DOF shared_band_x_recentering:x_shift=1"
+  ],
+  "current_cycle_champion": {
+    "batch_id": "b0",
+    "design_ascii_preview": [
+      "....................",
+      ".....222..22222.....",
+      ".....22222222.2222..",
+      ".....2222.....2222..",
+      "....................",
+      ".....2222....2......",
+      ".....222222.222222..",
+      ".....22.22222.......",
+      "...................."
+    ],
+    "design_id": "upper_lower_braid_gate_process_zone_v008_tetris52",
+    "dof_state": {
+      "gate_width_tuning": {
+        "parameter": "corridor_width",
+        "region_names": [
+          "central_gate"
+        ],
+        "value": 3
+      },
+      "shared_band_x_recentering": {
+        "parameter": "x_shift",
+        "region_names": [
+          "upper_braid_band",
+          "lower_braid_band",
+          "central_gate"
+        ],
+        "value": 1
+      }
+    },
+    "objective_value": 0.31829859552346956,
+    "region_allocation": [
+      {
+        "canonical_pattern": "horizontal_band",
+        "pattern": "horizontal_band",
+        "placed_blocks": 6,
+        "region": "upper_braid_band",
+        "requested_blocks": 6
+      },
+      {
+        "canonical_pattern": "empty_cluster",
+        "pattern": "empty_cluster",
+        "placed_blocks": 0,
+        "region": "central_gate",
+        "requested_blocks": 0
+      },
+      {
+        "canonical_pattern": "horizontal_band",
+        "pattern": "horizontal_band",
+        "placed_blocks": 7,
+        "region": "lower_braid_band",
+        "requested_blocks": 7
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.4424778761061947,
+      "energy_balance_effective_75nm": 0.26381429894422265,
+      "instability_penalty": 0.05714285714285714,
+      "largest_snap_nm": 4.0,
+      "phase2_cluster_count": 2,
+      "residual_load_capacity": 3.091742710195563e-10,
+      "score": 0.31829859552346956,
+      "stable_crack_growth": 0.7839285714285714,
+      "total_crack_surface": 0.492374727668849,
+      "work_to_target_extension": 0.04105159195932813
+    },
+    "source_variant_index": 8,
+    "status": "ok",
+    "variant_id": "upper_lower_braid_gate_process_zone_v008"
+  },
+  "current_cycle_worst_case": {
+    "batch_id": "b2",
+    "design_ascii_preview": [
+      "....................",
+      "...2....222.2222....",
+      "...22222222.2222....",
+      "...2222.....2222....",
+      "....................",
+      "...2........2222....",
+      "...22222.2222222....",
+      "...22....222..22....",
+      "...................."
+    ],
+    "design_id": "upper_lower_braid_gate_process_zone_v012_tetris52",
+    "dof_state": {
+      "gate_width_tuning": {
+        "parameter": "corridor_width",
+        "region_names": [
+          "central_gate"
+        ],
+        "value": 3
+      },
+      "shared_band_x_recentering": {
+        "parameter": "x_shift",
+        "region_names": [
+          "upper_braid_band",
+          "lower_braid_band",
+          "central_gate"
+        ],
+        "value": -1
+      }
+    },
+    "objective_value": 0.30668963556659623,
+    "region_allocation": [
+      {
+        "canonical_pattern": "horizontal_band",
+        "pattern": "horizontal_band",
+        "placed_blocks": 6,
+        "region": "upper_braid_band",
+        "requested_blocks": 6
+      },
+      {
+        "canonical_pattern": "empty_cluster",
+        "pattern": "empty_cluster",
+        "placed_blocks": 0,
+        "region": "central_gate",
+        "requested_blocks": 0
+      },
+      {
+        "canonical_pattern": "horizontal_band",
+        "pattern": "horizontal_band",
+        "placed_blocks": 7,
+        "region": "lower_braid_band",
+        "requested_blocks": 7
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.4424778761061947,
+      "energy_balance_effective_75nm": 0.2668022278595749,
+      "instability_penalty": 0.08571428571428572,
+      "largest_snap_nm": 6.0,
+      "phase2_cluster_count": 4,
+      "residual_load_capacity": 5.26199595627314e-10,
+      "score": 0.30668963556659623,
+      "stable_crack_growth": 0.7696428571428571,
+      "total_crack_surface": 0.4923747276688483,
+      "work_to_target_extension": 0.04146676340341651
+    },
+    "source_variant_index": 12,
+    "status": "ok",
+    "variant_id": "upper_lower_braid_gate_process_zone_v012"
+  },
+  "evaluated_representatives": [
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        ".....222..22222.....",
+        ".....22222222.2222..",
+        ".....2222.....2222..",
+        "....................",
+        ".....2222....2......",
+        ".....222222.222222..",
+        ".....22.22222.......",
+        "...................."
+      ],
+      "design_id": "upper_lower_braid_gate_process_zone_v008_tetris52",
+      "dof_state": {
+        "gate_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_gate"
+          ],
+          "value": 3
+        },
+        "shared_band_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "upper_braid_band",
+            "lower_braid_band",
+            "central_gate"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.31829859552346956,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 6,
+          "region": "upper_braid_band",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_gate",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 7,
+          "region": "lower_braid_band",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.4424778761061947,
+        "energy_balance_effective_75nm": 0.26381429894422265,
+        "instability_penalty": 0.05714285714285714,
+        "largest_snap_nm": 4.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 3.091742710195563e-10,
+        "score": 0.31829859552346956,
+        "stable_crack_growth": 0.7839285714285714,
+        "total_crack_surface": 0.492374727668849,
+        "work_to_target_extension": 0.04105159195932813
+      },
+      "source_variant_index": 8,
+      "status": "ok",
+      "variant_id": "upper_lower_braid_gate_process_zone_v008"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "...2222.22222222....",
+        "...2222....22222....",
+        "...2222......222....",
+        "....................",
+        "............2222....",
+        "...2222222.22222....",
+        "...2..2222...222....",
+        "...................."
+      ],
+      "design_id": "upper_lower_braid_gate_process_zone_v015_tetris52",
+      "dof_state": {
+        "gate_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_gate"
+          ],
+          "value": 4
+        },
+        "shared_band_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "upper_braid_band",
+            "lower_braid_band",
+            "central_gate"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.31645542081635375,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 6,
+          "region": "upper_braid_band",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_gate",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 7,
+          "region": "lower_braid_band",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.4405286343612335,
+        "energy_balance_effective_75nm": 0.2864423544190819,
+        "instability_penalty": 0.07142857142857142,
+        "largest_snap_nm": 5.0,
+        "phase2_cluster_count": 4,
+        "residual_load_capacity": 1.3272388721105817e-10,
+        "score": 0.31645542081635375,
+        "stable_crack_growth": 0.7767857142857143,
+        "total_crack_surface": 0.4945533769063199,
+        "work_to_target_extension": 0.044359038937636285
+      },
+      "source_variant_index": 15,
+      "status": "ok",
+      "variant_id": "upper_lower_braid_gate_process_zone_v015"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "...2222..2222.22....",
+        "...2222....22222....",
+        "...2222....22222....",
+        "....................",
+        "...2........2222....",
+        "...22222222.2222....",
+        "...22...2...2222....",
+        "...................."
+      ],
+      "design_id": "upper_lower_braid_gate_process_zone_v009_tetris52",
+      "dof_state": {
+        "gate_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_gate"
+          ],
+          "value": 4
+        },
+        "shared_band_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "upper_braid_band",
+            "lower_braid_band",
+            "central_gate"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.3160948970804339,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 6,
+          "region": "upper_braid_band",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_gate",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 7,
+          "region": "lower_braid_band",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.43859649122807015,
+        "energy_balance_effective_75nm": 0.2815911353307636,
+        "instability_penalty": 0.08571428571428572,
+        "largest_snap_nm": 6.0,
+        "phase2_cluster_count": 4,
+        "residual_load_capacity": 1.8495928890096233e-10,
+        "score": 0.3160948970804339,
+        "stable_crack_growth": 0.7696428571428571,
+        "total_crack_surface": 0.4967320261437882,
+        "work_to_target_extension": 0.04405910507273864
+      },
+      "source_variant_index": 9,
+      "status": "ok",
+      "variant_id": "upper_lower_braid_gate_process_zone_v009"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "......2222..222222..",
+        ".....2222....22222..",
+        ".....2222....22222..",
+        "....................",
+        ".............2222...",
+        ".....222222.222222..",
+        "..........22222222..",
+        "...................."
+      ],
+      "design_id": "upper_lower_braid_gate_process_zone_v005_tetris52",
+      "dof_state": {
+        "gate_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_gate"
+          ],
+          "value": 4
+        },
+        "shared_band_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "upper_braid_band",
+            "lower_braid_band",
+            "central_gate"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.3158890942694391,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 6,
+          "region": "upper_braid_band",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_gate",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 7,
+          "region": "lower_braid_band",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.4405286343612335,
+        "energy_balance_effective_75nm": 0.2717345498153324,
+        "instability_penalty": 0.07142857142857142,
+        "largest_snap_nm": 5.0,
+        "phase2_cluster_count": 3,
+        "residual_load_capacity": 2.490033529298529e-10,
+        "score": 0.3158890942694391,
+        "stable_crack_growth": 0.7738095238095238,
+        "total_crack_surface": 0.4945533769063222,
+        "work_to_target_extension": 0.04160224210401284
+      },
+      "source_variant_index": 5,
+      "status": "ok",
+      "variant_id": "upper_lower_braid_gate_process_zone_v005"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        ".....2222.2222......",
+        "....2222.22222222...",
+        "....2222.....2222...",
+        "....................",
+        "............2222....",
+        "....22222222.2222...",
+        "......22222222......",
+        "...................."
+      ],
+      "design_id": "upper_lower_braid_gate_process_zone_v019_tetris52",
+      "dof_state": {
+        "gate_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_gate"
+          ],
+          "value": 3
+        },
+        "shared_band_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "upper_braid_band",
+            "lower_braid_band",
+            "central_gate"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.3143756322942504,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 6,
+          "region": "upper_braid_band",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_gate",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 7,
+          "region": "lower_braid_band",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.4444444444444445,
+        "energy_balance_effective_75nm": 0.26452912357589004,
+        "instability_penalty": 0.04285714285714286,
+        "largest_snap_nm": 3.0,
+        "phase2_cluster_count": 3,
+        "residual_load_capacity": 2.502687617432972e-10,
+        "score": 0.3143756322942504,
+        "stable_crack_growth": 0.793956043956044,
+        "total_crack_surface": 0.4901960784313755,
+        "work_to_target_extension": 0.041299583787994816
+      },
+      "source_variant_index": 19,
+      "status": "ok",
+      "variant_id": "upper_lower_braid_gate_process_zone_v019"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        ".......2222.222222..",
+        ".....2222....22222..",
+        ".....2222....22222..",
+        "....................",
+        ".............2222...",
+        ".....22222222.2222..",
+        "......2222..2222....",
+        "...................."
+      ],
+      "design_id": "upper_lower_braid_gate_process_zone_v011_tetris52",
+      "dof_state": {
+        "gate_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_gate"
+          ],
+          "value": 4
+        },
+        "shared_band_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "upper_braid_band",
+            "lower_braid_band",
+            "central_gate"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.3141373824183842,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 6,
+          "region": "upper_braid_band",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_gate",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 7,
+          "region": "lower_braid_band",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.4444444444444445,
+        "energy_balance_effective_75nm": 0.2700322262924098,
+        "instability_penalty": 0.07142857142857142,
+        "largest_snap_nm": 5.0,
+        "phase2_cluster_count": 3,
+        "residual_load_capacity": 1.0525379117156813e-09,
+        "score": 0.3141373824183842,
+        "stable_crack_growth": 0.7767857142857143,
+        "total_crack_surface": 0.4901960784313761,
+        "work_to_target_extension": 0.04177900364737571
+      },
+      "source_variant_index": 11,
+      "status": "ok",
+      "variant_id": "upper_lower_braid_gate_process_zone_v011"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        ".....2222.222222....",
+        "...2222....22222....",
+        "...2222....22222....",
+        "....................",
+        "...222..............",
+        "...2.22222222.22....",
+        "...2222...222222....",
+        "...................."
+      ],
+      "design_id": "upper_lower_braid_gate_process_zone_v003_tetris52",
+      "dof_state": {
+        "gate_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_gate"
+          ],
+          "value": 4
+        },
+        "shared_band_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "upper_braid_band",
+            "lower_braid_band",
+            "central_gate"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.3141220912392166,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 6,
+          "region": "upper_braid_band",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_gate",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 7,
+          "region": "lower_braid_band",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.4424778761061947,
+        "energy_balance_effective_75nm": 0.27259761232539376,
+        "instability_penalty": 0.05714285714285714,
+        "largest_snap_nm": 4.0,
+        "phase2_cluster_count": 3,
+        "residual_load_capacity": 8.284003260946181e-10,
+        "score": 0.3141220912392166,
+        "stable_crack_growth": 0.7949579831932774,
+        "total_crack_surface": 0.4923747276688483,
+        "work_to_target_extension": 0.04251003520550111
+      },
+      "source_variant_index": 3,
+      "status": "ok",
+      "variant_id": "upper_lower_braid_gate_process_zone_v003"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "......2222.2222.....",
+        "...2222.22222222....",
+        "...2222....2222.....",
+        "....................",
+        "...222.......222....",
+        "...2222222.22222....",
+        ".....222222.........",
+        "...................."
+      ],
+      "design_id": "upper_lower_braid_gate_process_zone_v000_tetris52",
+      "dof_state": {
+        "gate_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_gate"
+          ],
+          "value": 3
+        },
+        "shared_band_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "upper_braid_band",
+            "lower_braid_band",
+            "central_gate"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.31407942694887786,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 6,
+          "region": "upper_braid_band",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_gate",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 7,
+          "region": "lower_braid_band",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.4424778761061947,
+        "energy_balance_effective_75nm": 0.27297243832844614,
+        "instability_penalty": 0.04285714285714286,
+        "largest_snap_nm": 3.0,
+        "phase2_cluster_count": 3,
+        "residual_load_capacity": 2.261505804904467e-09,
+        "score": 0.31407942694887786,
+        "stable_crack_growth": 0.8021008403361345,
+        "total_crack_surface": 0.492374727668844,
+        "work_to_target_extension": 0.04232107889888691
+      },
+      "source_variant_index": 0,
+      "status": "ok",
+      "variant_id": "upper_lower_braid_gate_process_zone_v000"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".....2222.22222222..",
+        ".....2222....22222..",
+        ".....2222....222....",
+        "....................",
+        ".....2222.......2...",
+        ".....2222.22222222..",
+        "......2222.22...2...",
+        "...................."
+      ],
+      "design_id": "upper_lower_braid_gate_process_zone_v017_tetris52",
+      "dof_state": {
+        "gate_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_gate"
+          ],
+          "value": 4
+        },
+        "shared_band_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "upper_braid_band",
+            "lower_braid_band",
+            "central_gate"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.3121540367843413,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 6,
+          "region": "upper_braid_band",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_gate",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 7,
+          "region": "lower_braid_band",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.4444444444444445,
+        "energy_balance_effective_75nm": 0.266571367192004,
+        "instability_penalty": 0.07142857142857142,
+        "largest_snap_nm": 5.0,
+        "phase2_cluster_count": 4,
+        "residual_load_capacity": 6.889610033220509e-10,
+        "score": 0.3121540367843413,
+        "stable_crack_growth": 0.7796703296703297,
+        "total_crack_surface": 0.49019607843137397,
+        "work_to_target_extension": 0.0410059095339912
+      },
+      "source_variant_index": 17,
+      "status": "ok",
+      "variant_id": "upper_lower_braid_gate_process_zone_v017"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....22222222.2222...",
+        "....22.22222222.2...",
+        ".....22.......222...",
+        "....................",
+        "....2222......2.....",
+        "....22222.2222222...",
+        "......2222222.......",
+        "...................."
+      ],
+      "design_id": "upper_lower_braid_gate_process_zone_v001_tetris52",
+      "dof_state": {
+        "gate_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_gate"
+          ],
+          "value": 3
+        },
+        "shared_band_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "upper_braid_band",
+            "lower_braid_band",
+            "central_gate"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.3116269837598985,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 6,
+          "region": "upper_braid_band",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_gate",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 7,
+          "region": "lower_braid_band",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.4444444444444445,
+        "energy_balance_effective_75nm": 0.2624326507561603,
+        "instability_penalty": 0.07142857142857142,
+        "largest_snap_nm": 5.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 6.343317570017548e-10,
+        "score": 0.3116269837598985,
+        "stable_crack_growth": 0.7796703296703297,
+        "total_crack_surface": 0.4901960784313763,
+        "work_to_target_extension": 0.041007924234606134
+      },
+      "source_variant_index": 1,
+      "status": "ok",
+      "variant_id": "upper_lower_braid_gate_process_zone_v001"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".......22222.22222..",
+        ".....2222222.22222..",
+        ".....2222.......22..",
+        "....................",
+        ".....22..........2..",
+        ".....222222222.222..",
+        ".....2.22222222.....",
+        "...................."
+      ],
+      "design_id": "upper_lower_braid_gate_process_zone_v014_tetris52",
+      "dof_state": {
+        "gate_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_gate"
+          ],
+          "value": 3
+        },
+        "shared_band_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "upper_braid_band",
+            "lower_braid_band",
+            "central_gate"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.31043468854538914,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 6,
+          "region": "upper_braid_band",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_gate",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 7,
+          "region": "lower_braid_band",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.4444444444444445,
+        "energy_balance_effective_75nm": 0.2629107973149533,
+        "instability_penalty": 0.07142857142857142,
+        "largest_snap_nm": 5.0,
+        "phase2_cluster_count": 4,
+        "residual_load_capacity": 7.202590869198144e-10,
+        "score": 0.31043468854538914,
+        "stable_crack_growth": 0.7796703296703297,
+        "total_crack_surface": 0.49019607843137525,
+        "work_to_target_extension": 0.04092350313826972
+      },
+      "source_variant_index": 14,
+      "status": "ok",
+      "variant_id": "upper_lower_braid_gate_process_zone_v014"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....22222.2.2222....",
+        "...222222.222222....",
+        "...2.......22222....",
+        "....................",
+        "..............22....",
+        "...2222222.22222....",
+        "...22222..2222.2....",
+        "...................."
+      ],
+      "design_id": "upper_lower_braid_gate_process_zone_v018_tetris52",
+      "dof_state": {
+        "gate_width_tuning": {
+          "parameter": "corridor_width",
+          "region_names": [
+            "central_gate"
+          ],
+          "value": 3
+        },
+        "shared_band_x_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "upper_braid_band",
+            "lower_braid_band",
+            "central_gate"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.3097140904447679,
+      "region_allocation": [
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 6,
+          "region": "upper_braid_band",
+          "requested_blocks": 6
+        },
+        {
+          "canonical_pattern": "empty_cluster",
+          "pattern": "empty_cluster",
+          "placed_blocks": 0,
+          "region": "central_gate",
+          "requested_blocks": 0
+        },
+        {
+          "canonical_pattern": "horizontal_band",
+          "pattern": "horizontal_band",
+          "placed_blocks": 7,
+          "region": "lower_braid_band",
+          "requested_blocks": 7
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.4464285714285714,
+        "energy_balance_effective_75nm": 0.2681499948667097,
+        "instability_penalty": 0.04285714285714286,
+        "largest_snap_nm": 3.0,
+        "phase2_cluster_count": 4,
+        "residual_load_capacity": 5.452799819475528e-10,
+        "score": 0.3097140904447679,
+        "stable_crack_growth": 0.7994669509594883,
+        "total_crack_surface": 0.48801742919390106,
+        "work_to_target_extension": 0.041886437008069516
+      },
+      "source_variant_index": 18,
+      "status": "ok",
+      "variant_id": "upper_lower_braid_gate_process_zone_v018"
+    }
+  ],
+  "protocol": "tetris52_paper_v2_cycle_observation_state_v1",
+  "purpose": "Cumulative within-cycle observation record. It may inform later reflections and next-cycle memory, but it does not authorize geometry redesign inside the current cycle.",
+  "role_boundary": {
+    "agent_design": "cycle_boundary_only",
+    "no_within_cycle_redesign": true,
+    "optimizer_action": "select_batches_inside_fixed_compiled_subspace",
+    "reflection_action": "record_and_interpret_evidence_only"
+  },
+  "suspect_or_harmful_features": [
+    "worst-case instability_penalty=0.08571",
+    "worst-case edge_artifact_score=0.4425"
+  ],
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  }
+}

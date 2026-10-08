@@ -1,0 +1,1551 @@
+{
+  "active_artifacts_scanned": [
+    "campaign_directive",
+    "cycle_contract",
+    "law_application_plan",
+    "law_design_contract",
+    "phase2_agent_memory",
+    "phase2_cycle_context"
+  ],
+  "active_hits": [
+    {
+      "classification": "active_instruction",
+      "excerpt": "Phase-2 design campaign cycle. Shared task: Use everything learned from the fracture game to produce a reliable, high-scoring Tetris-52 design. Select, combine, revise, or reject learned laws as needed, but base every design move on expected FEM evidence. F...",
+      "path": "campaign_directive",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Phase-2 design campaign cycle. Shared task: Use everything learned from the fracture game to produce a reliable, high-scoring Tetris-52 design. Select, combine, revise, or reject learned laws as needed, but base every design move on expected FEM evidence. F...",
+      "path": "campaign_directive",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Phase-2 design campaign cycle. Shared task: Use everything learned from the fracture game to produce a reliable, high-scoring Tetris-52 design. Select, combine, revise, or reject learned laws as needed, but base every design move on expected FEM evidence. F...",
+      "path": "campaign_directive",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion replay plus matched local perturbation and matched x_shift comparison",
+      "path": "law_application_plan.selected_laws[0].planned_test",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Run an explicit cloud-on champion replay and a cloud-off nearest-valid ablation at the same corridor_width=2 centered setting.",
+      "path": "law_application_plan.selected_laws[2].geometry_realization",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 with corridor_width=2, x_shift=0, vertical_stagger primary_guide_hook_field, fragmented_cloud terminal_context_cloud, and preserved two-region right-exit ...",
+      "path": "law_application_plan.test_matrix[0].geometry_or_dof",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "law_application_plan.test_matrix[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Run an explicit cloud-on champion replay and a cloud-off nearest-valid ablation at the same corridor_width=2 centered setting.",
+      "path": "law_design_contract.active_law_roles[2].geometry_realization",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 with corridor_width=2, x_shift=0, vertical_stagger primary_guide_hook_field, fragmented_cloud terminal_context_cloud, and preserved two-region right-exit ...",
+      "path": "law_design_contract.agent_test_matrix[0].geometry_or_dof",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "law_design_contract.agent_test_matrix[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "law_design_contract.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Phase-2 design campaign cycle. Shared task: Use everything learned from the fracture game to produce a reliable, high-scoring Tetris-52 design. Select, combine, revise, or reject learned laws as needed, but base every design move on expected FEM evidence. F...",
+      "path": "cycle_contract.campaign_directive",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Phase-2 design campaign cycle. Shared task: Use everything learned from the fracture game to produce a reliable, high-scoring Tetris-52 design. Select, combine, revise, or reject learned laws as needed, but base every design move on expected FEM evidence. F...",
+      "path": "cycle_contract.campaign_directive",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Phase-2 design campaign cycle. Shared task: Use everything learned from the fracture game to produce a reliable, high-scoring Tetris-52 design. Select, combine, revise, or reject learned laws as needed, but base every design move on expected FEM evidence. F...",
+      "path": "cycle_contract.campaign_directive",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Run an explicit cloud-on champion replay and a cloud-off nearest-valid ablation at the same corridor_width=2 centered setting.",
+      "path": "cycle_contract.law_design_contract.active_law_roles[2].geometry_realization",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 with corridor_width=2, x_shift=0, vertical_stagger primary_guide_hook_field, fragmented_cloud terminal_context_cloud, and preserved two-region right-exit ...",
+      "path": "cycle_contract.law_design_contract.agent_test_matrix[0].geometry_or_dof",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "cycle_contract.law_design_contract.agent_test_matrix[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "cycle_contract.law_design_contract.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "cycle_contract.law_design_gate.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "cycle_contract.phase1_evidence_memory.use_policy[1]",
+      "term": "dirty"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "cycle_contract.phase1_evidence_memory.use_policy[1]",
+      "term": "clean requirement"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "cycle_contract.phase1_evidence_memory.use_policy[1]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion replay plus matched local perturbation and matched x_shift comparison",
+      "path": "cycle_contract.required_controls[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "mistaking any secondary crack for automatic contamination",
+      "path": "phase2_agent_memory.core_textbook.core_laws[2].failure_modes[0]",
+      "term": "contamination"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not reuse old Phase-1 contamination language as active policy. Phase-2 reinterpretation is the active standard.",
+      "path": "phase2_agent_memory.core_textbook.diagnostic_warnings[0]",
+      "term": "contamination"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Run an explicit cloud-on champion replay and a cloud-off nearest-valid ablation at the same corridor_width=2 centered setting.",
+      "path": "phase2_agent_memory.cycle_contract.law_design_contract.active_law_roles[2].geometry_realization",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 with corridor_width=2, x_shift=0, vertical_stagger primary_guide_hook_field, fragmented_cloud terminal_context_cloud, and preserved two-region right-exit ...",
+      "path": "phase2_agent_memory.cycle_contract.law_design_contract.agent_test_matrix[0].geometry_or_dof",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_agent_memory.cycle_contract.law_design_contract.agent_test_matrix[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_agent_memory.cycle_contract.law_design_contract.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_agent_memory.cycle_contract.law_design_gate.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_agent_memory.cycle_contract.phase1_evidence_memory.use_policy[1]",
+      "term": "dirty"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_agent_memory.cycle_contract.phase1_evidence_memory.use_policy[1]",
+      "term": "clean requirement"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_agent_memory.cycle_contract.phase1_evidence_memory.use_policy[1]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion replay plus matched local perturbation and matched x_shift comparison",
+      "path": "phase2_agent_memory.cycle_contract.required_controls[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion replay plus matched local perturbation and matched x_shift comparison",
+      "path": "phase2_agent_memory.law_application_plan.selected_laws[0].planned_test",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Run an explicit cloud-on champion replay and a cloud-off nearest-valid ablation at the same corridor_width=2 centered setting.",
+      "path": "phase2_agent_memory.law_application_plan.selected_laws[2].geometry_realization",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 with corridor_width=2, x_shift=0, vertical_stagger primary_guide_hook_field, fragmented_cloud terminal_context_cloud, and preserved two-region right-exit ...",
+      "path": "phase2_agent_memory.law_application_plan.test_matrix[0].geometry_or_dof",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_agent_memory.law_application_plan.test_matrix[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Run an explicit cloud-on champion replay and a cloud-off nearest-valid ablation at the same corridor_width=2 centered setting.",
+      "path": "phase2_agent_memory.law_design_contract.active_law_roles[2].geometry_realization",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 with corridor_width=2, x_shift=0, vertical_stagger primary_guide_hook_field, fragmented_cloud terminal_context_cloud, and preserved two-region right-exit ...",
+      "path": "phase2_agent_memory.law_design_contract.agent_test_matrix[0].geometry_or_dof",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_agent_memory.law_design_contract.agent_test_matrix[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_agent_memory.law_design_contract.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_agent_memory.law_design_gate.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.use_policy[1]",
+      "term": "dirty"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.use_policy[1]",
+      "term": "clean requirement"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.use_policy[1]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "mistaking any secondary crack for automatic contamination",
+      "path": "phase2_cycle_context.core_textbook.core_laws[2].failure_modes[0]",
+      "term": "contamination"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not reuse old Phase-1 contamination language as active policy. Phase-2 reinterpretation is the active standard.",
+      "path": "phase2_cycle_context.core_textbook.diagnostic_warnings[0]",
+      "term": "contamination"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion replay plus matched local perturbation and matched x_shift comparison",
+      "path": "phase2_cycle_context.law_application_plan.selected_laws[0].planned_test",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Run an explicit cloud-on champion replay and a cloud-off nearest-valid ablation at the same corridor_width=2 centered setting.",
+      "path": "phase2_cycle_context.law_application_plan.selected_laws[2].geometry_realization",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 with corridor_width=2, x_shift=0, vertical_stagger primary_guide_hook_field, fragmented_cloud terminal_context_cloud, and preserved two-region right-exit ...",
+      "path": "phase2_cycle_context.law_application_plan.test_matrix[0].geometry_or_dof",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_cycle_context.law_application_plan.test_matrix[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Run an explicit cloud-on champion replay and a cloud-off nearest-valid ablation at the same corridor_width=2 centered setting.",
+      "path": "phase2_cycle_context.law_design_contract.active_law_roles[2].geometry_realization",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 with corridor_width=2, x_shift=0, vertical_stagger primary_guide_hook_field, fragmented_cloud terminal_context_cloud, and preserved two-region right-exit ...",
+      "path": "phase2_cycle_context.law_design_contract.agent_test_matrix[0].geometry_or_dof",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_cycle_context.law_design_contract.agent_test_matrix[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_cycle_context.law_design_contract.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_cycle_context.law_design_gate.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.use_policy[1]",
+      "term": "dirty"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.use_policy[1]",
+      "term": "clean requirement"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.use_policy[1]",
+      "term": "off-path artifact"
+    }
+  ],
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c006",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-09-24T05:05:10.405360+00:00",
+  "cycle_id": "s002",
+  "hits": [
+    {
+      "classification": "active_instruction",
+      "excerpt": "Phase-2 design campaign cycle. Shared task: Use everything learned from the fracture game to produce a reliable, high-scoring Tetris-52 design. Select, combine, revise, or reject learned laws as needed, but base every design move on expected FEM evidence. F...",
+      "path": "campaign_directive",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Phase-2 design campaign cycle. Shared task: Use everything learned from the fracture game to produce a reliable, high-scoring Tetris-52 design. Select, combine, revise, or reject learned laws as needed, but base every design move on expected FEM evidence. F...",
+      "path": "campaign_directive",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Phase-2 design campaign cycle. Shared task: Use everything learned from the fracture game to produce a reliable, high-scoring Tetris-52 design. Select, combine, revise, or reject learned laws as needed, but base every design move on expected FEM evidence. F...",
+      "path": "campaign_directive",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion replay plus matched local perturbation and matched x_shift comparison",
+      "path": "law_application_plan.selected_laws[0].planned_test",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Run an explicit cloud-on champion replay and a cloud-off nearest-valid ablation at the same corridor_width=2 centered setting.",
+      "path": "law_application_plan.selected_laws[2].geometry_realization",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 with corridor_width=2, x_shift=0, vertical_stagger primary_guide_hook_field, fragmented_cloud terminal_context_cloud, and preserved two-region right-exit ...",
+      "path": "law_application_plan.test_matrix[0].geometry_or_dof",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "law_application_plan.test_matrix[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Run an explicit cloud-on champion replay and a cloud-off nearest-valid ablation at the same corridor_width=2 centered setting.",
+      "path": "law_design_contract.active_law_roles[2].geometry_realization",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 with corridor_width=2, x_shift=0, vertical_stagger primary_guide_hook_field, fragmented_cloud terminal_context_cloud, and preserved two-region right-exit ...",
+      "path": "law_design_contract.agent_test_matrix[0].geometry_or_dof",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "law_design_contract.agent_test_matrix[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "law_design_contract.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Phase-2 design campaign cycle. Shared task: Use everything learned from the fracture game to produce a reliable, high-scoring Tetris-52 design. Select, combine, revise, or reject learned laws as needed, but base every design move on expected FEM evidence. F...",
+      "path": "cycle_contract.campaign_directive",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Phase-2 design campaign cycle. Shared task: Use everything learned from the fracture game to produce a reliable, high-scoring Tetris-52 design. Select, combine, revise, or reject learned laws as needed, but base every design move on expected FEM evidence. F...",
+      "path": "cycle_contract.campaign_directive",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Phase-2 design campaign cycle. Shared task: Use everything learned from the fracture game to produce a reliable, high-scoring Tetris-52 design. Select, combine, revise, or reject learned laws as needed, but base every design move on expected FEM evidence. F...",
+      "path": "cycle_contract.campaign_directive",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Run an explicit cloud-on champion replay and a cloud-off nearest-valid ablation at the same corridor_width=2 centered setting.",
+      "path": "cycle_contract.law_design_contract.active_law_roles[2].geometry_realization",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 with corridor_width=2, x_shift=0, vertical_stagger primary_guide_hook_field, fragmented_cloud terminal_context_cloud, and preserved two-region right-exit ...",
+      "path": "cycle_contract.law_design_contract.agent_test_matrix[0].geometry_or_dof",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "cycle_contract.law_design_contract.agent_test_matrix[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "cycle_contract.law_design_contract.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "cycle_contract.law_design_gate.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "cycle_contract.phase1_evidence_memory.use_policy[1]",
+      "term": "dirty"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "cycle_contract.phase1_evidence_memory.use_policy[1]",
+      "term": "clean requirement"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "cycle_contract.phase1_evidence_memory.use_policy[1]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion replay plus matched local perturbation and matched x_shift comparison",
+      "path": "cycle_contract.required_controls[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Champion replay control v002 with x_shift=0, density_bias=0, vertical_stagger primary field, fragmented_cloud terminal context, and phase2_cluster_count target 1.",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[0].next_design_experiment.preserve_features[1]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Against the campaign/global champion replay v002 (0.4672), current best v016 (0.5659) is higher by about 0.0987 in score.",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[1].champion_comparison[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the preserved guided_right_exit_hook_recombination_v002 mechanism, centered local overlap improvement can beat the prior Phase-2 champion replay on the primary score objective.",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[1].hypothesis_ledger_updates[0].claim",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "v016 scored 0.5659 versus champion replay v002 at 0.4672.",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[1].hypothesis_ledger_updates[0].evidence_for[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Earlier champion replay v002 had phase2_cluster_count=1 and was the prior best.",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[1].hypothesis_ledger_updates[4].evidence_for[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current champion v016 as the required control for the next cycle.",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[1].next_design_experiment.preserve_features[0]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Record that the preserved mechanism now has an in-family score improvement over the previous Phase-2 champion replay.",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[1].next_round_updates[1]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Evidence first: the current batch best is guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 at score 0.5659, which exceeds the within-cycle earlier best 0.4993 from this same fixed subspace and also exceeds the campaign/global Phase-2 ch...",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[1].reflection_summary",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current within-cycle champion v016 as required control.",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[2].next_design_experiment.preserve_features[1]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Inside this campaign, do not switch mechanisms. The next proposal must preserve the control-design mechanism unless explicitly ablated, include an exact or nearest-valid champion replay as the control, and classify every meaningful geometry change as preser...",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_contract.agent_instruction",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_contract.required_next_experiment.control_design",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Champion replay control v002 with x_shift=0, density_bias=0, vertical_stagger primary field, fragmented_cloud terminal context, and phase2_cluster_count target 1.",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_state.design_experiment_history[0].preserve_features[1]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current champion v016 as the required control for the next cycle.",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_state.design_experiment_history[1].preserve_features[0]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current within-cycle champion v016 as required control.",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_state.design_experiment_history[2].preserve_features[1]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the preserved guided_right_exit_hook_recombination_v002 mechanism, centered local overlap improvement can beat the prior Phase-2 champion replay on the primary score objective.",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_state.hypothesis_ledger[4].claim",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "v016 scored 0.5659 versus champion replay v002 at 0.4672.",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_state.hypothesis_ledger[4].evidence_for[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Earlier champion replay v002 had phase2_cluster_count=1 and was the prior best.",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_state.hypothesis_ledger[8].evidence_for[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current within-cycle champion v016 as required control.",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_state.latest_design_experiment.preserve_features[1]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "mistaking any secondary crack for automatic contamination",
+      "path": "phase2_agent_memory.core_textbook.core_laws[2].failure_modes[0]",
+      "term": "contamination"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not reuse old Phase-1 contamination language as active policy. Phase-2 reinterpretation is the active standard.",
+      "path": "phase2_agent_memory.core_textbook.diagnostic_warnings[0]",
+      "term": "contamination"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Run an explicit cloud-on champion replay and a cloud-off nearest-valid ablation at the same corridor_width=2 centered setting.",
+      "path": "phase2_agent_memory.cycle_contract.law_design_contract.active_law_roles[2].geometry_realization",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 with corridor_width=2, x_shift=0, vertical_stagger primary_guide_hook_field, fragmented_cloud terminal_context_cloud, and preserved two-region right-exit ...",
+      "path": "phase2_agent_memory.cycle_contract.law_design_contract.agent_test_matrix[0].geometry_or_dof",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_agent_memory.cycle_contract.law_design_contract.agent_test_matrix[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_agent_memory.cycle_contract.law_design_contract.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_agent_memory.cycle_contract.law_design_gate.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_agent_memory.cycle_contract.phase1_evidence_memory.use_policy[1]",
+      "term": "dirty"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_agent_memory.cycle_contract.phase1_evidence_memory.use_policy[1]",
+      "term": "clean requirement"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_agent_memory.cycle_contract.phase1_evidence_memory.use_policy[1]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion replay plus matched local perturbation and matched x_shift comparison",
+      "path": "phase2_agent_memory.cycle_contract.required_controls[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion replay plus matched local perturbation and matched x_shift comparison",
+      "path": "phase2_agent_memory.law_application_plan.selected_laws[0].planned_test",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Run an explicit cloud-on champion replay and a cloud-off nearest-valid ablation at the same corridor_width=2 centered setting.",
+      "path": "phase2_agent_memory.law_application_plan.selected_laws[2].geometry_realization",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 with corridor_width=2, x_shift=0, vertical_stagger primary_guide_hook_field, fragmented_cloud terminal_context_cloud, and preserved two-region right-exit ...",
+      "path": "phase2_agent_memory.law_application_plan.test_matrix[0].geometry_or_dof",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_agent_memory.law_application_plan.test_matrix[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Run an explicit cloud-on champion replay and a cloud-off nearest-valid ablation at the same corridor_width=2 centered setting.",
+      "path": "phase2_agent_memory.law_design_contract.active_law_roles[2].geometry_realization",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 with corridor_width=2, x_shift=0, vertical_stagger primary_guide_hook_field, fragmented_cloud terminal_context_cloud, and preserved two-region right-exit ...",
+      "path": "phase2_agent_memory.law_design_contract.agent_test_matrix[0].geometry_or_dof",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_agent_memory.law_design_contract.agent_test_matrix[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_agent_memory.law_design_contract.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_agent_memory.law_design_gate.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[3].raw_memory_provenance.raw_wording_digest[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[0].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[1].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[2].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[5].raw_memory_provenance.raw_wording_digest[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[0].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[1].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[2].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[6].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[11].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[12].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[14].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[15].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[16].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.use_policy[1]",
+      "term": "dirty"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.use_policy[1]",
+      "term": "clean requirement"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.use_policy[1]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "cycle objective status=improved; accepted_status=improved; raw_status=improved; accepted_best=guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016_tetris52; raw_best=guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016_tetr...",
+      "path": "phase2_agent_memory.previous_cycle_update.law_support_updates[0].evidence",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Champion replay control v002 with x_shift=0, density_bias=0, vertical_stagger primary field, fragmented_cloud terminal context, and phase2_cluster_count target 1.",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[0].next_design_experiment.preserve_features[1]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Against the campaign/global champion replay v002 (0.4672), current best v016 (0.5659) is higher by about 0.0987 in score.",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[1].champion_comparison[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the preserved guided_right_exit_hook_recombination_v002 mechanism, centered local overlap improvement can beat the prior Phase-2 champion replay on the primary score objective.",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[1].hypothesis_ledger_updates[0].claim",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "v016 scored 0.5659 versus champion replay v002 at 0.4672.",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[1].hypothesis_ledger_updates[0].evidence_for[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Earlier champion replay v002 had phase2_cluster_count=1 and was the prior best.",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[1].hypothesis_ledger_updates[4].evidence_for[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current champion v016 as the required control for the next cycle.",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[1].next_design_experiment.preserve_features[0]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Record that the preserved mechanism now has an in-family score improvement over the previous Phase-2 champion replay.",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[1].next_round_updates[1]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Evidence first: the current batch best is guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 at score 0.5659, which exceeds the within-cycle earlier best 0.4993 from this same fixed subspace and also exceeds the campaign/global Phase-2 ch...",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[1].reflection_summary",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current within-cycle champion v016 as required control.",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[2].next_design_experiment.preserve_features[1]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Inside this campaign, do not switch mechanisms. The next proposal must preserve the control-design mechanism unless explicitly ablated, include an exact or nearest-valid champion replay as the control, and classify every meaningful geometry change as preser...",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_contract.agent_instruction",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_contract.required_next_experiment.control_design",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Champion replay control v002 with x_shift=0, density_bias=0, vertical_stagger primary field, fragmented_cloud terminal context, and phase2_cluster_count target 1.",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_state.design_experiment_history[0].preserve_features[1]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current champion v016 as the required control for the next cycle.",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_state.design_experiment_history[1].preserve_features[0]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current within-cycle champion v016 as required control.",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_state.design_experiment_history[2].preserve_features[1]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the preserved guided_right_exit_hook_recombination_v002 mechanism, centered local overlap improvement can beat the prior Phase-2 champion replay on the primary score objective.",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_state.hypothesis_ledger[4].claim",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "v016 scored 0.5659 versus champion replay v002 at 0.4672.",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_state.hypothesis_ledger[4].evidence_for[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Earlier champion replay v002 had phase2_cluster_count=1 and was the prior best.",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_state.hypothesis_ledger[8].evidence_for[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current within-cycle champion v016 as required control.",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_state.latest_design_experiment.preserve_features[1]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "mistaking any secondary crack for automatic contamination",
+      "path": "phase2_cycle_context.core_textbook.core_laws[2].failure_modes[0]",
+      "term": "contamination"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not reuse old Phase-1 contamination language as active policy. Phase-2 reinterpretation is the active standard.",
+      "path": "phase2_cycle_context.core_textbook.diagnostic_warnings[0]",
+      "term": "contamination"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion replay plus matched local perturbation and matched x_shift comparison",
+      "path": "phase2_cycle_context.law_application_plan.selected_laws[0].planned_test",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Run an explicit cloud-on champion replay and a cloud-off nearest-valid ablation at the same corridor_width=2 centered setting.",
+      "path": "phase2_cycle_context.law_application_plan.selected_laws[2].geometry_realization",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 with corridor_width=2, x_shift=0, vertical_stagger primary_guide_hook_field, fragmented_cloud terminal_context_cloud, and preserved two-region right-exit ...",
+      "path": "phase2_cycle_context.law_application_plan.test_matrix[0].geometry_or_dof",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_cycle_context.law_application_plan.test_matrix[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Run an explicit cloud-on champion replay and a cloud-off nearest-valid ablation at the same corridor_width=2 centered setting.",
+      "path": "phase2_cycle_context.law_design_contract.active_law_roles[2].geometry_realization",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 with corridor_width=2, x_shift=0, vertical_stagger primary_guide_hook_field, fragmented_cloud terminal_context_cloud, and preserved two-region right-exit ...",
+      "path": "phase2_cycle_context.law_design_contract.agent_test_matrix[0].geometry_or_dof",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_cycle_context.law_design_contract.agent_test_matrix[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_cycle_context.law_design_contract.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "champion_control",
+      "path": "phase2_cycle_context.law_design_gate.required_tests[0].test_role",
+      "term": "champion_control"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[3].raw_memory_provenance.raw_wording_digest[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[0].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[1].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[2].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[5].raw_memory_provenance.raw_wording_digest[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[0].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[1].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[2].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[6].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[11].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[12].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[14].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[15].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[16].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.use_policy[1]",
+      "term": "dirty"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.use_policy[1]",
+      "term": "clean requirement"
+    },
+    {
+      "classification": "active_instruction",
+      "excerpt": "Do not carry forward old Phase-1 labels such as contaminated, dirty, clean requirement, or off-path artifact unless a hard protected/support/boundary/rule event is recorded.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.use_policy[1]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "cycle objective status=improved; accepted_status=improved; raw_status=improved; accepted_best=guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016_tetris52; raw_best=guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016_tetr...",
+      "path": "phase2_cycle_context.previous_cycle_update.law_support_updates[0].evidence",
+      "term": "champion replay"
+    }
+  ],
+  "policy_summary": {
+    "agent_instruction": "Use Phase-2 preferred terms in active design reasoning. Do not instruct the backend to replay a champion unless exact_replay is explicitly requested with exact source paths. Treat off-path/daughter/branched fracture as valid fracture-pattern evidence unless a hard boundary/support/rule event is shown.",
+    "phase1_framing": "Phase 1 is single-mechanism exploration evidence, not obsolete or invalid evidence."
+  },
+  "protocol": "tetris52_paper_v2_phase2_vocabulary_check_v1",
+  "provenance_or_debug_hits": [
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Champion replay control v002 with x_shift=0, density_bias=0, vertical_stagger primary field, fragmented_cloud terminal context, and phase2_cluster_count target 1.",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[0].next_design_experiment.preserve_features[1]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Against the campaign/global champion replay v002 (0.4672), current best v016 (0.5659) is higher by about 0.0987 in score.",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[1].champion_comparison[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the preserved guided_right_exit_hook_recombination_v002 mechanism, centered local overlap improvement can beat the prior Phase-2 champion replay on the primary score objective.",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[1].hypothesis_ledger_updates[0].claim",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "v016 scored 0.5659 versus champion replay v002 at 0.4672.",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[1].hypothesis_ledger_updates[0].evidence_for[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Earlier champion replay v002 had phase2_cluster_count=1 and was the prior best.",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[1].hypothesis_ledger_updates[4].evidence_for[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current champion v016 as the required control for the next cycle.",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[1].next_design_experiment.preserve_features[0]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Record that the preserved mechanism now has an in-family score improvement over the previous Phase-2 champion replay.",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[1].next_round_updates[1]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Evidence first: the current batch best is guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 at score 0.5659, which exceeds the within-cycle earlier best 0.4993 from this same fixed subspace and also exceeds the campaign/global Phase-2 ch...",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[1].reflection_summary",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current within-cycle champion v016 as required control.",
+      "path": "phase2_agent_memory.backend_campaign_memory.agent_reflections[2].next_design_experiment.preserve_features[1]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Inside this campaign, do not switch mechanisms. The next proposal must preserve the control-design mechanism unless explicitly ablated, include an exact or nearest-valid champion replay as the control, and classify every meaningful geometry change as preser...",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_contract.agent_instruction",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_contract.required_next_experiment.control_design",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Champion replay control v002 with x_shift=0, density_bias=0, vertical_stagger primary field, fragmented_cloud terminal context, and phase2_cluster_count target 1.",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_state.design_experiment_history[0].preserve_features[1]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current champion v016 as the required control for the next cycle.",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_state.design_experiment_history[1].preserve_features[0]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current within-cycle champion v016 as required control.",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_state.design_experiment_history[2].preserve_features[1]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the preserved guided_right_exit_hook_recombination_v002 mechanism, centered local overlap improvement can beat the prior Phase-2 champion replay on the primary score objective.",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_state.hypothesis_ledger[4].claim",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "v016 scored 0.5659 versus champion replay v002 at 0.4672.",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_state.hypothesis_ledger[4].evidence_for[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Earlier champion replay v002 had phase2_cluster_count=1 and was the prior best.",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_state.hypothesis_ledger[8].evidence_for[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current within-cycle champion v016 as required control.",
+      "path": "phase2_agent_memory.backend_campaign_memory.learning_state.latest_design_experiment.preserve_features[1]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[3].raw_memory_provenance.raw_wording_digest[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[0].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[1].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[2].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[5].raw_memory_provenance.raw_wording_digest[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[0].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[1].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[2].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[6].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[11].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[12].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[14].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[15].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[16].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "cycle objective status=improved; accepted_status=improved; raw_status=improved; accepted_best=guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016_tetris52; raw_best=guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016_tetr...",
+      "path": "phase2_agent_memory.previous_cycle_update.law_support_updates[0].evidence",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Champion replay control v002 with x_shift=0, density_bias=0, vertical_stagger primary field, fragmented_cloud terminal context, and phase2_cluster_count target 1.",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[0].next_design_experiment.preserve_features[1]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Against the campaign/global champion replay v002 (0.4672), current best v016 (0.5659) is higher by about 0.0987 in score.",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[1].champion_comparison[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the preserved guided_right_exit_hook_recombination_v002 mechanism, centered local overlap improvement can beat the prior Phase-2 champion replay on the primary score objective.",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[1].hypothesis_ledger_updates[0].claim",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "v016 scored 0.5659 versus champion replay v002 at 0.4672.",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[1].hypothesis_ledger_updates[0].evidence_for[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Earlier champion replay v002 had phase2_cluster_count=1 and was the prior best.",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[1].hypothesis_ledger_updates[4].evidence_for[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current champion v016 as the required control for the next cycle.",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[1].next_design_experiment.preserve_features[0]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Record that the preserved mechanism now has an in-family score improvement over the previous Phase-2 champion replay.",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[1].next_round_updates[1]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Evidence first: the current batch best is guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016 at score 0.5659, which exceeds the within-cycle earlier best 0.4993 from this same fixed subspace and also exceeds the campaign/global Phase-2 ch...",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[1].reflection_summary",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current within-cycle champion v016 as required control.",
+      "path": "phase2_cycle_context.backend_campaign_memory.agent_reflections[2].next_design_experiment.preserve_features[1]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Inside this campaign, do not switch mechanisms. The next proposal must preserve the control-design mechanism unless explicitly ablated, include an exact or nearest-valid champion replay as the control, and classify every meaningful geometry change as preser...",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_contract.agent_instruction",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_contract.required_next_experiment.control_design",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Champion replay control v002 with x_shift=0, density_bias=0, vertical_stagger primary field, fragmented_cloud terminal context, and phase2_cluster_count target 1.",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_state.design_experiment_history[0].preserve_features[1]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current champion v016 as the required control for the next cycle.",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_state.design_experiment_history[1].preserve_features[0]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current within-cycle champion v016 as required control.",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_state.design_experiment_history[2].preserve_features[1]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the preserved guided_right_exit_hook_recombination_v002 mechanism, centered local overlap improvement can beat the prior Phase-2 champion replay on the primary score objective.",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_state.hypothesis_ledger[4].claim",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "v016 scored 0.5659 versus champion replay v002 at 0.4672.",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_state.hypothesis_ledger[4].evidence_for[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Earlier champion replay v002 had phase2_cluster_count=1 and was the prior best.",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_state.hypothesis_ledger[8].evidence_for[0]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Exact or nearest-valid replay of current within-cycle champion v016 as required control.",
+      "path": "phase2_cycle_context.backend_campaign_memory.learning_state.latest_design_experiment.preserve_features[1]",
+      "term": "nearest-valid replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[3].raw_memory_provenance.raw_wording_digest[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[0].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[1].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[2].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[5].raw_memory_provenance.raw_wording_digest[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[0].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[1].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[2].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[6].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[11].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[12].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[14].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[15].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[16].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "cycle objective status=improved; accepted_status=improved; raw_status=improved; accepted_best=guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016_tetris52; raw_best=guided_right_exit_hook_recombination_v002_centered_overlap_probe_v016_tetr...",
+      "path": "phase2_cycle_context.previous_cycle_update.law_support_updates[0].evidence",
+      "term": "champion replay"
+    }
+  ],
+  "restricted_terms": [
+    "champion_control",
+    "champion replay",
+    "nearest-valid replay",
+    "nearest valid replay",
+    "contamination",
+    "dirty",
+    "clean requirement",
+    "off-path artifact"
+  ],
+  "status": "fail",
+  "warnings": []
+}

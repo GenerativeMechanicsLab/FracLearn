@@ -1,0 +1,37 @@
+{
+  "cases": [
+    {
+      "episode_id": "diag_phase1_open070_d10_xm20_r1s60",
+      "exact_final_deleted_element_ids_available": false,
+      "exact_full_accepted_response_history_available": false,
+      "exact_per_state_element_damage_available": false,
+      "exact_separate_top_bottom_reactions_available": false,
+      "expected_historical_directory": "archive://fem-source/test/fem_cst_patch/material_design_game/episodes/diag_phase1_open070_d10_xm20_r1s60",
+      "historical_directory_present": false,
+      "surviving_exact_evidence": [
+        "aggregate response and crack metrics",
+        "ramp-end and final energy landmarks rounded to 0.01 fJ",
+        "energy-balance numerator and measured G_balance",
+        "tracked final crack-path figure"
+      ]
+    },
+    {
+      "episode_id": "diag_phase2_open070_d10_xm20_r1s60",
+      "exact_final_deleted_element_ids_available": false,
+      "exact_full_accepted_response_history_available": false,
+      "exact_per_state_element_damage_available": false,
+      "exact_separate_top_bottom_reactions_available": false,
+      "expected_historical_directory": "archive://fem-source/test/fem_cst_patch/material_design_game/episodes/diag_phase2_open070_d10_xm20_r1s60",
+      "historical_directory_present": false,
+      "surviving_exact_evidence": [
+        "aggregate response and crack metrics",
+        "ramp-end and final energy landmarks rounded to 0.01 fJ",
+        "energy-balance numerator and measured G_balance",
+        "tracked final crack-path figure"
+      ]
+    }
+  ],
+  "policy": "No later run is substituted for a missing historical response or damage state.",
+  "shared_mesh_exception": "A later same-protocol archive is used only for undeformed geometry/connectivity after exact protocol and mesh-count checks.",
+  "status": "partial_historical_raw_availability"
+}

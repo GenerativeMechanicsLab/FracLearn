@@ -1,0 +1,56 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "runner",
+  "can_feed_agent": true,
+  "contract_reasons": [
+    "No prior learning contract is available for this first cycle."
+  ],
+  "contract_verdict": "contract_pass",
+  "geometry_repair_loop": {
+    "attempt_count": 2,
+    "final_valid_variant_count": 24,
+    "mechanism": "bounded_agent_geometry_revisions_inside_run_round",
+    "revision_records": [
+      {
+        "accepted": true,
+        "after_valid_variants": 24,
+        "before_valid_variants": 12,
+        "rejection_reason": "",
+        "revision_dir": "geometry_revisions/revision_000",
+        "revision_index": 0,
+        "revision_level": "geometry_repair",
+        "revision_reason": "The previous proposal failed because the shared x_shift=1 branch pushed primary_right_exit_field out of bounds (x=[9,20]) in every failing variant. The secondary region was already constructible. This revision preserves the mechanism and the width ablation logic, but removes the non-executable x_shift DOF and slightly broadens/recenters the primary window leftward so all declared states remain in bounds and the 13-block recipe is easier to pack.",
+        "schema_repair_count": 0,
+        "what_changed": [
+          "Removed the field_recentering x_shift DOF entirely because its x_shift=1 state was deterministically out of bounds.",
+          "Preserved the throat_width corridor_width DOF as the sole executable diagnostic branch with values [2,3].",
+          "Broadened and recentered primary_right_exit_field from x_range [8,19] to [7,18] while keeping y_range [2,7] and block budget 8.",
+          "Kept interior_stagger_ladder_band at block budget 5 but shifted its window slightly left from x_range [7,16] to [6,15] to preserve overlap after primary recentering.",
+          "Kept the two-region 8+5 budget split and original pattern identities."
+        ]
+      }
+    ]
+  },
+  "min_valid_variants": 24,
+  "protocol": "tetris52_paper_v2_geometry_gate_v1",
+  "reasons": [],
+  "region_placement_failure_summary": [],
+  "repair_guidance": [
+    "Preserve the mechanism if it is still expressible; repair only geometry/subspace.",
+    "Use region_placement_failure_summary to broaden failing regions, rebalance budgets, add flexible shapes, or separate competing regions.",
+    "If constrained-first and recipe-order attempts fail in different regions, treat the recipe as over-constrained rather than as a single ordering bug.",
+    "Do not send the family to FEM until the geometry gate is ready_for_fem."
+  ],
+  "round_dir": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s004/round_000",
+  "should_run_fem": true,
+  "source_files": {
+    "compiled": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s004/round_000/compiled_variants.json",
+    "geometry_feedback": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s004/round_000/geometry_mock_feedback.json",
+    "revision_history": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s004/round_000/geometry_revision_history.json",
+    "validation_report": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c009_s004/round_000/validation_report.json"
+  },
+  "status": "ready_for_fem",
+  "valid_variant_count": 24,
+  "validity_rate": 1.0,
+  "variant_count": 24
+}

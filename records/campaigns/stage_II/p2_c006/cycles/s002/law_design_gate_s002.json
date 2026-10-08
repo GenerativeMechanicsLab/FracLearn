@@ -1,0 +1,63 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c006",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-11T17:12:40.259090+00:00",
+  "cycle_id": "s002",
+  "protocol": "tetris52_paper_v2_phase2_law_design_gate_v1",
+  "reasons": [],
+  "required_tests": [
+    {
+      "minimum_required": true,
+      "purpose": "keep the previous accepted champion or current baseline available for comparison when feasible",
+      "test_role": "champion_control"
+    },
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "Score exceeds the control while keeping off_path_penalty and daughter_crack_score at 0 and without reducing total_crack_surface or stable_crack_growth materially.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": false,
+      "purpose": "A local perturbation or matched placement variant equals or beats 0.5659, or lands within 0.005 while reducing edge_artifact_score and/or instability_penalty.",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "design_role": "validity",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "minimum_required": true,
+      "purpose": "The ablation produces a decisive interpretation: either cloud-off matches the on-state within the near-equal window with equal-or-better artifact/stability behavior, or cloud-on clearly outperforms off-state and is retained as a causal feature.",
+      "test_role": "ablation"
+    },
+    {
+      "design_role": "diagnostic",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": false,
+      "purpose": "Ranking remains consistent under score-first plus artifact/stability audit, allowing a clear champion or near-equal cleaner result.",
+      "test_role": "diagnostic_control"
+    }
+  ],
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Secondary fracture would be artifact_secondary_fracture only if FEM reports a hard boundary/support/rule event or explicit invalid fracture into protected/support/boundary regions.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "none",
+    "productive_if": "A new descendant would be considered productive_secondary_fracture only if daughter/off-path activity appears without hard invalid events and FEM shows that the alternate path increases score through useful stress redistribution or crack-surface spending while preserving acceptable target progress and reliability relative to the control."
+  },
+  "status": "pass",
+  "warnings": []
+}

@@ -1,0 +1,479 @@
+{
+  "active_law_roles": [
+    {
+      "controlled_region_or_dof": "right_exit_branch_channel local realization with champion anchor density_bias=-1 and y_shift=-1 preserved",
+      "design_role": "primary_productive",
+      "expected_fem_signature": "score exceeds 0.5333 or comes within about 0.005 while total_crack_surface and/or work_to_target_extension improve, target_progress stays near 1.0, off_path_penalty stays near 0, daughter_crack_score stays near 0, and residual_load_capacity remains in the recovered regime rather than collapsing toward v020/v008-like values.",
+      "failure_condition": "Residual collapse, fall in target_progress, or reversion to branch-bearing bypass behavior despite any crack-surface gain.",
+      "geometry_realization": "Keep the champion branch-channel anchor intact and locally thicken/redistribute occupancy within the allowed right_exit_branch_channel footprint to raise interaction length near the guided exit without opening a freer bypass lane.",
+      "law_id": "core_law_guided_main_path_interaction",
+      "mechanics_role": "The champion's best evidence is clean target-reaching with high residual/work support, so the main productive job is to preserve that guided admissible crack route while trying to increase useful interaction length.",
+      "required_test_role": "primary_law_probe",
+      "success_condition": "Higher score, or near-equal score with clearly lower edge_artifact_score or instability_penalty, without losing the champion clean-path signature and residual/work support."
+    },
+    {
+      "controlled_region_or_dof": "terminal_vertical_recentering y_shift in right_exit_branch_channel",
+      "design_role": "secondary_productive",
+      "expected_fem_signature": "If recentering helps, a y_shift=0 descendant should come within about 0.005 of the champion or beat it while improving edge_artifact_score and/or instability_penalty without dropping residual_load_capacity severely. If recentering hurts, score or residual/work should regress toward the weaker y_shift=0 realizations already observed.",
+      "failure_condition": "Any repeat of the current y_shift=0 pattern: better local edge terms but materially lower score and much weaker residual/work support than v012.",
+      "geometry_realization": "Run one matched small recentering ablation from y_shift=-1 to y_shift=0 while keeping the rest of the champion family identity as close as possible, to test whether the better edge/instability behavior seen in some y_shift=0 rows can be recovered without losing residual/work support.",
+      "law_id": "core_law_realized_interaction_field",
+      "mechanics_role": "Observed outcomes changed strongly with small y and density shifts, so placement/realization remains a first-order mechanics variable inside this family.",
+      "required_test_role": "ablation",
+      "success_condition": "Score parity or improvement with better edge/path quality and no major residual/work collapse."
+    },
+    {
+      "controlled_region_or_dof": "batch-selection logic across all proposed variants",
+      "design_role": "secondary_productive",
+      "expected_fem_signature": "A real improvement will show either higher score or near-equal score with documented artifact/stability benefit; isolated gains in crack surface or residual capacity without score/path support will not validate the move.",
+      "failure_condition": "Promotion of a descendant because of one flattering submetric despite lower score and poorer fracture-path interpretation.",
+      "geometry_realization": "Use score as primary acceptance criterion, then audit total_crack_surface, residual_load_capacity, edge_artifact_score, instability_penalty, and path-quality terms together.",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "mechanics_role": "The current evidence explicitly warns against optimizing residual capacity, crack surface, or cleanliness in isolation.",
+      "required_test_role": "diagnostic_control",
+      "success_condition": "The selected next champion improves score or qualifies under the within-0.005 cleaner-near-equal rule."
+    },
+    {
+      "controlled_region_or_dof": "channel_release_bias density_bias in right_exit_branch_channel, held at -1 for the main probe and contrasted only through preserved evidence/control interpretation",
+      "design_role": "validity",
+      "expected_fem_signature": "Useful secondary fracture would require score at least matching the champion neighborhood with supportive residual/work improvement and without strong off_path_penalty/daughter evidence. More likely, renewed secondary activity will correlate with functional_bypass_fracture and weaker full-score balance.",
+      "failure_condition": "Any branch-bearing descendant resembling v021, v006, v017, v001, or v003 in off-path and daughter signatures.",
+      "geometry_realization": "Do not broaden the next search around branch-permitting release; instead preserve the branch-limiting champion setting as default and interpret any incidental secondary activity against the control signature.",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "mechanics_role": "Branch-bearing rows repeatedly scored below the champion and remained bypass-dominated, so secondary activity must be treated as an explicit unresolved diagnostic rather than a default ingredient.",
+      "required_test_role": "ablation",
+      "success_condition": "No need for secondary activity in the winner, or a rare branch-bearing row that clearly outperforms the champion under the metric hierarchy."
+    }
+  ],
+  "agent_test_matrix": [
+    {
+      "expected_score_terms": [
+        "score",
+        "target_progress",
+        "off_path_penalty",
+        "daughter_crack_score",
+        "residual_load_capacity",
+        "work_to_target_extension",
+        "edge_artifact_score",
+        "instability_penalty",
+        "total_crack_surface"
+      ],
+      "failure_condition": "If the compiled control cannot preserve the champion signature closely enough to act as the anchor, the subspace is not diagnostic and should not be trusted for local refinement conclusions.",
+      "geometry_or_dof": "Exact in-subspace diagnostic control of mid_right_guided_localized_branch_channel_v012 geometry family with y_shift=-1 and density_bias=-1 preserved",
+      "law_id": "baseline",
+      "test_role": "diagnostic_control"
+    },
+    {
+      "expected_score_terms": [
+        "score",
+        "total_crack_surface",
+        "residual_load_capacity",
+        "work_to_target_extension",
+        "edge_artifact_score",
+        "instability_penalty"
+      ],
+      "failure_condition": "Score falls materially below the champion without a clear artifact/stability benefit, or path-quality terms regress toward bypass.",
+      "geometry_or_dof": "Champion-anchored local realization perturbation inside right_exit_branch_channel with y_shift=-1 and density_bias=-1 fixed",
+      "law_id": "core_law_guided_main_path_interaction",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "expected_score_terms": [
+        "score",
+        "edge_artifact_score",
+        "instability_penalty",
+        "residual_load_capacity",
+        "target_progress"
+      ],
+      "failure_condition": "y_shift=0 variant repeats the known pattern of lower score or residual/work collapse relative to the anchor.",
+      "geometry_or_dof": "Matched y_shift ablation from -1 to 0 with all other champion-defining ingredients preserved as closely as valid compilation allows",
+      "law_id": "core_law_realized_interaction_field",
+      "test_role": "ablation"
+    }
+  ],
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c014",
+  "can_feed_agent": true,
+  "champion_reference_use": {
+    "active_reference_mode": "both",
+    "exact_replay_requested": false,
+    "exact_replay_source_path": "",
+    "expected_fem_signature": "A successful next-cycle descendant should beat the cycle reference score 0.5333 or come within about 0.005 while improving edge_artifact_score or instability_penalty, and should move toward the campaign champion by raising total_crack_surface and/or residual_load_capacity without reintroducing bypass signatures. Relative to the cycle reference, success means preserving target_progress near 1.0, off_path_penalty near 0.0, daughter_crack_score near 0.0, and the recovered residual/work regime. Relative to the campaign champion, success means measurable movement toward score 0.6001 with higher crack-surface support and lower edge-artifact burden than the current cycle reference.",
+    "failure_to_avoid": "Avoid repeating the density_bias=0 collapse seen in v020/v008/v002, and avoid branch-permitting regressions like v021/v006/v017/v001 that improve crack surface locally but revert to functional_bypass_fracture with high off_path_penalty and daughter_crack_score.",
+    "ingredients_to_preserve_or_translate": "Preserve the mid-right guided core, centerline and crack-corridor overlap, near-right-exit interaction, single-cluster constructibility baseline, localized right-exit branch-channel family identity, and the champion anchor DOFs y_shift=-1 and density_bias=-1. Translate only local terminal realization details inside that branch-channel to test whether crack surface can be raised and edge/instability reduced without losing the champion's clean path and residual/work support.",
+    "rationale": "The cycle reference is the required local evidence anchor under the learning contract because it is the best realized member of the current family and the exact feature set that must not be optimized away silently. The campaign champion remains the outer benchmark because current best still trails it on score, residual support, crack surface, and edge artifact. Using both references prevents overfitting either to local cleanliness alone or to a nonlocal champion pattern without family control.",
+    "reference_policy": "recall_only",
+    "relation": "preserve",
+    "relation_to_campaign_champion": "translate",
+    "relation_to_cycle_reference": "preserve",
+    "score_terms_to_protect": [
+      "score",
+      "target_progress",
+      "off_path_penalty",
+      "daughter_crack_score",
+      "residual_load_capacity",
+      "work_to_target_extension",
+      "edge_artifact_score",
+      "instability_penalty",
+      "total_crack_surface"
+    ],
+    "source_cycle_id": "s005",
+    "source_design_id": "mid_right_guided_localized_branch_channel_v012_tetris52",
+    "why_this_reference": "The cycle reference is the exact local control required for lawful refinement in this campaign, while the campaign champion is the scientifically relevant outer target because it demonstrates the crack-surface-rich, target-reaching regime still missing here."
+  },
+  "created_at_utc": "2026-09-24T03:14:54.942768+00:00",
+  "cycle_id": "s006",
+  "historical_champion_reference": {
+    "available": true,
+    "can_feed_agent": true,
+    "design_id": "mid_right_guided_relief_corridor_v003_tetris52",
+    "design_json_path": "",
+    "exact_replay_requested": false,
+    "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c010_s000_fem_b2/round_000/tetris_fem_feedback.json",
+    "figure_paths": {},
+    "note": "Best accepted valid design found in current campaign cycle updates.",
+    "objective_value": 0.6001274795578667,
+    "reference_kind": "campaign_champion_reference",
+    "reference_policy": "recall_only",
+    "score_terms": {
+      "branch_reliability": 0.9851851851851852,
+      "contained_branching_score": 0.6851851851851852,
+      "crack_surface_creation": 0.8823529411764724,
+      "daughter_crack_score": 0.0,
+      "delayed_damage_onset": 0.0,
+      "designable_crack_surface_fraction": 1.0,
+      "edge_artifact_score": 0.2469135802469136,
+      "edge_failure_penalty": 0.05925925925925926,
+      "energy_balance_effective_75nm": 0.4881207714503856,
+      "energy_per_designable_deleted_element": 0.8151144490875711,
+      "growth_increment_score": 0.4782608695652174,
+      "instability_penalty": 0.18095238095285718,
+      "interface_penalty": 0.18731117824773413,
+      "manufacturing_complexity": 0.13238670694864046,
+      "manufacturing_simplicity": 0.8676132930513596,
+      "off_path_penalty": 0.0,
+      "peak_force_reference": 3000000.0,
+      "peak_reaction_force": 0.4928564967484195,
+      "phase2_cluster_count": 2,
+      "phase2_cluster_norm": 0.05,
+      "projected_fracture_progress": 1.0,
+      "residual_final_force_curvature": 0.35,
+      "residual_final_force_reference_nN": 3000000.0,
+      "residual_final_force_score": 0.7154413629166616,
+      "residual_load_capacity": 0.6804606206245025,
+      "residual_load_capacity_raw": 0.252195082171212,
+      "residual_ratio_curvature": 0.25,
+      "residual_ratio_score": 0.6471902244134282,
+      "stable_crack_growth": 0.6486542443061801,
+      "target_progress": 1.0,
+      "total_crack_surface": 0.8823529411764724,
+      "work_to_target_extension": 0.09810264811573229
+    },
+    "source_campaign_id": "p2_c010",
+    "source_cycle_id": "s000",
+    "source_paths": {
+      "cycle_summary": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c010/cycles/s000/cycle_summary.json",
+      "feedback": [
+        "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c010_s000_fem_b0/round_000/tetris_fem_feedback.json",
+        "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c010_s000_fem_b1/round_000/tetris_fem_feedback.json",
+        "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c010_s000_fem_b2/round_000/tetris_fem_feedback.json"
+      ]
+    },
+    "variant_id": "mid_right_guided_relief_corridor_v003"
+  },
+  "law_selection_policy": {
+    "core_law_count": 4,
+    "role_count": 4,
+    "selected_all_core_laws": true,
+    "selected_law_count": 4
+  },
+  "phase1_evidence_use": {
+    "how_it_changes_design_search": "Phase-1 evidence is used only as a laboratory notebook reminder that higher crack surface and strong score can coexist with target-reaching when the realized interaction field is favorable; it does not justify switching away from the current family. It supports searching for a more crack-surface-rich local realization inside the existing mid-right guided branch-channel while maintaining clean path quality.",
+    "operator_strategy": "exploit_current_family",
+    "rejected_examples": [
+      "c002:s001:terminal_right_hook_process_zone_right_exit_recenter_band_v005_tetris52 because although it is high-scoring, its off-path load-bearing partial behavior is not an acceptable default target for this clean local champion refinement.",
+      "c001:s002:dual_flank_protected_channel_v004_clean_bias_refinement_v003_tetris52 because it is a different family and would amount to mechanism switching rather than current-family refinement.",
+      "c003:s002:left_entry_ladder_deflector_recenter_bandwidth_repair_v016_tetris52 because it is useful as a clean-path comparison only, but not as a geometry template for this campaign branch."
+    ],
+    "rethink_escape_source": "",
+    "used_examples": [
+      "c000:s002:midspan_staggered_process_zone_v004_interior_bounds_repair_v016_tetris52",
+      "c001:s002:dual_flank_protected_channel_v004_clean_bias_refinement_v003_tetris52"
+    ]
+  },
+  "phase2_reference_context": {
+    "active_reference": {
+      "available": true,
+      "can_feed_agent": true,
+      "design_id": "mid_right_guided_relief_corridor_v003_tetris52",
+      "design_json_path": "",
+      "exact_replay_requested": false,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c010_s000_fem_b2/round_000/tetris_fem_feedback.json",
+      "figure_paths": {},
+      "note": "Best accepted valid design found in current campaign cycle updates.",
+      "objective_value": 0.6001274795578667,
+      "reference_kind": "campaign_champion_reference",
+      "reference_policy": "recall_only",
+      "score_terms": {
+        "branch_reliability": 0.9851851851851852,
+        "contained_branching_score": 0.6851851851851852,
+        "crack_surface_creation": 0.8823529411764724,
+        "daughter_crack_score": 0.0,
+        "delayed_damage_onset": 0.0,
+        "designable_crack_surface_fraction": 1.0,
+        "edge_artifact_score": 0.2469135802469136,
+        "edge_failure_penalty": 0.05925925925925926,
+        "energy_balance_effective_75nm": 0.4881207714503856,
+        "energy_per_designable_deleted_element": 0.8151144490875711,
+        "growth_increment_score": 0.4782608695652174,
+        "instability_penalty": 0.18095238095285718,
+        "interface_penalty": 0.18731117824773413,
+        "manufacturing_complexity": 0.13238670694864046,
+        "manufacturing_simplicity": 0.8676132930513596,
+        "off_path_penalty": 0.0,
+        "peak_force_reference": 3000000.0,
+        "peak_reaction_force": 0.4928564967484195,
+        "phase2_cluster_count": 2,
+        "phase2_cluster_norm": 0.05,
+        "projected_fracture_progress": 1.0,
+        "residual_final_force_curvature": 0.35,
+        "residual_final_force_reference_nN": 3000000.0,
+        "residual_final_force_score": 0.7154413629166616,
+        "residual_load_capacity": 0.6804606206245025,
+        "residual_load_capacity_raw": 0.252195082171212,
+        "residual_ratio_curvature": 0.25,
+        "residual_ratio_score": 0.6471902244134282,
+        "stable_crack_growth": 0.6486542443061801,
+        "target_progress": 1.0,
+        "total_crack_surface": 0.8823529411764724,
+        "work_to_target_extension": 0.09810264811573229
+      },
+      "source_campaign_id": "p2_c010",
+      "source_cycle_id": "s000",
+      "source_paths": {
+        "cycle_summary": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c010/cycles/s000/cycle_summary.json",
+        "feedback": [
+          "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c010_s000_fem_b0/round_000/tetris_fem_feedback.json",
+          "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c010_s000_fem_b1/round_000/tetris_fem_feedback.json",
+          "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c010_s000_fem_b2/round_000/tetris_fem_feedback.json"
+        ]
+      },
+      "variant_id": "mid_right_guided_relief_corridor_v003"
+    },
+    "active_reference_mode": "both",
+    "available": true,
+    "campaign_champion_beats_cycle_reference": true,
+    "campaign_champion_reference": {
+      "available": true,
+      "can_feed_agent": true,
+      "design_id": "mid_right_guided_relief_corridor_v003_tetris52",
+      "design_json_path": "",
+      "exact_replay_requested": false,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c010_s000_fem_b2/round_000/tetris_fem_feedback.json",
+      "figure_paths": {},
+      "note": "Best accepted valid design found in current campaign cycle updates.",
+      "objective_value": 0.6001274795578667,
+      "reference_kind": "campaign_champion_reference",
+      "reference_policy": "recall_only",
+      "score_terms": {
+        "branch_reliability": 0.9851851851851852,
+        "contained_branching_score": 0.6851851851851852,
+        "crack_surface_creation": 0.8823529411764724,
+        "daughter_crack_score": 0.0,
+        "delayed_damage_onset": 0.0,
+        "designable_crack_surface_fraction": 1.0,
+        "edge_artifact_score": 0.2469135802469136,
+        "edge_failure_penalty": 0.05925925925925926,
+        "energy_balance_effective_75nm": 0.4881207714503856,
+        "energy_per_designable_deleted_element": 0.8151144490875711,
+        "growth_increment_score": 0.4782608695652174,
+        "instability_penalty": 0.18095238095285718,
+        "interface_penalty": 0.18731117824773413,
+        "manufacturing_complexity": 0.13238670694864046,
+        "manufacturing_simplicity": 0.8676132930513596,
+        "off_path_penalty": 0.0,
+        "peak_force_reference": 3000000.0,
+        "peak_reaction_force": 0.4928564967484195,
+        "phase2_cluster_count": 2,
+        "phase2_cluster_norm": 0.05,
+        "projected_fracture_progress": 1.0,
+        "residual_final_force_curvature": 0.35,
+        "residual_final_force_reference_nN": 3000000.0,
+        "residual_final_force_score": 0.7154413629166616,
+        "residual_load_capacity": 0.6804606206245025,
+        "residual_load_capacity_raw": 0.252195082171212,
+        "residual_ratio_curvature": 0.25,
+        "residual_ratio_score": 0.6471902244134282,
+        "stable_crack_growth": 0.6486542443061801,
+        "target_progress": 1.0,
+        "total_crack_surface": 0.8823529411764724,
+        "work_to_target_extension": 0.09810264811573229
+      },
+      "source_campaign_id": "p2_c010",
+      "source_cycle_id": "s000",
+      "source_paths": {
+        "cycle_summary": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c010/cycles/s000/cycle_summary.json",
+        "feedback": [
+          "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c010_s000_fem_b0/round_000/tetris_fem_feedback.json",
+          "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c010_s000_fem_b1/round_000/tetris_fem_feedback.json",
+          "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c010_s000_fem_b2/round_000/tetris_fem_feedback.json"
+        ]
+      },
+      "variant_id": "mid_right_guided_relief_corridor_v003"
+    },
+    "can_feed_agent": true,
+    "cycle_reference": {
+      "available": true,
+      "can_feed_agent": true,
+      "design_id": "mid_right_guided_localized_branch_channel_v012_tetris52",
+      "design_json_path": "",
+      "exact_replay_requested": false,
+      "feedback_path": "archive://historical-workspace_phase2_runs/p2_c014/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c014_s005_fem_b0/round_000/tetris_fem_feedback.json",
+      "figure_paths": {},
+      "note": "Historical champion is recalled evidence, not a generated FEM slot.",
+      "objective_value": 0.5333270012352982,
+      "reference_kind": "cycle_reference",
+      "reference_policy": "recall_only",
+      "score_terms": {
+        "branch_reliability": 0.9793103448275862,
+        "contained_branching_score": 0.6594827586206896,
+        "crack_surface_creation": 0.6318082788671058,
+        "daughter_crack_score": 0.0,
+        "delayed_damage_onset": 0.0,
+        "designable_crack_surface_fraction": 1.0,
+        "edge_artifact_score": 0.3448275862068966,
+        "edge_failure_penalty": 0.08275862068965517,
+        "energy_balance_effective_75nm": 0.5067435656684905,
+        "energy_per_designable_deleted_element": 0.8689947223367166,
+        "growth_increment_score": 0.5294117647058824,
+        "instability_penalty": 0.13809523809571422,
+        "interface_penalty": 0.14803625377643503,
+        "manufacturing_complexity": 0.08882175226586102,
+        "manufacturing_simplicity": 0.911178247734139,
+        "off_path_penalty": 0.0,
+        "peak_force_reference": 3000000.0,
+        "peak_reaction_force": 0.5250069998380592,
+        "phase2_cluster_count": 1,
+        "phase2_cluster_norm": 0.0,
+        "projected_fracture_progress": 1.0,
+        "residual_final_force_curvature": 0.35,
+        "residual_final_force_reference_nN": 3000000.0,
+        "residual_final_force_score": 0.6032288229626631,
+        "residual_load_capacity": 0.5462141263068939,
+        "residual_load_capacity_raw": 0.16615427729519588,
+        "residual_ratio_curvature": 0.25,
+        "residual_ratio_score": 0.4945882232747188,
+        "stable_crack_growth": 0.6956582633050841,
+        "target_progress": 1.0,
+        "total_crack_surface": 0.6318082788671058,
+        "work_to_target_extension": 0.09492711888361574
+      },
+      "source_campaign_id": "p2_c014",
+      "source_cycle_id": "s005",
+      "source_paths": {
+        "cycle_summary": "archive://historical-workspace_phase2_runs/p2_c014/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c014/cycles/s005/cycle_summary.json",
+        "feedback": [
+          "archive://historical-workspace_phase2_runs/p2_c014/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c014_s005_fem_b0/round_000/tetris_fem_feedback.json",
+          "archive://historical-workspace_phase2_runs/p2_c014/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c014_s005_fem_b1/round_000/tetris_fem_feedback.json",
+          "archive://historical-workspace_phase2_runs/p2_c014/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c014_s005_fem_b2/round_000/tetris_fem_feedback.json"
+        ]
+      },
+      "variant_id": "mid_right_guided_localized_branch_channel_v012"
+    },
+    "note": "Cycle reference is latest accepted evidence; campaign champion is best accepted valid evidence from this Phase-2 campaign. Neither is a generated FEM slot.",
+    "reference_policy": "recall_only"
+  },
+  "protocol": "tetris52_paper_v2_phase2_law_design_contract_v1",
+  "required_tests": [
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "Higher score, or near-equal score with clearly lower edge_artifact_score or instability_penalty, without losing the champion clean-path signature and residual/work support.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": true,
+      "purpose": "Score parity or improvement with better edge/path quality and no major residual/work collapse.",
+      "test_role": "ablation"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": false,
+      "purpose": "The selected next champion improves score or qualifies under the within-0.005 cleaner-near-equal rule.",
+      "test_role": "diagnostic_control"
+    }
+  ],
+  "requires_exact_test_role_tags": true,
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only a hard protected/support/boundary-region fracture or explicit rule violation would make secondary fracture an artifact.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "none",
+    "productive_if": "Secondary fracture would be considered useful only if a branch-bearing descendant matches or beats the champion on score while preserving or improving residual/work support without severe bypass signature in target_progress, off_path_penalty, and daughter_crack_score."
+  },
+  "shared_task_id": "phase2_reliable_high_score",
+  "target_benchmark": {
+    "artifact_role": "agent_memory",
+    "audience": "agent",
+    "can_feed_agent": true,
+    "created_at_utc": "2026-09-24T03:14:19.804954+00:00",
+    "current_phase2_champion": {},
+    "phase1_best_full_score": {
+      "campaign_id": "c002",
+      "cycle_id": "s001",
+      "design_id": "terminal_right_hook_process_zone_right_exit_recenter_band_v005_tetris52",
+      "score": 0.5916454931981011,
+      "source_cycle_summary": "archive://historical-workspace_phase2_runs/p2_c014/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/campaigns/c002/cycles/s001/cycle_summary.json"
+    },
+    "phase2_champion_context_included": false,
+    "progress": {
+      "beats_phase1_benchmark": false,
+      "phase2_best_score": null,
+      "phase2_has_champion": false,
+      "score_gap_to_phase1_benchmark": null
+    },
+    "protocol": "tetris52_paper_v2_phase2_target_benchmark_v1",
+    "scanned_phase1_cycle_count": 18,
+    "secondary_fracture_policy": "Daughter/off-path/branched fracture is allowed as fracture-pattern evidence. Only hard boundary/support/rule events force repair pressure.",
+    "source_campaigns": [
+      "c000",
+      "c001",
+      "c002",
+      "c003",
+      "c004",
+      "c005"
+    ],
+    "system_goal": {
+      "avoid_metrics": [
+        "edge_artifact_score",
+        "instability_penalty"
+      ],
+      "goal_id": "full_score",
+      "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+      "maximize": true,
+      "primary_metric": "score",
+      "secondary_metrics": [
+        "total_crack_surface",
+        "residual_load_capacity",
+        "edge_artifact_score"
+      ]
+    },
+    "target_rule": "Beat the best full-score result from Phase-1 first, then keep improving the Phase-2 champion."
+  },
+  "target_rule": "Beat the best full-score result from Phase-1 first, then keep improving the Phase-2 champion.",
+  "working_hypothesis": "Within the mid-right guided localized-branch-channel family, the productive mechanism is a clean guided main-crack route through the localized right-exit field anchored at y_shift=-1 and density_bias=-1. The next attainable gain is likely not from re-enabling branch release, but from small local realization changes that increase crack-surface participation and reduce edge/instability cost while preserving the champion's target-reaching, off-path-free residual/work-rich regime. A small upward recentering remains worth one explicit ablation only if it can approach the champion without residual collapse."
+}

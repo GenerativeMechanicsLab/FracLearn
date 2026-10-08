@@ -1,0 +1,261 @@
+{
+  "artifact_risk_controls": [],
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c006",
+  "can_feed_agent": true,
+  "change_level": "mechanism_recombination",
+  "change_rationale": "The previous cycle is explicitly under rethink pressure and local same-family refinement regressed relative to the prior accepted reference. A valid replay/control of the current champion is still required by the within-campaign learning contract, but the search itself must move beyond same-family coupling audits. The next cycle therefore keeps a strict champion control while rebuilding the active search subspace through mechanism recombination: preserve the guided right-exit interaction concept, import a stronger Phase-1 right-exit operator logic that tolerates productive off-path/load-bearing behavior, and test whether a recombined right-exit recenter-band realization can exceed the current clean champion without defaulting to artifact-cleaning or single-metric optimization.",
+  "cycle_id": "s003",
+  "phase1_evidence_use": {
+    "how_it_changes_design_search": "The next search no longer treats clean single-cluster guided coupling as the only promising realization. It expands the region recipe from a narrow primary_guide_hook_field plus tiny terminal cloud into a recombined right-exit system with a preserved guided hook/control spine and an added right-exit recenter-band style terminal interaction region. This allows controlled tests of whether productive score gains require broader terminal-side load-sharing / off-path-capable engagement, while still preserving a clean champion replay arm and explicit ablations for cloud activity and off-path permissiveness.",
+    "operator_strategy": "recombine_phase1_operators",
+    "rejected_examples": [
+      "c003:s002:left_entry_ladder_deflector_recenter_bandwidth_repair_v016_tetris52 not used because it is a left-entry mechanism and would pull the search away from the campaign's right-exit interaction concept.",
+      "c001:s002:dual_flank_protected_channel_v004_clean_bias_refinement_v003_tetris52 not used because dual-flank protected channels represent a broader distributed interaction field rather than a right-exit-focused recombination.",
+      "c004:s001:upper_lower_braid_gate_process_zone_refinement_v004_tetris52 not used because braid-gate behavior is too different from the current right-exit family and would amount to hypothesis replacement rather than targeted recombination."
+    ],
+    "rethink_escape_source": "c002:s001:terminal_right_hook_process_zone_right_exit_recenter_band_v005_tetris52",
+    "used_examples": [
+      "c002:s001:terminal_right_hook_process_zone_right_exit_recenter_band_v005_tetris52",
+      "c002:s002:terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v019_tetris52",
+      "c002:s000:terminal_right_hook_process_zone_v017_tetris52"
+    ]
+  },
+  "phase2_test_role_rules": {
+    "ablation": {
+      "exclusive_choices": [
+        {
+          "ablation_name": "terminal_context_cloud_off",
+          "must_match": {
+            "same_as_control_or_matched_probe": true,
+            "terminal_context_cloud": "off"
+          }
+        }
+      ],
+      "tag_if": "variant explicitly removes a champion or matched-feature contribution and is declared as an ablation"
+    },
+    "champion_control": {
+      "must_match": {
+        "coupling_stagger:stagger": 0,
+        "mechanism_family": "guided_right_exit_hook_recombination_v002",
+        "placement_sweep:x_shift": 1,
+        "region_pattern:primary_guide_hook_field": "vertical_stagger",
+        "region_pattern:terminal_context_cloud": "fragmented_cloud"
+      },
+      "tag_if": "variant replays the current champion exactly or is the nearest-valid replay with declared differences only if exact replay is impossible"
+    },
+    "diagnostic_control": {
+      "tag_if": "variant exists to anchor ranking/interpretation rather than to claim mechanism improvement; typically clean replay or matched comparator"
+    },
+    "primary_law_probe": {
+      "must_match": {
+        "mechanism_family": "guided_right_exit_hook_recombination_v002_right_exit_band_recombination",
+        "preserve_guided_hook_spine": true,
+        "terminal_recenter_band": "on"
+      },
+      "must_vary": [
+        "placement_sweep:x_shift"
+      ],
+      "tag_if": "variant tests realized interaction field through matched x_shift or recentering changes inside the recombined right-exit band family"
+    },
+    "recombination_probe": {
+      "must_match": {
+        "mechanism_family": "guided_right_exit_hook_recombination_v002_right_exit_band_recombination",
+        "preserve_guided_hook_spine": true,
+        "terminal_recenter_band": "on"
+      },
+      "must_vary": [
+        "terminal_band_width",
+        "terminal_band_overlap_mode"
+      ],
+      "tag_if": "variant tests the new recombined right-exit band load-sharing hypothesis against the champion control"
+    },
+    "secondary_law_probe": {
+      "must_match": {
+        "mechanism_family": "guided_right_exit_hook_recombination_v002_right_exit_band_recombination",
+        "preserve_guided_hook_spine": true,
+        "terminal_recenter_band": "on"
+      },
+      "must_vary": [
+        "terminal_band_continuity_mode"
+      ],
+      "tag_if": "variant tests whether broader terminal-side redistribution and possible secondary fracture is productive, neutral, or weak"
+    }
+  },
+  "plateau_response": {
+    "old_assumption_under_pressure": "That the best next move is still a same-family clean-path local refinement around x_shift/coupling_stagger inside the centered_coupling_audit subspace.",
+    "what_is_changed_this_cycle": "The active search subspace is rebuilt around a recombined right-exit mechanism: champion replay remains as control, but the main probes add a recentered right-exit terminal band role inspired by Phase-1 c002 operators and explicitly test whether productive score can come from stronger terminal-side redistribution, including controlled allowance for non-artifact off-path/load-bearing behavior.",
+    "what_is_not_being_repeated": "No repeat of coupling_stagger-only audit, no replay-only batch, and no same-family two-parameter local perturbation as the main plan."
+  },
+  "primary_design_goal": "Build a higher-scoring right-exit fracture-control subspace that can beat the current clean Phase-2 control and close the gap to the best Phase-1 full-score benchmark, while remaining valid under Phase-2 fracture interpretation.",
+  "protocol": "tetris52_paper_v2_phase2_law_application_plan_v1",
+  "secondary_fracture_policy": {
+    "artifact_if": "Only a hard boundary/support/protected-region/rule violation, or FEM evidence of nonphysical boundary-dominated failure, would classify secondary fracture as artifact.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "neutral_secondary_fracture",
+    "productive_if": "Secondary/off-path behavior is treated as productive only if FEM crack path and load history indicate useful terminal-side redistribution or residual load sharing and the full score rises above the clean control without a hard boundary/support/rule event."
+  },
+  "selected_laws": [
+    {
+      "controlled_region_or_dof": "guided_hook_spine geometry and its overlap with the right-exit recenter band",
+      "expected_fem_signature": "Target-reaching or near-target-reaching main path with equal-or-higher score than the champion, improved residual support and/or work-to-target, and no compulsory rise in edge artifact beyond the clean control unless compensated by a larger full-score gain.",
+      "failure_condition": "The recombined design stalls, bypasses uselessly, or gains only residual capacity while losing score or admissible crack progression.",
+      "geometry_realization": "A preserved guided right-exit hook spine that still intersects the centerline/crack corridor, now coupled to a broader terminal-side right-exit band instead of relying only on a tiny fragmented cloud.",
+      "law_id": "core_law_guided_main_path_interaction",
+      "planned_test": "recombination probe against champion replay",
+      "required_test_role": "recombination_probe",
+      "role": "productive",
+      "success_condition": "Score exceeds 0.5293, with interpretable right-exit engagement and either stronger residual_load_capacity or stronger work/crack-surface spending without hard-invalid behavior.",
+      "why_selected": "The campaign still centers on right-exit guided interaction, and the next move should preserve useful crack guidance rather than switch to pure obstruction."
+    },
+    {
+      "controlled_region_or_dof": "x_shift and terminal band recentering DOF applied jointly to the guided hook and right-exit band",
+      "expected_fem_signature": "Large score/path changes from small right-exit recentering changes; successful rows should show better right-exit engagement, score, and residual/work balance than poorly overlapped comparators.",
+      "failure_condition": "Placement shifts produce only noisy regressions or gains solely through edge artifacts/instability.",
+      "geometry_realization": "A matched x_shift audit around the champion anchor and a recentered terminal band overlap window, testing whether the stronger Phase-1 operator logic can work at x_shift=0 or x_shift=1 under the recombined geometry.",
+      "law_id": "core_law_realized_interaction_field",
+      "planned_test": "matched realization perturbation",
+      "required_test_role": "primary_law_probe",
+      "role": "realization",
+      "success_condition": "One recentered realization reproducibly outperforms the champion control or lands within 0.005 while materially improving residual support and maintaining acceptable edge/stability behavior.",
+      "why_selected": "Both campaign memory and Phase-1 evidence show that right-exit placement/recentering strongly changes mechanics."
+    },
+    {
+      "controlled_region_or_dof": "terminal band width/continuity and whether the recombined right-exit region is allowed to form a broader terminal interaction field",
+      "expected_fem_signature": "If broader right-exit redistribution is useful, a row may show nonzero off_path_penalty or daughter activity yet beat the clean control on full score with interpretable load-sharing rather than boundary failure.",
+      "failure_condition": "Any off-path-permitting row repeats low-target or bypass-dominated behavior without enough score gain to justify the mechanism.",
+      "geometry_realization": "A controlled pair of recombined probes: one biased toward cleaner on-path behavior and one allowing stronger terminal-side redistribution that may produce neutral/productive secondary fracture.",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "planned_test": "diagnostic recombination comparison",
+      "required_test_role": "secondary_law_probe",
+      "role": "diagnostic",
+      "success_condition": "A valid row with neutral or productive secondary-fracture evidence exceeds the clean champion or approaches the Phase-1 benchmark while remaining non-artifact.",
+      "why_selected": "Rethink pressure requires using Phase-1 right-exit evidence without automatically cleaning away productive off-path/load-bearing behavior."
+    },
+    {
+      "controlled_region_or_dof": "batch-level selection criteria across all compiled variants",
+      "expected_fem_signature": "The winning interpretation will require score improvement or near-equal score with clear artifact/stability benefit, not a submetric-only win.",
+      "failure_condition": "Any candidate is being favored mainly for crack surface, residual, edge artifact, or instability alone while full score remains unconvincing.",
+      "geometry_realization": "Use one clean control, one recombination probe, one realization probe, and one explicit ablation so score is judged with crack-path interpretation before submetrics are promoted.",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "planned_test": "diagnostic control framework",
+      "required_test_role": "diagnostic_control",
+      "role": "diagnostic",
+      "success_condition": "A promoted descendant shows multi-metric agreement: valid pattern, improved or near-equal score, interpretable path, and no hidden artifact trade.",
+      "why_selected": "The previous cycle produced misleading partial wins in crack surface or instability without beating the full score; the next cycle must rank designs by full evidence hierarchy."
+    },
+    {
+      "controlled_region_or_dof": "new terminal_recenter_band region width/continuity relative to the guided_hook_spine",
+      "expected_fem_signature": "Compared with the champion replay, successful rows should raise residual_load_capacity and/or score while preserving useful projected fracture progress and avoiding hard-invalid boundary events.",
+      "failure_condition": "The new band simply recreates weak bypass/off-path behavior or degrades score without compensating mechanics.",
+      "geometry_realization": "Add a right-exit recenter band region with moderate width and partial overlap to the preserved guided hook so the terminal side can act as a broader process-zone field rather than only a two-block cloud.",
+      "law_id": "new_candidate:right_exit_band_load_sharing_recombination",
+      "planned_test": "recombination probe with matched clean and off-path-capable descendants",
+      "required_test_role": "recombination_probe",
+      "role": "productive",
+      "success_condition": "At least one recombined band row beats the champion score and shows stronger residual support or more powerful right-exit redistribution than v021.",
+      "why_selected": "Phase-1 c002 suggests that right-exit recenter-band logic can unlock higher score through terminal-side load sharing than the current narrow coupling-audit family."
+    }
+  ],
+  "synthesis_mode": "openai",
+  "test_matrix": [
+    {
+      "expected_score_terms": [
+        "score",
+        "total_crack_surface",
+        "work_to_target_extension",
+        "edge_artifact_score",
+        "instability_penalty",
+        "residual_load_capacity",
+        "off_path_penalty",
+        "daughter_crack_score"
+      ],
+      "failure_condition": "If replay is not possible, nearest-valid control must be explicitly declared; otherwise the cycle is invalid under the learning contract.",
+      "geometry_or_dof": "Exact or nearest-valid replay of guided_right_exit_hook_recombination_v002_centered_coupling_audit_v021 with x_shift=1, coupling_stagger=0, vertical_stagger primary region, fragmented terminal cloud on",
+      "law_id": "baseline",
+      "test_role": "champion_control"
+    },
+    {
+      "expected_score_terms": [
+        "score",
+        "residual_load_capacity",
+        "energy_balance_effective_75nm",
+        "work_to_target_extension",
+        "off_path_penalty",
+        "daughter_crack_score",
+        "target_progress"
+      ],
+      "failure_condition": "Reject if score stays below control without a strong diagnostic explanation, or if gains occur only through boundary-invalid behavior.",
+      "geometry_or_dof": "Preserved guided_hook_spine plus new terminal_recenter_band region; band-on recombination with moderate right-exit width and matched x_shift",
+      "law_id": "new_candidate:right_exit_band_load_sharing_recombination",
+      "test_role": "recombination_probe"
+    },
+    {
+      "expected_score_terms": [
+        "score",
+        "edge_artifact_score",
+        "instability_penalty",
+        "total_crack_surface",
+        "residual_load_capacity"
+      ],
+      "failure_condition": "Reject the placement hypothesis if no placement state beats or near-matches control with cleaner or stronger mechanics.",
+      "geometry_or_dof": "Matched x_shift comparison for the recombined guided_hook_spine + terminal_recenter_band realization",
+      "law_id": "core_law_realized_interaction_field",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "expected_score_terms": [
+        "score",
+        "off_path_penalty",
+        "daughter_crack_score",
+        "target_progress",
+        "projected_fracture_progress",
+        "residual_load_capacity"
+      ],
+      "failure_condition": "Reject productive-secondary interpretation if off-path rises but score does not materially improve or path evidence shows weak bypass.",
+      "geometry_or_dof": "Off-path-capable recombined right-exit band continuity variant versus cleaner discontinuous-band variant",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "expected_score_terms": [
+        "score",
+        "fracture_pattern_status",
+        "edge_artifact_score",
+        "instability_penalty",
+        "total_crack_surface",
+        "residual_load_capacity"
+      ],
+      "failure_condition": "Reject any promotion based on a single submetric win while score and path interpretation remain weaker than control.",
+      "geometry_or_dof": "Batch-level comparison rules applied to all variants",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "test_role": "diagnostic_control"
+    },
+    {
+      "expected_score_terms": [
+        "score",
+        "edge_artifact_score",
+        "instability_penalty",
+        "total_crack_surface",
+        "energy_balance_effective_75nm",
+        "work_to_target_extension"
+      ],
+      "failure_condition": "Reject cloud removal if score or fracture-energy-related terms drop materially, or if path quality worsens.",
+      "geometry_or_dof": "Cloud-off version of the champion-style control or recombined geometry at matched placement, with terminal_context_cloud removed explicitly",
+      "law_id": "core_law_guided_main_path_interaction",
+      "test_role": "ablation"
+    }
+  ],
+  "unselected_laws": [
+    {
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "reason": "Not unselected; active as a diagnostic law because rethink pressure requires explicit treatment of possible productive off-path behavior."
+    }
+  ],
+  "working_hypothesis": "The current guided_right_exit_hook_recombination_v002 family is too narrow when forced into clean single-cluster coupling-audit realizations. A better route is to recombine its productive right-exit guided interaction with the stronger Phase-1 right-exit recenter-band operator logic from c002, which showed that high score can arise from a terminal-right interaction field with stronger residual support and possibly productive off-path/load-bearing redistribution. The key test is whether a recombined right-exit recentered band plus guided hook subspace can recover v021-like clean edge behavior when needed, but also admit higher-scoring load-sharing realizations that raise score above 0.5293 and move toward the 0.5916 benchmark."
+}

@@ -1,0 +1,63 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c006",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-11T06:29:19.565760+00:00",
+  "cycle_id": "s000",
+  "protocol": "tetris52_paper_v2_phase2_law_design_gate_v1",
+  "reasons": [],
+  "required_tests": [
+    {
+      "minimum_required": true,
+      "purpose": "keep the previous accepted champion or current baseline available for comparison when feasible",
+      "test_role": "champion_control"
+    },
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "Compared with hook-only control, the recombined guide produces higher score through improved target_progress and/or crack-surface spending while maintaining projected_fracture_progress near 1.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": false,
+      "purpose": "One interiorized placement consistently outperforms nearby shifts with preserved legal realization, high projected_fracture_progress, and better score-target balance.",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "design_role": "validity",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "minimum_required": true,
+      "purpose": "The on-state is retained only if any daughter/off-path activity improves score or target-bearing behavior relative to the off-state without invalid events.",
+      "test_role": "ablation"
+    },
+    {
+      "design_role": "diagnostic",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": false,
+      "purpose": "Cycle conclusion identifies the best mechanism using validity-first, fracture-path-first ranking rather than a single submetric.",
+      "test_role": "diagnostic_control"
+    }
+  ],
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only if FEM shows a hard protected/support/boundary-region event or explicit rule violation during secondary cracking.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "neutral_secondary_fracture",
+    "productive_if": "Secondary fracture is productive if FEM shows it emerges from the terminal right-exit interaction, preserves projected_fracture_progress near 1, keeps target_progress materially above the benchmark off-path-partial level or raises score above the benchmark, and acts as load-bearing redistribution rather than bypass collapse."
+  },
+  "status": "pass",
+  "warnings": []
+}

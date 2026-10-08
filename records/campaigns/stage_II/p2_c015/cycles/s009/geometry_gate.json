@@ -1,0 +1,58 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "runner",
+  "can_feed_agent": true,
+  "contract_reasons": [
+    "No prior learning contract is available for this first cycle."
+  ],
+  "contract_verdict": "contract_pass",
+  "geometry_repair_loop": {
+    "attempt_count": 2,
+    "final_valid_variant_count": 24,
+    "mechanism": "bounded_agent_geometry_revisions_inside_run_round",
+    "revision_records": [
+      {
+        "accepted": true,
+        "after_valid_variants": 24,
+        "before_valid_variants": 12,
+        "rejection_reason": "",
+        "revision_dir": "geometry_revisions/revision_000",
+        "revision_index": 0,
+        "revision_level": "geometry_repair",
+        "revision_reason": "The previous proposal failed because family_anchor_shift included x_shift=1, which deterministically moved all three regions out of grid bounds and invalidated half the subspace. This revision preserves the same mechanism and three-region family but removes the non-executable shift DOF, broadens the terminal windows slightly leftward, and keeps only in-bounds local density-bias variation so all requested variants should remain constructible.",
+        "schema_repair_count": 0,
+        "what_changed": [
+          "Removed the shared family_anchor_shift x_shift DOF because value 1 was out-of-bounds for every referenced region.",
+          "Kept the three-region guided right-exit family instead of changing mechanism.",
+          "Shifted all region windows modestly left so the right-exit family remains near the edge without touching x=20 under any DOF state.",
+          "Reduced the primary region width slightly on the extreme right and moved it left by one cell to restore safe in-grid margin.",
+          "Broadened the terminal overlap and context windows leftward to give the harness more legal packing area while preserving adjacency.",
+          "Retained terminal_engagement_bias as the only active executable DOF and added a primary density companion DOF to reach the requested 24 variants without using out-of-bounds translation.",
+          "Kept total block budget at exactly 13."
+        ]
+      }
+    ]
+  },
+  "min_valid_variants": 24,
+  "protocol": "tetris52_paper_v2_geometry_gate_v1",
+  "reasons": [],
+  "region_placement_failure_summary": [],
+  "repair_guidance": [
+    "Preserve the mechanism if it is still expressible; repair only geometry/subspace.",
+    "Use region_placement_failure_summary to broaden failing regions, rebalance budgets, add flexible shapes, or separate competing regions.",
+    "If constrained-first and recipe-order attempts fail in different regions, treat the recipe as over-constrained rather than as a single ordering bug.",
+    "Do not send the family to FEM until the geometry gate is ready_for_fem."
+  ],
+  "round_dir": "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c015_s009/round_000",
+  "should_run_fem": true,
+  "source_files": {
+    "compiled": "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c015_s009/round_000/compiled_variants.json",
+    "geometry_feedback": "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c015_s009/round_000/geometry_mock_feedback.json",
+    "revision_history": "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c015_s009/round_000/geometry_revision_history.json",
+    "validation_report": "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c015_s009/round_000/validation_report.json"
+  },
+  "status": "ready_for_fem",
+  "valid_variant_count": 24,
+  "validity_rate": 1.0,
+  "variant_count": 24
+}

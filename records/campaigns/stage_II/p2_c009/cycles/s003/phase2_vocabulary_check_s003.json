@@ -1,0 +1,376 @@
+{
+  "active_artifacts_scanned": [
+    "campaign_directive",
+    "cycle_contract",
+    "law_application_plan",
+    "law_design_contract",
+    "phase2_agent_memory",
+    "phase2_cycle_context"
+  ],
+  "active_hits": [],
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c009",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-13T06:36:33.514459+00:00",
+  "cycle_id": "s003",
+  "hits": [
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[3].raw_memory_provenance.raw_wording_digest[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[0].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[1].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[2].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[5].raw_memory_provenance.raw_wording_digest[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[0].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[1].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[2].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[6].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[11].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[12].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[14].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[15].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[16].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[3].raw_memory_provenance.raw_wording_digest[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[0].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[1].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[2].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[5].raw_memory_provenance.raw_wording_digest[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[0].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[1].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[2].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[6].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[11].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[12].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[14].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[15].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[16].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    }
+  ],
+  "policy_summary": {
+    "agent_instruction": "Use Phase-2 preferred terms in active design reasoning. Do not instruct the backend to replay a champion unless exact_replay is explicitly requested with exact source paths. Treat off-path/daughter/branched fracture as valid fracture-pattern evidence unless a hard boundary/support/rule event is shown.",
+    "phase1_framing": "Phase 1 is single-mechanism exploration evidence, not obsolete or invalid evidence."
+  },
+  "protocol": "tetris52_paper_v2_phase2_vocabulary_check_v1",
+  "provenance_or_debug_hits": [
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[3].raw_memory_provenance.raw_wording_digest[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[0].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[1].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[2].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[5].raw_memory_provenance.raw_wording_digest[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[0].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[1].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[2].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[6].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[11].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[12].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[14].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[15].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_agent_memory.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[16].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[3].raw_memory_provenance.raw_wording_digest[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[0].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[1].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[3].reinterpreted_examples[2].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[5].raw_memory_provenance.raw_wording_digest[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[0].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[1].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.campaigns[5].reinterpreted_examples[2].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[6].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[11].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[12].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "Within the current batch, v005 beats the next best row v014 by about 0.14651; this is a large clean advantage and is accompanied by higher fracture-energy-related terms rather than an off-path artifact.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[14].raw_phase1_provenance.original_label_wording[2]",
+      "term": "off-path artifact"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[15].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    },
+    {
+      "classification": "provenance_or_completed_debug",
+      "excerpt": "If the family is continued next cycle, locally perturb around the right-shifted dense champion replay only to test whether its score can be retained while reducing off-path and edge artifact; do not reinterpret this as already successful.",
+      "path": "phase2_cycle_context.phase1_evidence_memory.active_evidence.phase1_examples_reinterpreted[16].raw_phase1_provenance.original_label_wording[3]",
+      "term": "champion replay"
+    }
+  ],
+  "restricted_terms": [
+    "champion_control",
+    "champion replay",
+    "nearest-valid replay",
+    "nearest valid replay",
+    "contamination",
+    "dirty",
+    "clean requirement",
+    "off-path artifact"
+  ],
+  "status": "warning",
+  "warnings": [
+    "restricted terms found only in provenance/completed-debug context"
+  ]
+}

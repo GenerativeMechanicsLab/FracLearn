@@ -1,0 +1,1323 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "agent",
+  "batch_best_scores": [
+    0.5323197422506043,
+    0.5186192465157924,
+    0.5340227737205263
+  ],
+  "batch_records": [
+    {
+      "batch_id": "b0",
+      "best_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          ".........2..........",
+          ".....2..22..........",
+          ".....222222.22..222.",
+          ".....222222.22.2222.",
+          ".....2222.222222.22.",
+          ".......22.222222....",
+          ".......22.22...2....",
+          "...................."
+        ],
+        "design_id": "mid_right_guided_relief_corridor_local_split_test_v022_tetris52",
+        "dof_state": {
+          "core_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "main_guided_core"
+            ],
+            "value": -1
+          },
+          "terminal_compactness": {
+            "parameter": "density_bias",
+            "region_names": [
+              "right_terminal_relief"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.5323197422506043,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 11,
+            "region": "main_guided_core",
+            "requested_blocks": 11
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 2,
+            "region": "right_terminal_relief",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.24305555555555558,
+          "energy_balance_effective_75nm": 0.48779845672034966,
+          "instability_penalty": 0.08571428571428572,
+          "largest_snap_nm": 6.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 3.347520853902514e-10,
+          "score": 0.5323197422506043,
+          "stable_crack_growth": 0.7389610389610389,
+          "total_crack_surface": 1.0,
+          "work_to_target_extension": 0.08121805767159426
+        },
+        "source_variant_index": 22,
+        "status": "ok",
+        "variant_id": "mid_right_guided_relief_corridor_local_split_test_v022"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace_phase2_runs/p2_c014/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c014_s001_fem_b0/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          ".........2..........",
+          ".....22..22.........",
+          ".....22.222.22......",
+          ".....22.222.22.2.22.",
+          ".....2222.222222222.",
+          ".......22.222222222.",
+          "..........222..2....",
+          "...........22......."
+        ],
+        "design_id": "mid_right_guided_relief_corridor_local_split_test_v020_tetris52",
+        "dof_state": {
+          "core_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "main_guided_core"
+            ],
+            "value": -1
+          },
+          "terminal_compactness": {
+            "parameter": "density_bias",
+            "region_names": [
+              "right_terminal_relief"
+            ],
+            "value": -1
+          }
+        },
+        "objective_value": 0.43349488946335163,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 11,
+            "region": "main_guided_core",
+            "requested_blocks": 11
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 2,
+            "region": "right_terminal_relief",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3401360544217687,
+          "energy_balance_effective_75nm": 0.4592214453310143,
+          "instability_penalty": 0.14285714285714285,
+          "largest_snap_nm": 10.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 1.04437256406958e-09,
+          "score": 0.43349488946335163,
+          "stable_crack_growth": 0.702156334231806,
+          "total_crack_surface": 0.6405228758169933,
+          "work_to_target_extension": 0.07696371818769863
+        },
+        "source_variant_index": 20,
+        "status": "ok",
+        "variant_id": "mid_right_guided_relief_corridor_local_split_test_v020"
+      }
+    },
+    {
+      "batch_id": "b1",
+      "best_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "..........2..22.....",
+          "......2..22..22.....",
+          "......222222.22.222.",
+          "......222.22.22.222.",
+          "......2.22.22.22222.",
+          "........22.222222.2.",
+          "............22..2...",
+          "............2......."
+        ],
+        "design_id": "mid_right_guided_relief_corridor_local_split_test_v019_tetris52",
+        "dof_state": {
+          "core_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "main_guided_core"
+            ],
+            "value": 0
+          },
+          "terminal_compactness": {
+            "parameter": "density_bias",
+            "region_names": [
+              "right_terminal_relief"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.5186192465157924,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 11,
+            "region": "main_guided_core",
+            "requested_blocks": 11
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 2,
+            "region": "right_terminal_relief",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3258845437616387,
+          "energy_balance_effective_75nm": 0.5670492381140734,
+          "instability_penalty": 0.14285714285714296,
+          "largest_snap_nm": 10.000000000000007,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.17122986074076527,
+          "score": 0.5186192465157924,
+          "stable_crack_growth": 0.6732522796352582,
+          "total_crack_surface": 0.7799564270152541,
+          "work_to_target_extension": 0.11861272568954587
+        },
+        "source_variant_index": 19,
+        "status": "ok",
+        "variant_id": "mid_right_guided_relief_corridor_local_split_test_v019"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace_phase2_runs/p2_c014/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c014_s001_fem_b1/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "...........2........",
+          "......22..22........",
+          "......22.222.22..2..",
+          "......22.222222222..",
+          "......2222.22..22222",
+          "........22.22..22222",
+          "........22.22..22...",
+          "........22.........."
+        ],
+        "design_id": "mid_right_guided_relief_corridor_local_split_test_v013_tetris52",
+        "dof_state": {
+          "core_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "main_guided_core"
+            ],
+            "value": 0
+          },
+          "terminal_compactness": {
+            "parameter": "density_bias",
+            "region_names": [
+              "right_terminal_relief"
+            ],
+            "value": -1
+          }
+        },
+        "objective_value": 0.4509061732084323,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 11,
+            "region": "main_guided_core",
+            "requested_blocks": 11
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 2,
+            "region": "right_terminal_relief",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3021148036253777,
+          "energy_balance_effective_75nm": 0.40138937650661916,
+          "instability_penalty": 0.08571428571428572,
+          "largest_snap_nm": 6.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.14087527261537028,
+          "score": 0.4509061732084323,
+          "stable_crack_growth": 0.6413533834586466,
+          "total_crack_surface": 0.7211328976034871,
+          "work_to_target_extension": 0.06885012906500258
+        },
+        "source_variant_index": 13,
+        "status": "ok",
+        "variant_id": "mid_right_guided_relief_corridor_local_split_test_v013"
+      }
+    },
+    {
+      "batch_id": "b2",
+      "best_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          ".........22.........",
+          ".....2...22.........",
+          ".....222.22.22......",
+          ".....222222.2222.22.",
+          ".....22222222.22222.",
+          ".......22.222.22.22.",
+          ".......22.2...22.2..",
+          "...................."
+        ],
+        "design_id": "mid_right_guided_relief_corridor_local_split_test_v006_tetris52",
+        "dof_state": {
+          "core_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "main_guided_core"
+            ],
+            "value": -1
+          },
+          "terminal_compactness": {
+            "parameter": "density_bias",
+            "region_names": [
+              "right_terminal_relief"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.5340227737205263,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 11,
+            "region": "main_guided_core",
+            "requested_blocks": 11
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 2,
+            "region": "right_terminal_relief",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.22475795297372061,
+          "energy_balance_effective_75nm": 0.48336580166091536,
+          "instability_penalty": 0.07142857142857142,
+          "largest_snap_nm": 5.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 7.311863012339586e-11,
+          "score": 0.5340227737205263,
+          "stable_crack_growth": 0.7461038961038962,
+          "total_crack_surface": 1.0,
+          "work_to_target_extension": 0.08039777998791339
+        },
+        "source_variant_index": 6,
+        "status": "ok",
+        "variant_id": "mid_right_guided_relief_corridor_local_split_test_v006"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace_phase2_runs/p2_c014/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c014_s001_fem_b2/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          ".........2..........",
+          ".....22.22..2.......",
+          ".....22.222.222.....",
+          ".....22..2222222.22.",
+          ".....2222.22.222222.",
+          ".......22.22..22222.",
+          "..........22..22....",
+          "..........22........"
+        ],
+        "design_id": "mid_right_guided_relief_corridor_local_split_test_v010_tetris52",
+        "dof_state": {
+          "core_recentering": {
+            "parameter": "x_shift",
+            "region_names": [
+              "main_guided_core"
+            ],
+            "value": -1
+          },
+          "terminal_compactness": {
+            "parameter": "density_bias",
+            "region_names": [
+              "right_terminal_relief"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.4287535508365529,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 11,
+            "region": "main_guided_core",
+            "requested_blocks": 11
+          },
+          {
+            "canonical_pattern": "compact_cluster",
+            "pattern": "compact_cluster",
+            "placed_blocks": 2,
+            "region": "right_terminal_relief",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.7192460317460317,
+          "energy_balance_effective_75nm": 0.5237891203750876,
+          "instability_penalty": 0.15714285714285714,
+          "largest_snap_nm": 11.0,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 2.976353038748894e-10,
+          "score": 0.4287535508365529,
+          "stable_crack_growth": 0.642358803986711,
+          "total_crack_surface": 1.0,
+          "work_to_target_extension": 0.09393702660537855
+        },
+        "source_variant_index": 10,
+        "status": "ok",
+        "variant_id": "mid_right_guided_relief_corridor_local_split_test_v010"
+      }
+    }
+  ],
+  "can_feed_agent": true,
+  "confirmed_useful_features": [
+    "champion reaches normalized total_crack_surface=1.0",
+    "champion keeps phase2_cluster_count=1",
+    "champion edge_artifact_score=0.2248",
+    "champion DOF core_recentering:x_shift=-1",
+    "champion DOF terminal_compactness:density_bias=0"
+  ],
+  "current_cycle_champion": {
+    "batch_id": "b2",
+    "design_ascii_preview": [
+      "....................",
+      ".........22.........",
+      ".....2...22.........",
+      ".....222.22.22......",
+      ".....222222.2222.22.",
+      ".....22222222.22222.",
+      ".......22.222.22.22.",
+      ".......22.2...22.2..",
+      "...................."
+    ],
+    "design_id": "mid_right_guided_relief_corridor_local_split_test_v006_tetris52",
+    "dof_state": {
+      "core_recentering": {
+        "parameter": "x_shift",
+        "region_names": [
+          "main_guided_core"
+        ],
+        "value": -1
+      },
+      "terminal_compactness": {
+        "parameter": "density_bias",
+        "region_names": [
+          "right_terminal_relief"
+        ],
+        "value": 0
+      }
+    },
+    "objective_value": 0.5340227737205263,
+    "region_allocation": [
+      {
+        "canonical_pattern": "vertical_stagger",
+        "pattern": "vertical_stagger",
+        "placed_blocks": 11,
+        "region": "main_guided_core",
+        "requested_blocks": 11
+      },
+      {
+        "canonical_pattern": "compact_cluster",
+        "pattern": "compact_cluster",
+        "placed_blocks": 2,
+        "region": "right_terminal_relief",
+        "requested_blocks": 2
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.22475795297372061,
+      "energy_balance_effective_75nm": 0.48336580166091536,
+      "instability_penalty": 0.07142857142857142,
+      "largest_snap_nm": 5.0,
+      "phase2_cluster_count": 1,
+      "residual_load_capacity": 7.311863012339586e-11,
+      "score": 0.5340227737205263,
+      "stable_crack_growth": 0.7461038961038962,
+      "total_crack_surface": 1.0,
+      "work_to_target_extension": 0.08039777998791339
+    },
+    "source_variant_index": 6,
+    "status": "ok",
+    "variant_id": "mid_right_guided_relief_corridor_local_split_test_v006"
+  },
+  "current_cycle_worst_case": {
+    "batch_id": "b2",
+    "design_ascii_preview": [
+      "....................",
+      ".........2..........",
+      ".....22.22..2.......",
+      ".....22.222.222.....",
+      ".....22..2222222.22.",
+      ".....2222.22.222222.",
+      ".......22.22..22222.",
+      "..........22..22....",
+      "..........22........"
+    ],
+    "design_id": "mid_right_guided_relief_corridor_local_split_test_v010_tetris52",
+    "dof_state": {
+      "core_recentering": {
+        "parameter": "x_shift",
+        "region_names": [
+          "main_guided_core"
+        ],
+        "value": -1
+      },
+      "terminal_compactness": {
+        "parameter": "density_bias",
+        "region_names": [
+          "right_terminal_relief"
+        ],
+        "value": 0
+      }
+    },
+    "objective_value": 0.4287535508365529,
+    "region_allocation": [
+      {
+        "canonical_pattern": "vertical_stagger",
+        "pattern": "vertical_stagger",
+        "placed_blocks": 11,
+        "region": "main_guided_core",
+        "requested_blocks": 11
+      },
+      {
+        "canonical_pattern": "compact_cluster",
+        "pattern": "compact_cluster",
+        "placed_blocks": 2,
+        "region": "right_terminal_relief",
+        "requested_blocks": 2
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.7192460317460317,
+      "energy_balance_effective_75nm": 0.5237891203750876,
+      "instability_penalty": 0.15714285714285714,
+      "largest_snap_nm": 11.0,
+      "phase2_cluster_count": 2,
+      "residual_load_capacity": 2.976353038748894e-10,
+      "score": 0.4287535508365529,
+      "stable_crack_growth": 0.642358803986711,
+      "total_crack_surface": 1.0,
+      "work_to_target_extension": 0.09393702660537855
+    },
+    "source_variant_index": 10,
+    "status": "ok",
+    "variant_id": "mid_right_guided_relief_corridor_local_split_test_v010"
+  },
+  "evaluated_representatives": [
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        ".........22.........",
+        ".....2...22.........",
+        ".....222.22.22......",
+        ".....222222.2222.22.",
+        ".....22222222.22222.",
+        ".......22.222.22.22.",
+        ".......22.2...22.2..",
+        "...................."
+      ],
+      "design_id": "mid_right_guided_relief_corridor_local_split_test_v006_tetris52",
+      "dof_state": {
+        "core_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "main_guided_core"
+          ],
+          "value": -1
+        },
+        "terminal_compactness": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_relief"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5340227737205263,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 11,
+          "region": "main_guided_core",
+          "requested_blocks": 11
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 2,
+          "region": "right_terminal_relief",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.22475795297372061,
+        "energy_balance_effective_75nm": 0.48336580166091536,
+        "instability_penalty": 0.07142857142857142,
+        "largest_snap_nm": 5.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 7.311863012339586e-11,
+        "score": 0.5340227737205263,
+        "stable_crack_growth": 0.7461038961038962,
+        "total_crack_surface": 1.0,
+        "work_to_target_extension": 0.08039777998791339
+      },
+      "source_variant_index": 6,
+      "status": "ok",
+      "variant_id": "mid_right_guided_relief_corridor_local_split_test_v006"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        ".........2..........",
+        ".....2..22..........",
+        ".....222222.22..222.",
+        ".....222222.22.2222.",
+        ".....2222.222222.22.",
+        ".......22.222222....",
+        ".......22.22...2....",
+        "...................."
+      ],
+      "design_id": "mid_right_guided_relief_corridor_local_split_test_v022_tetris52",
+      "dof_state": {
+        "core_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "main_guided_core"
+          ],
+          "value": -1
+        },
+        "terminal_compactness": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_relief"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5323197422506043,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 11,
+          "region": "main_guided_core",
+          "requested_blocks": 11
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 2,
+          "region": "right_terminal_relief",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.24305555555555558,
+        "energy_balance_effective_75nm": 0.48779845672034966,
+        "instability_penalty": 0.08571428571428572,
+        "largest_snap_nm": 6.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 3.347520853902514e-10,
+        "score": 0.5323197422506043,
+        "stable_crack_growth": 0.7389610389610389,
+        "total_crack_surface": 1.0,
+        "work_to_target_extension": 0.08121805767159426
+      },
+      "source_variant_index": 22,
+      "status": "ok",
+      "variant_id": "mid_right_guided_relief_corridor_local_split_test_v022"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        ".......2..2.........",
+        ".......2222.......2.",
+        "......222222.22.222.",
+        "......222222.22.222.",
+        "........22.22222222.",
+        "........22.222222...",
+        "........22.22...2...",
+        "...................."
+      ],
+      "design_id": "mid_right_guided_relief_corridor_local_split_test_v023_tetris52",
+      "dof_state": {
+        "core_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "main_guided_core"
+          ],
+          "value": 0
+        },
+        "terminal_compactness": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_relief"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5237924205765314,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 11,
+          "region": "main_guided_core",
+          "requested_blocks": 11
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 2,
+          "region": "right_terminal_relief",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.23696682464454977,
+        "energy_balance_effective_75nm": 0.477841019284273,
+        "instability_penalty": 0.2,
+        "largest_snap_nm": 14.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.08305307724901403,
+        "score": 0.5237924205765314,
+        "stable_crack_growth": 0.6692307692307693,
+        "total_crack_surface": 0.9193899782135101,
+        "work_to_target_extension": 0.08712270973351474
+      },
+      "source_variant_index": 23,
+      "status": "ok",
+      "variant_id": "mid_right_guided_relief_corridor_local_split_test_v023"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "..........2..22.....",
+        "......2..22..22.....",
+        "......222222.22.222.",
+        "......222.22.22.222.",
+        "......2.22.22.22222.",
+        "........22.222222.2.",
+        "............22..2...",
+        "............2......."
+      ],
+      "design_id": "mid_right_guided_relief_corridor_local_split_test_v019_tetris52",
+      "dof_state": {
+        "core_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "main_guided_core"
+          ],
+          "value": 0
+        },
+        "terminal_compactness": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_relief"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5186192465157924,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 11,
+          "region": "main_guided_core",
+          "requested_blocks": 11
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 2,
+          "region": "right_terminal_relief",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3258845437616387,
+        "energy_balance_effective_75nm": 0.5670492381140734,
+        "instability_penalty": 0.14285714285714296,
+        "largest_snap_nm": 10.000000000000007,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.17122986074076527,
+        "score": 0.5186192465157924,
+        "stable_crack_growth": 0.6732522796352582,
+        "total_crack_surface": 0.7799564270152541,
+        "work_to_target_extension": 0.11861272568954587
+      },
+      "source_variant_index": 19,
+      "status": "ok",
+      "variant_id": "mid_right_guided_relief_corridor_local_split_test_v019"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".........2..........",
+        ".....22.22..........",
+        ".....22.222.22..222.",
+        ".....222.22.2222222.",
+        ".....2222222..2222..",
+        ".......22.222.22....",
+        ".......22..22.22....",
+        "...........2........"
+      ],
+      "design_id": "mid_right_guided_relief_corridor_local_split_test_v016_tetris52",
+      "dof_state": {
+        "core_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "main_guided_core"
+          ],
+          "value": -1
+        },
+        "terminal_compactness": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_relief"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.5055407544218835,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 11,
+          "region": "main_guided_core",
+          "requested_blocks": 11
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 2,
+          "region": "right_terminal_relief",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.33333333333333337,
+        "energy_balance_effective_75nm": 0.48150458895811,
+        "instability_penalty": 0.09047619047571434,
+        "largest_snap_nm": 6.333333333300004,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 1.694796105990092e-10,
+        "score": 0.5055407544218835,
+        "stable_crack_growth": 0.7478653530380048,
+        "total_crack_surface": 1.0,
+        "work_to_target_extension": 0.0801066356759883
+      },
+      "source_variant_index": 16,
+      "status": "ok",
+      "variant_id": "mid_right_guided_relief_corridor_local_split_test_v016"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".........22.........",
+        ".........22.22......",
+        ".....22..22.222.222.",
+        ".....222222222.2222.",
+        ".......22.222222.22.",
+        ".......22.22.222....",
+        ".......22.22...2....",
+        "..........2........."
+      ],
+      "design_id": "mid_right_guided_relief_corridor_local_split_test_v014_tetris52",
+      "dof_state": {
+        "core_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "main_guided_core"
+          ],
+          "value": -1
+        },
+        "terminal_compactness": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_relief"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.4972076430304309,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 11,
+          "region": "main_guided_core",
+          "requested_blocks": 11
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 2,
+          "region": "right_terminal_relief",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.4464285714285714,
+        "energy_balance_effective_75nm": 0.48130223910102304,
+        "instability_penalty": 0.1666666666671429,
+        "largest_snap_nm": 11.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.1643743935456258,
+        "score": 0.4972076430304309,
+        "stable_crack_growth": 0.5416666666664285,
+        "total_crack_surface": 1.0,
+        "work_to_target_extension": 0.08977372247769808
+      },
+      "source_variant_index": 14,
+      "status": "ok",
+      "variant_id": "mid_right_guided_relief_corridor_local_split_test_v014"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "..........2.........",
+        ".....2...22.22......",
+        ".....222222.222.222.",
+        ".....222222222.2222.",
+        ".....2.22.22222222..",
+        ".......22.222222....",
+        "..........2....2....",
+        "...................."
+      ],
+      "design_id": "mid_right_guided_relief_corridor_local_split_test_v018_tetris52",
+      "dof_state": {
+        "core_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "main_guided_core"
+          ],
+          "value": -1
+        },
+        "terminal_compactness": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_relief"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.4891217342463263,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 11,
+          "region": "main_guided_core",
+          "requested_blocks": 11
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 2,
+          "region": "right_terminal_relief",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3048780487804878,
+        "energy_balance_effective_75nm": 0.591669832739139,
+        "instability_penalty": 0.15238095238142862,
+        "largest_snap_nm": 10.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 5.625200340796128e-10,
+        "score": 0.4891217342463263,
+        "stable_crack_growth": 0.6789115646256123,
+        "total_crack_surface": 0.7145969498910701,
+        "work_to_target_extension": 0.11306534701075871
+      },
+      "source_variant_index": 18,
+      "status": "ok",
+      "variant_id": "mid_right_guided_relief_corridor_local_split_test_v018"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".....2..222.........",
+        ".....222222.22..222.",
+        ".....222222.22.2222.",
+        ".....2.22.22.22222..",
+        "......222.222222....",
+        ".......22..22..2....",
+        "...........2........"
+      ],
+      "design_id": "mid_right_guided_relief_corridor_local_split_test_v008_tetris52",
+      "dof_state": {
+        "core_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "main_guided_core"
+          ],
+          "value": -1
+        },
+        "terminal_compactness": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_relief"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.4845001211283379,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 11,
+          "region": "main_guided_core",
+          "requested_blocks": 11
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 2,
+          "region": "right_terminal_relief",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2450980392156863,
+        "energy_balance_effective_75nm": 0.426200488279674,
+        "instability_penalty": 0.12857142857142856,
+        "largest_snap_nm": 9.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 9.159416675874847e-10,
+        "score": 0.4845001211283379,
+        "stable_crack_growth": 0.7175324675324675,
+        "total_crack_surface": 0.8888888888888934,
+        "work_to_target_extension": 0.06574004323289202
+      },
+      "source_variant_index": 8,
+      "status": "ok",
+      "variant_id": "mid_right_guided_relief_corridor_local_split_test_v008"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "..........22.22..2..",
+        "......22.222.22.222.",
+        "......22.222.222222.",
+        "........22.2222222..",
+        ".......222.2222222..",
+        "........22..22..2...",
+        "........2...2......."
+      ],
+      "design_id": "mid_right_guided_relief_corridor_local_split_test_v009_tetris52",
+      "dof_state": {
+        "core_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "main_guided_core"
+          ],
+          "value": 0
+        },
+        "terminal_compactness": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_relief"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.4693472830687614,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 11,
+          "region": "main_guided_core",
+          "requested_blocks": 11
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 2,
+          "region": "right_terminal_relief",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.29069767441860467,
+        "energy_balance_effective_75nm": 0.4426292376358723,
+        "instability_penalty": 0.2,
+        "largest_snap_nm": 14.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.0188406439137558,
+        "score": 0.4693472830687614,
+        "stable_crack_growth": 0.6735849056603773,
+        "total_crack_surface": 0.8583877995642758,
+        "work_to_target_extension": 0.07479819891182186
+      },
+      "source_variant_index": 9,
+      "status": "ok",
+      "variant_id": "mid_right_guided_relief_corridor_local_split_test_v009"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        ".......2..22........",
+        ".......22.22.22.....",
+        "......222.22.22..2..",
+        "......22..222222222.",
+        "........222222222.22",
+        "........22.22.222222",
+        "...........22...2...",
+        "...................."
+      ],
+      "design_id": "mid_right_guided_relief_corridor_local_split_test_v015_tetris52",
+      "dof_state": {
+        "core_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "main_guided_core"
+          ],
+          "value": 0
+        },
+        "terminal_compactness": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_relief"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.4624797103768414,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 11,
+          "region": "main_guided_core",
+          "requested_blocks": 11
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 2,
+          "region": "right_terminal_relief",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.32679738562091504,
+        "energy_balance_effective_75nm": 0.5778882689171099,
+        "instability_penalty": 0.18571428571428572,
+        "largest_snap_nm": 13.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 3.9987704022732615e-10,
+        "score": 0.4624797103768414,
+        "stable_crack_growth": 0.6718487394957984,
+        "total_crack_surface": 0.6666666666666696,
+        "work_to_target_extension": 0.10768690943530976
+      },
+      "source_variant_index": 15,
+      "status": "ok",
+      "variant_id": "mid_right_guided_relief_corridor_local_split_test_v015"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".....2...22.22......",
+        ".....222222.222.222.",
+        ".....222222.22.2222.",
+        ".....2.22.222222.22.",
+        ".......22.222222....",
+        "...........22..2....",
+        "...........2........"
+      ],
+      "design_id": "mid_right_guided_relief_corridor_local_split_test_v000_tetris52",
+      "dof_state": {
+        "core_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "main_guided_core"
+          ],
+          "value": -1
+        },
+        "terminal_compactness": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_relief"
+          ],
+          "value": -1
+        }
+      },
+      "objective_value": 0.4614994122138173,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 11,
+          "region": "main_guided_core",
+          "requested_blocks": 11
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 2,
+          "region": "right_terminal_relief",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.5707762557077626,
+        "energy_balance_effective_75nm": 0.531842662265217,
+        "instability_penalty": 0.1666666666671429,
+        "largest_snap_nm": 11.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 1.2594214026733663e-09,
+        "score": 0.4614994122138173,
+        "stable_crack_growth": 0.6309523809521428,
+        "total_crack_surface": 1.0,
+        "work_to_target_extension": 0.09686747834777536
+      },
+      "source_variant_index": 0,
+      "status": "ok",
+      "variant_id": "mid_right_guided_relief_corridor_local_split_test_v000"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".....2...2.......2..",
+        ".....222.2..22...22.",
+        ".....222222.22.2222.",
+        ".....2.222222222.22.",
+        ".......22.222222....",
+        "......222.222..2....",
+        "...........22......."
+      ],
+      "design_id": "mid_right_guided_relief_corridor_local_split_test_v002_tetris52",
+      "dof_state": {
+        "core_recentering": {
+          "parameter": "x_shift",
+          "region_names": [
+            "main_guided_core"
+          ],
+          "value": -1
+        },
+        "terminal_compactness": {
+          "parameter": "density_bias",
+          "region_names": [
+            "right_terminal_relief"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.46012982152157145,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 11,
+          "region": "main_guided_core",
+          "requested_blocks": 11
+        },
+        {
+          "canonical_pattern": "compact_cluster",
+          "pattern": "compact_cluster",
+          "placed_blocks": 2,
+          "region": "right_terminal_relief",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.32679738562091504,
+        "energy_balance_effective_75nm": 0.514134770059101,
+        "instability_penalty": 0.16190476190428568,
+        "largest_snap_nm": 11.333333333299997,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 3.372280439650702e-10,
+        "score": 0.46012982152157145,
+        "stable_crack_growth": 0.7008658008660389,
+        "total_crack_surface": 0.6666666666666674,
+        "work_to_target_extension": 0.09380439953238251
+      },
+      "source_variant_index": 2,
+      "status": "ok",
+      "variant_id": "mid_right_guided_relief_corridor_local_split_test_v002"
+    }
+  ],
+  "protocol": "tetris52_paper_v2_cycle_observation_state_v1",
+  "purpose": "Cumulative within-cycle observation record. It may inform later reflections and next-cycle memory, but it does not authorize geometry redesign inside the current cycle.",
+  "role_boundary": {
+    "agent_design": "cycle_boundary_only",
+    "no_within_cycle_redesign": true,
+    "optimizer_action": "select_batches_inside_fixed_compiled_subspace",
+    "reflection_action": "record_and_interpret_evidence_only"
+  },
+  "suspect_or_harmful_features": [
+    "worst-case instability_penalty=0.1571",
+    "worst-case edge_artifact_score=0.7192"
+  ],
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  }
+}

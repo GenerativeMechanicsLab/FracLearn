@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="34" text-anchor="middle" font-size="22" font-family="Arial">Expert: Deletion Jump Per Accepted Step</text>
+<line x1="105" y1="472" x2="870" y2="472" stroke="black"/>
+<line x1="105" y1="60" x2="105" y2="472" stroke="black"/>
+<line x1="105.000" y1="60" x2="105.000" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="105.000" y1="472" x2="105.000" y2="478" stroke="black"/>
+<text x="105.000" y="495" text-anchor="middle" font-size="12" font-family="Arial">1.00</text>
+<line x1="296.250" y1="60" x2="296.250" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="296.250" y1="472" x2="296.250" y2="478" stroke="black"/>
+<text x="296.250" y="495" text-anchor="middle" font-size="12" font-family="Arial">16.8</text>
+<line x1="487.500" y1="60" x2="487.500" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="487.500" y1="472" x2="487.500" y2="478" stroke="black"/>
+<text x="487.500" y="495" text-anchor="middle" font-size="12" font-family="Arial">32.5</text>
+<line x1="678.750" y1="60" x2="678.750" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="678.750" y1="472" x2="678.750" y2="478" stroke="black"/>
+<text x="678.750" y="495" text-anchor="middle" font-size="12" font-family="Arial">48.2</text>
+<line x1="870.000" y1="60" x2="870.000" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="870.000" y1="472" x2="870.000" y2="478" stroke="black"/>
+<text x="870.000" y="495" text-anchor="middle" font-size="12" font-family="Arial">64.0</text>
+<line x1="105" y1="472.000" x2="870" y2="472.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="472.000" x2="105" y2="472.000" stroke="black"/>
+<text x="95" y="476.000" text-anchor="end" font-size="12" font-family="Arial">-5.16</text>
+<line x1="105" y1="369.000" x2="870" y2="369.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="369.000" x2="105" y2="369.000" stroke="black"/>
+<text x="95" y="373.000" text-anchor="end" font-size="12" font-family="Arial">18.9</text>
+<line x1="105" y1="266.000" x2="870" y2="266.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="266.000" x2="105" y2="266.000" stroke="black"/>
+<text x="95" y="270.000" text-anchor="end" font-size="12" font-family="Arial">43.0</text>
+<line x1="105" y1="163.000" x2="870" y2="163.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="163.000" x2="105" y2="163.000" stroke="black"/>
+<text x="95" y="167.000" text-anchor="end" font-size="12" font-family="Arial">67.1</text>
+<line x1="105" y1="60.000" x2="870" y2="60.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="60.000" x2="105" y2="60.000" stroke="black"/>
+<text x="95" y="64.000" text-anchor="end" font-size="12" font-family="Arial">91.2</text>
+<polyline fill="none" stroke="#ea580c" stroke-width="2.4" points="105.000,449.929 117.143,449.929 129.286,449.929 141.429,449.929 153.571,449.929 165.714,449.929 177.857,449.929 190.000,449.929 202.143,449.929 214.286,449.929 226.429,449.929 238.571,449.929 250.714,449.929 262.857,449.929 275.000,445.651 287.143,445.651 299.286,449.929 311.429,449.929 323.571,449.929 335.714,449.929 347.857,266.000 360.000,377.213 372.143,364.380 384.286,424.264 396.429,449.929 408.571,428.542 420.714,227.503 432.857,218.949 445.000,437.096 457.143,441.374 469.286,428.542 481.429,317.329 493.571,304.497 505.714,437.096 517.857,445.651 530.000,338.716 542.143,330.161 554.286,445.651 566.429,437.096 578.571,411.432 590.714,437.096 602.857,441.374 615.000,432.819 627.143,82.071 639.286,94.904 651.429,437.096 663.571,437.096 675.714,437.096 687.857,437.096 700.000,437.096 712.143,437.096 724.286,437.096 736.429,437.096 748.571,437.096 760.714,437.096 772.857,437.096 785.000,437.096 797.143,441.374 809.286,428.542 821.429,449.929 833.571,449.929 845.714,449.929 857.857,449.929 870.000,449.929"/>
+<text x="450.0" y="536" text-anchor="middle" font-size="16" font-family="Arial">accepted load index</text>
+<g transform="translate(26 280.0) rotate(-90)"><text text-anchor="middle" font-size="16" font-family="Arial">newly broken elements [count]</text></g>
+<line x1="119" y1="78" x2="145" y2="78" stroke="#ea580c" stroke-width="3"/>
+<text x="153" y="83" font-size="13" font-family="Arial">newly broken elements</text>
+</svg>

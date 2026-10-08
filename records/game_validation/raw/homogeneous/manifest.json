@@ -1,0 +1,81 @@
+{
+  "backend_root": "archive://fem-source/test/fem_cst_patch/material_design_game",
+  "files": [
+    {
+      "bytes": 3472,
+      "path": "README.md",
+      "provenance_class": "documentation",
+      "sha256": "188e2f347e4a2b77fb62f6b430d434b4d75d91acc7c43a0528dcf0646b5b1ad4"
+    },
+    {
+      "bytes": 529,
+      "path": "case_crack_state_summary.csv",
+      "provenance_class": "historical_exact_aggregate",
+      "sha256": "d2969e0a14d666aac945bf99c52d402ca1bbf8b35fdfccb2cb063816568e9230"
+    },
+    {
+      "bytes": 609,
+      "path": "energy_benchmark.csv",
+      "provenance_class": "historical_exact_aggregate_plus_recalculation",
+      "sha256": "336d8264e796d537e6dfb9c22f5094eb23292bdc05dceedc12b94d2c861cee64"
+    },
+    {
+      "bytes": 1780,
+      "path": "energy_benchmark.json",
+      "provenance_class": "historical_exact_aggregate_plus_recalculation",
+      "sha256": "d05bb8db780790c3e53a657b275229d7c41eff1418c53d279689de87d0a66f85"
+    },
+    {
+      "bytes": 322,
+      "path": "initial_crack_and_protected_regions.csv",
+      "provenance_class": "historical_protocol_definition",
+      "sha256": "1e7b8ad9fb20d8099e887d112a8c6ab9619096e1659751936e4e92b397865f05"
+    },
+    {
+      "bytes": 6556,
+      "path": "metadata.json",
+      "provenance_class": "historical_protocol_and_units",
+      "sha256": "22ad4eb69d7406dcbfbe5c65b9b52cdfe441b5fbb9bec823bcd10df4e5850097"
+    },
+    {
+      "bytes": 594,
+      "path": "response_characteristics.csv",
+      "provenance_class": "historical_exact_aggregate",
+      "sha256": "36191177405350a57bf454775601a7e7cb9242af6c9fc640902dc13a09d572e9"
+    },
+    {
+      "bytes": 1038,
+      "path": "response_history_landmarks.csv",
+      "provenance_class": "historical_reported_landmarks",
+      "sha256": "5f96c4c6eb42a1bade9a311906c5bd1ce4e40532e964217ab33a0ba46e4acffe"
+    },
+    {
+      "bytes": 243150,
+      "path": "shared_mesh.npz",
+      "provenance_class": "same_protocol_geometry_only",
+      "sha256": "f487883f0e0ec675eef1ce5f5982a3cab24ddf4fb7e4a3e828cbb0ed83829f75"
+    },
+    {
+      "bytes": 2074318,
+      "path": "shared_mesh_elements.csv",
+      "provenance_class": "same_protocol_geometry_only",
+      "sha256": "d0b6abb8736752197c5259353b96c659897c5fe5e58dfc9f317028d67621e450"
+    },
+    {
+      "bytes": 960756,
+      "path": "shared_mesh_nodes.csv",
+      "provenance_class": "same_protocol_geometry_only",
+      "sha256": "8162cfa70aa449bc8c604f9c24ba179d15602c4991f2cf81e8c0cc6b143d256a"
+    },
+    {
+      "bytes": 1989,
+      "path": "source_availability.json",
+      "provenance_class": "archive_audit",
+      "sha256": "880cb5b5f381200d9394f9377e72b824e0d360ae85eea5a225df5ce03dac24db"
+    }
+  ],
+  "generated_without_fem_rerun": true,
+  "historical_outputs_modified": false,
+  "schema": "fraclearn_figure_s1_homogeneous_bundle_v1",
+  "shared_mesh_source": "archive://fem-source/test/fem_cst_patch/material_design_game_HPC/results/open070_hpc_single_phase1_physical_20260515_152139/episodes_agent/hpc_benchmark_diag_phase1_open070_d10_xm20_r1s60"
+}

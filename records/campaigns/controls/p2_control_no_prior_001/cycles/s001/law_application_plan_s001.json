@@ -1,0 +1,145 @@
+{
+  "artifact_risk_controls": {
+    "checks": [
+      "Do not accept score gains with off_path_penalty > 0 or daughter_crack_score > 0",
+      "Do not treat residual_load_capacity gains alone as success",
+      "Do not accept edge_artifact_score inflation toward the v015 harmful regime",
+      "Compare all new variants first against the clean champion v023, not the contaminated high-scoring v000",
+      "Require status ok and coherent target-reaching behavior before mechanism interpretation",
+      "Use full-score comparison, not any single sub-metric, as the final acceptance rule"
+    ]
+  },
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_control_no_prior_001",
+  "can_feed_agent": true,
+  "champion_feature_audit": {
+    "champion_reference": {
+      "design_id": "center_guided_band_diagnostic_v023_tetris52",
+      "source_round": 0,
+      "source_variant_index": 23,
+      "variant_id": "center_guided_band_diagnostic_v023"
+    },
+    "explicit_ablation_only_features": [
+      "compact central guide strength/compactness",
+      "necessity of right-shifted guide placement relative to a recentered or weakened guide"
+    ],
+    "must_preserve_as_control": [
+      "uses_secondary_material_region",
+      "pattern:horizontal_band",
+      "pattern:compact_cluster",
+      "intersects_centerline_y4",
+      "intersects_crack_corridor_y3_y5",
+      "near_left_entry",
+      "near_right_exit",
+      "phase2_cluster_count=1",
+      "band_vertical_position:y_shift=0",
+      "guide_x_alignment:x_shift=1"
+    ]
+  },
+  "change_level": "local_refinement",
+  "change_rationale": "Evidence pressure is refine with baseline_or_inconclusive status, and the learning contract forbids mechanism switching. The current clean champion v023 is strong, so the next cycle should preserve the same guide-and-band family, include an exact champion replay as control, and test only one or two local geometry changes plus one explicit ablation-like diagnostic.",
+  "cycle_id": "s001",
+  "geometry_change_summary": {
+    "explicit_ablation": [
+      "Weaken or recenter the compact central guide while preserving the band and overall family to test whether guide concentration is truly necessary"
+    ],
+    "local_perturbation": [
+      "One or two immediate-neighborhood realization tweaks around the champion that do not alter the family or remove champion score-producing features",
+      "Small smoothing/compaction-style geometry edits only if they preserve the champion mechanism footprint"
+    ],
+    "preserved": [
+      "Exact champion replay included as required control",
+      "Same control-design mechanism and same two-region family",
+      "Boundary-avoiding interior horizontal band",
+      "Compact central guide present in baseline and perturbation probes",
+      "Single connected phase-2 cluster intent",
+      "Champion reference alignment y_shift=0, x_shift=1 retained in control and local perturbation probes"
+    ]
+  },
+  "next_experiment": {
+    "candidate_tests": [
+      {
+        "change_class": "local_perturbation",
+        "failure_condition": "Regression if score drops without clearer artifact/stability benefit, or if total_crack_surface/work_to_target_extension materially collapse.",
+        "name": "champion_local_perturbation_A",
+        "relative_to_control": "Preserve the exact family, preserve y_shift=0 and x_shift=1 intent, preserve compact central-guide + horizontal-band structure, and make only one nearest-neighbor realization tweak aimed at slightly smoothing or compacting the champion geometry without changing mechanism.",
+        "success_condition": "Primary success is score > 0.5264557804995723 with clean validity. Secondary success is within 0.005 of the champion if edge_artifact_score or instability_penalty improves with no contamination."
+      },
+      {
+        "change_class": "local_perturbation",
+        "failure_condition": "Same as perturbation A.",
+        "name": "champion_local_perturbation_B",
+        "relative_to_control": "Preserve the same family and champion alignment, but apply one alternative micro-adjustment in the immediate champion neighborhood to test whether the champion is near a local optimum or can be improved by a second nearby realization.",
+        "success_condition": "Same as perturbation A."
+      },
+      {
+        "change_class": "explicit_ablation",
+        "failure_condition": "Score/work/surface regress toward weaker centered-guide or weakened-guide cases, or edge artifact rises.",
+        "name": "weakened_or_recentered_guide_ablation",
+        "relative_to_control": "Preserve the boundary-avoiding band and single-cluster family, but explicitly weaken or recenter the compact central guide near the champion setting to test guide necessity.",
+        "success_condition": "Ablation is accepted only if it matches or beats champion score with equal clean validity and no worsening of edge_artifact_score; otherwise it remains a negative diagnostic confirming guide utility."
+      }
+    ],
+    "control_design": {
+      "champion_reference_metrics": {
+        "daughter_crack_score": 0.0,
+        "edge_artifact_score": 0.2557544757033248,
+        "instability_penalty": 0.1809523809528571,
+        "off_path_penalty": 0.0,
+        "residual_load_capacity": 0.12483651180543721,
+        "score": 0.5264557804995723,
+        "total_crack_surface": 0.8518518518518589,
+        "work_to_target_extension": 0.10409079289252217
+      },
+      "change_class": "preserve",
+      "design_id": "center_guided_band_diagnostic_v023_tetris52",
+      "replay_type": "exact_champion_replay"
+    }
+  },
+  "plateau_response": {
+    "old_assumption_under_pressure": "The current champion geometry is good, but the necessity of the compact right-shifted central guide is only partially validated because no true weakened-guide control has been run near the champion.",
+    "what_is_changed_this_cycle": "Keep the same family and champion control, then change only the law roles toward a controlled local refinement plus a guide-weakening diagnostic ablation around the champion neighborhood.",
+    "what_is_not_being_repeated": "We are not broadening to unrelated motifs, not repeating broad y_shift/x_shift sweeps as if the mechanism were unresolved globally, and not optimizing residual_load_capacity or total_crack_surface in isolation."
+  },
+  "primary_design_goal": "Beat or closely match the clean champion score while preserving off-path-free, daughter-crack-free behavior and avoiding edge-artifact inflation.",
+  "protocol": "tetris52_paper_v2_phase2_law_application_plan_v1",
+  "selected_laws": [
+    {
+      "expected_fem_signature": "A productive local refinement should raise score above 0.5264557804995723 or land within 0.005 if it clearly reduces edge_artifact_score or instability_penalty without losing clean target-reaching behavior. Target_progress and projected_fracture_progress should remain 1.0, off_path_penalty and daughter_crack_score should remain 0.0, and any gain should come with preserved or improved total_crack_surface and work_to_target_extension rather than a single-metric trade.",
+      "law_id": "neutral_fem_evidence_and_validity_checking",
+      "planned_test": "Control plus one local perturbation around the exact champion replay: preserve the horizontal band and compact central guide, preserve y_shift=0 and x_shift=1 as the baseline alignment, and apply only one or two nearest-neighbor geometry realizations within the same family to seek slightly lower edge_artifact_score and/or instability_penalty while retaining champion-level crack surface and work.",
+      "role": "productive",
+      "why_selected": "This is the only core law available in the no-prior control, and current evidence supports a same-family refinement strategy: v023 achieved the best clean score with y_shift=0 and x_shift=1 while preserving validity."
+    },
+    {
+      "expected_fem_signature": "If the compact central guide is genuinely helpful, then a weakened-guide or guide-recentered control near the champion should lose score and/or lose fracture-energy-related terms such as total_crack_surface, energy_balance_effective_75nm, or work_to_target_extension, or show worse edge_artifact_score. If the ablation matches or beats the champion cleanly, the guide mechanism claim weakens.",
+      "law_id": "neutral_fem_evidence_and_validity_checking",
+      "planned_test": "Explicit ablation near the champion: keep the family, band presence, boundary-avoiding structure, and phase2_cluster_count=1, but weaken or recenter the compact central guide while holding the band near the champion configuration. This must be declared as explicit_ablation and judged against the exact v023 replay.",
+      "role": "diagnostic",
+      "why_selected": "Memory explicitly identifies unresolved central-guide necessity as the main mechanism question. The next cycle must include an ablation-like comparison instead of assuming the guide is causal."
+    },
+    {
+      "expected_fem_signature": "Accept only candidates with status ok, target_progress=1.0, projected_fracture_progress=1.0, off_path_penalty=0.0, daughter_crack_score=0.0, and no emergence of bypass-like or secondary-crack behavior. Reject apparent score gains if accompanied by edge_artifact_score inflation toward the harmful regime or if instability rises without enough score benefit.",
+      "law_id": "neutral_fem_evidence_and_validity_checking",
+      "planned_test": "Run all proposed variants through a strict screen against the clean champion signature: compare score first, then disqualify or down-rank any variant that improves score mainly through off-path, daughter-crack, or edge-artifact behavior. Use v023 as the acceptance anchor, not v000.",
+      "role": "validity",
+      "why_selected": "Past evidence includes a contaminated high scorer v000 and an edge-artifact collapse v015, so the next cycle must prevent false success when interpreting any score change."
+    },
+    {
+      "expected_fem_signature": "A successful realization tweak should preserve the champion's clean crack-path signature while nudging edge_artifact_score downward and ideally reducing instability_penalty modestly, without collapsing total_crack_surface from the champion's 0.8519 range or work_to_target_extension from the 0.1041 range.",
+      "law_id": "new_candidate:champion_neighborhood_smooth_refinement",
+      "planned_test": "Apply at most one additional local perturbation that slightly smooths or compacts the champion neighborhood while preserving all required family features and the right-shifted mid-height architecture. Compare directly to the exact champion replay and the weakened-guide ablation.",
+      "role": "realization",
+      "why_selected": "Within this campaign, local geometry realization differences inside the same family produced large score swings, including v023 outperforming nearby same-family contrasts. A small realization law is justified if tied to a direct test rather than a new mechanism claim."
+    }
+  ],
+  "synthesis_mode": "openai",
+  "unselected_laws": [
+    {
+      "law_id": "none_no_prior_control_named_mechanisms",
+      "reason": "No named structured-knowledge Phase-2 mechanics are available or allowed in this no-prior control; importing them would violate the knowledge condition."
+    }
+  ],
+  "working_hypothesis": "Within the existing boundary-avoiding horizontal-band plus compact central-guide family, the clean champion v023 is strong because a mid-height band with right-shifted compact guidance creates high crack surface and work-to-target without off-path or daughter-crack contamination. The next cycle should test whether a very local refinement can exceed v023 on full score, and whether the compact right-shifted guide is truly necessary by comparing the exact champion replay against a nearby weakened-guide ablation under the same family constraints."
+}

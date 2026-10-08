@@ -1,0 +1,51 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c009",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-13T17:03:00.162335+00:00",
+  "cycle_id": "s007",
+  "protocol": "tetris52_paper_v2_phase2_law_design_gate_v1",
+  "reasons": [],
+  "required_tests": [
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "Preserved route quality plus equal-or-better score and no new bypass or off-path growth.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": false,
+      "purpose": "Any descendant that beats 0.58055 on score, or stays within 0.005 while materially improving residual_load_capacity or instability_penalty without worse route quality.",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "design_role": "validity",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": true,
+      "purpose": "The diagnostic clarifies whether support recovery is achievable inside width-3, or whether width-2 remains the better support anchor despite lower current score.",
+      "test_role": "ablation"
+    }
+  ],
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only a hard protected/support/boundary-region or explicit rule event would make secondary fracture artifact_secondary_fracture.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "none",
+    "productive_if": "A secondary fracture would only be treated as productive if FEM shows it raises full score or reaches within 0.005 of the control while preserving or improving target/progress terms and providing convincing crack-path and load-history evidence of useful redistribution rather than bypass."
+  },
+  "status": "pass",
+  "warnings": []
+}

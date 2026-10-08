@@ -1,0 +1,58 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "runner",
+  "can_feed_agent": true,
+  "contract_reasons": [
+    "No prior learning contract is available for this first cycle."
+  ],
+  "contract_verdict": "contract_pass",
+  "geometry_repair_loop": {
+    "attempt_count": 2,
+    "final_valid_variant_count": 24,
+    "mechanism": "bounded_agent_geometry_revisions_inside_run_round",
+    "revision_records": [
+      {
+        "accepted": true,
+        "after_valid_variants": 24,
+        "before_valid_variants": 8,
+        "rejection_reason": "",
+        "revision_dir": "geometry_revisions/revision_000",
+        "revision_index": 0,
+        "revision_level": "geometry_repair",
+        "revision_reason": "Deterministic compilation failed because terminal_recenter_band repeatedly placed 0/2 blocks across all density_bias states, while the primary and context regions remained placeable. This revision preserves the mechanism and three-region family but broadens, simplifies, and de-crowds the terminal region, while narrowing the unstable DOF space to improve executable variant count.",
+        "schema_repair_count": 0,
+        "what_changed": [
+          "Changed terminal_recenter_band pattern from horizontal_stagger to compact_cluster to reduce narrow-stripe packing failure.",
+          "Broadened terminal_recenter_band region window and reduced competition with adjacent regions.",
+          "Adjusted terminal_context_cloud window to remain nearby but less overlapping with the terminal region's core placement area.",
+          "Preserved total budget 9+2+2 and three-region mechanism.",
+          "Narrowed champion_anchor_shift values from [1] as a fixed branch to [0,1] so all declared states remain in bounds and provide a constructible control/perturb comparison.",
+          "Reduced terminal_engagement_mode values from [-1,0,1] to [-1,1] because the middle state provided no constructibility benefit and repeatedly failed alongside the others.",
+          "Kept only two region-level DOFs, with modest executable ranges."
+        ]
+      }
+    ]
+  },
+  "min_valid_variants": 24,
+  "protocol": "tetris52_paper_v2_geometry_gate_v1",
+  "reasons": [],
+  "region_placement_failure_summary": [],
+  "repair_guidance": [
+    "Preserve the mechanism if it is still expressible; repair only geometry/subspace.",
+    "Use region_placement_failure_summary to broaden failing regions, rebalance budgets, add flexible shapes, or separate competing regions.",
+    "If constrained-first and recipe-order attempts fail in different regions, treat the recipe as over-constrained rather than as a single ordering bug.",
+    "Do not send the family to FEM until the geometry gate is ready_for_fem."
+  ],
+  "round_dir": "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c015_s006/round_000",
+  "should_run_fem": true,
+  "source_files": {
+    "compiled": "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c015_s006/round_000/compiled_variants.json",
+    "geometry_feedback": "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c015_s006/round_000/geometry_mock_feedback.json",
+    "revision_history": "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c015_s006/round_000/geometry_revision_history.json",
+    "validation_report": "archive://historical-workspace_phase2_runs/p2_c015/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c015_s006/round_000/validation_report.json"
+  },
+  "status": "ready_for_fem",
+  "valid_variant_count": 24,
+  "validity_rate": 1.0,
+  "variant_count": 24
+}

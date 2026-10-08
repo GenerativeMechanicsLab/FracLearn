@@ -1,0 +1,27 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "blocked_move_patterns": [],
+  "campaign_id": "p2_c009",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-13T04:14:44.701383+00:00",
+  "cycle_id": "s000",
+  "observed_change_level": "mechanism_recombination",
+  "plateaued_context": {
+    "accepted_champion": "",
+    "flat_or_regressed_streak": 0,
+    "raw_artifact_champion": ""
+  },
+  "pressure": "refine",
+  "pressure_reason": "initial Phase-2 cycle establishes a working hypothesis; all disciplined change levels are allowed",
+  "protocol": "tetris52_paper_v2_phase2_pressure_gate_v1",
+  "reasons": [],
+  "required_change_level": [
+    "diagnostic_test",
+    "hypothesis_replacement",
+    "local_refinement",
+    "mechanism_recombination"
+  ],
+  "status": "pass",
+  "warnings": []
+}

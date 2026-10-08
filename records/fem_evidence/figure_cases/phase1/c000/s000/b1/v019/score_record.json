@@ -1,0 +1,88 @@
+{
+  "batch": "b1",
+  "campaign": "c000",
+  "crack_path_design_grid": {
+    "combined_material_crack_ascii": [
+      "111111xxxxxxxxxxx111",
+      "11111xx2222222211111",
+      "11111x22212122211111",
+      "1111xx22212222211111",
+      "----x212222222211111",
+      "1111x222221222211111",
+      "1111xx22221222211111",
+      "11111xx1211121211111",
+      "111111xxxxxxxxxxxxxx"
+    ],
+    "row_order": "top_to_bottom",
+    "summary": {
+      "active_cell_count": 36,
+      "all_activity_bbox": {
+        "ix_max": 19,
+        "ix_min": 4,
+        "iy_max": 8,
+        "iy_min": 0
+      },
+      "edge_crack_cell_count": 1,
+      "initial_crack_cell_count": 5,
+      "main_crack_bbox": {
+        "ix_max": 19,
+        "ix_min": 4,
+        "iy_max": 8,
+        "iy_min": 0
+      },
+      "main_crack_cell_count": 36,
+      "secondary_or_off_path_cell_count": 0,
+      "surface_length_nm_total": 411.20987951330585
+    }
+  },
+  "cycle": "s000",
+  "design_id": "midspan_staggered_process_zone_v019_tetris52",
+  "failure_mode": "target_extension_reached",
+  "feedback_text": "Crack reached the target extension of 70 nm at load index 53.",
+  "metrics": {
+    "final_to_peak_force_ratio": 1.1008778423123553e-10,
+    "largest_snap_nm": 7.333333333300004
+  },
+  "phase": "phase1",
+  "score": 0.5317019429038408,
+  "score_protocol": "design_v4",
+  "score_terms": {
+    "branch_reliability": 0.9872881355932204,
+    "contained_branching_score": 0.694385593220339,
+    "crack_surface_creation": 1.0,
+    "daughter_crack_score": 0.0,
+    "delayed_damage_onset": 0.0,
+    "designable_crack_surface_fraction": 1.0,
+    "edge_artifact_score": 0.21186440677966104,
+    "edge_failure_penalty": 0.05084745762711865,
+    "energy_balance_effective_75nm": 0.4743735700525806,
+    "energy_per_designable_deleted_element": 0.7816708339760261,
+    "growth_increment_score": 0.5555555555555556,
+    "instability_penalty": 0.10476190476142863,
+    "interface_penalty": 0.1691842900302115,
+    "manufacturing_complexity": 0.1015105740181269,
+    "manufacturing_simplicity": 0.8984894259818731,
+    "off_path_penalty": 0.0,
+    "peak_force_reference": 3000000.0,
+    "peak_reaction_force": 0.4137404034349462,
+    "phase2_cluster_count": 1,
+    "phase2_cluster_norm": 0.0,
+    "projected_fracture_progress": 1.0,
+    "residual_final_force_curvature": 0.35,
+    "residual_final_force_reference_nN": 3000000.0,
+    "residual_final_force_score": 3.7731762913315255e-10,
+    "residual_load_capacity": 4.1140271130474907e-10,
+    "residual_load_capacity_raw": 1.1008778423123553e-10,
+    "residual_ratio_curvature": 0.25,
+    "residual_ratio_score": 4.4856687787882523e-10,
+    "stable_crack_growth": 0.7253968253970635,
+    "target_progress": 1.0,
+    "total_crack_surface": 1.0,
+    "work_to_target_extension": 0.07810649158618096
+  },
+  "source_feedback_path": "backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c000_s000_fem_b1/round_000/tetris_fem_feedback.json",
+  "source_run": "tetris52_paper_v2_learning_contract_gpt54_v2_c000_s000",
+  "source_variant_index": 19,
+  "status": "ok",
+  "variant_id": "midspan_staggered_process_zone_v019"
+}

@@ -1,0 +1,1041 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "agent",
+  "batch_best_scores": [
+    0.5377531929883452,
+    0.5686287763478095,
+    0.5321616505494918
+  ],
+  "batch_records": [
+    {
+      "batch_id": "b0",
+      "best_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          ".........2..22......",
+          "....22..222.22......",
+          "....222.222.222.2...",
+          "....2222.22222.22...",
+          "....22222.222.222...",
+          ".....2222..22.2.2...",
+          ".....2.2............",
+          "...................."
+        ],
+        "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v018_tetris52",
+        "dof_state": {
+          "process_zone_x_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.5377531929883452,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 13,
+            "region": "central_process_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.2932551319648094,
+          "energy_balance_effective_75nm": 0.4870197154786802,
+          "instability_penalty": 0.11904761904714281,
+          "largest_snap_nm": 8.333333333299997,
+          "phase2_cluster_count": 3,
+          "residual_load_capacity": 0.46945127720620417,
+          "score": 0.5377531929883452,
+          "stable_crack_growth": 0.7140610961368059,
+          "total_crack_surface": 0.7429193899782164,
+          "work_to_target_extension": 0.08973913244907998
+        },
+        "source_variant_index": 18,
+        "status": "ok",
+        "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v018"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c000_s002_fem_b0/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "..........22.22.....",
+          ".....222..22.22.2...",
+          ".....222.222.22222..",
+          ".....2222.22222222..",
+          ".......222.222.222..",
+          ".......22..222.2.2..",
+          ".......2............",
+          "...................."
+        ],
+        "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v015_tetris52",
+        "dof_state": {
+          "process_zone_x_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": 1
+          }
+        },
+        "objective_value": 0.49124668771591296,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 13,
+            "region": "central_process_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.2538071065989848,
+          "energy_balance_effective_75nm": 0.45437095038921316,
+          "instability_penalty": 0.13809523809571433,
+          "largest_snap_nm": 9.666666666700003,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.037844169282864146,
+          "score": 0.49124668771591296,
+          "stable_crack_growth": 0.6756332320159726,
+          "total_crack_surface": 0.8583877995642742,
+          "work_to_target_extension": 0.0810745047522184
+        },
+        "source_variant_index": 15,
+        "status": "ok",
+        "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v015"
+      }
+    },
+    {
+      "batch_id": "b1",
+      "best_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          ".........2..22......",
+          "....22..222.222.....",
+          "....222.222.22222...",
+          "....222.222.22222...",
+          "......222.222.222...",
+          "......22..222.2.2...",
+          "......22...2........",
+          "...................."
+        ],
+        "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v016_tetris52",
+        "dof_state": {
+          "process_zone_x_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.5686287763478095,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 13,
+            "region": "central_process_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.2557544757033248,
+          "energy_balance_effective_75nm": 0.5192297933304075,
+          "instability_penalty": 0.2666666666671429,
+          "largest_snap_nm": 18.666666666700003,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.4795338060363003,
+          "score": 0.5686287763478095,
+          "stable_crack_growth": 0.6113475177302583,
+          "total_crack_surface": 0.8518518518518549,
+          "work_to_target_extension": 0.11326930500474358
+        },
+        "source_variant_index": 16,
+        "status": "ok",
+        "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v016"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c000_s002_fem_b1/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "..........22..2.....",
+          ".....2.2..22.222....",
+          ".....222.222.222....",
+          ".....222.222222222..",
+          ".....22222.222.222..",
+          ".....2222...22.2.2..",
+          ".......22...........",
+          "...................."
+        ],
+        "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v007_tetris52",
+        "dof_state": {
+          "process_zone_x_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": 1
+          }
+        },
+        "objective_value": 0.4926660513572056,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 13,
+            "region": "central_process_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.2638522427440634,
+          "energy_balance_effective_75nm": 0.4512373534158288,
+          "instability_penalty": 0.1,
+          "largest_snap_nm": 7.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.10575637475294161,
+          "score": 0.4926660513572056,
+          "stable_crack_growth": 0.6166666666666667,
+          "total_crack_surface": 0.8257080610021813,
+          "work_to_target_extension": 0.0799507656075398
+        },
+        "source_variant_index": 7,
+        "status": "ok",
+        "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v007"
+      }
+    },
+    {
+      "batch_id": "b2",
+      "best_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          "..........2.2.......",
+          ".....22..2222222....",
+          ".....222.2222222....",
+          ".....2222.2222.222..",
+          ".......222.222.222..",
+          ".......222.222.222..",
+          "........2...2.......",
+          "...................."
+        ],
+        "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v017_tetris52",
+        "dof_state": {
+          "process_zone_x_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": 1
+          }
+        },
+        "objective_value": 0.5321616505494918,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 13,
+            "region": "central_process_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.22522522522522526,
+          "energy_balance_effective_75nm": 0.5090144497382187,
+          "instability_penalty": 0.2523809523814285,
+          "largest_snap_nm": 17.666666666699996,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.10506111955411804,
+          "score": 0.5321616505494918,
+          "stable_crack_growth": 0.6071428571426192,
+          "total_crack_surface": 0.9673202614379117,
+          "work_to_target_extension": 0.09835120009776378
+        },
+        "source_variant_index": 17,
+        "status": "ok",
+        "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v017"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c000_s002_fem_b2/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          ".....22.......2.....",
+          ".....22.222.222.....",
+          "....222.222.222.2...",
+          "....222.22222.2.2...",
+          "....22222.222.222...",
+          "....2..22.222..22...",
+          ".......22...........",
+          "...................."
+        ],
+        "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v002_tetris52",
+        "dof_state": {
+          "process_zone_x_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.49026010801939957,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 13,
+            "region": "central_process_zone",
+            "requested_blocks": 13
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.29069767441860467,
+          "energy_balance_effective_75nm": 0.5039232501217554,
+          "instability_penalty": 0.13809523809571433,
+          "largest_snap_nm": 9.666666666700003,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.1484464543304801,
+          "score": 0.49026010801939957,
+          "stable_crack_growth": 0.6232600732598351,
+          "total_crack_surface": 0.7494553376906343,
+          "work_to_target_extension": 0.09524153575854219
+        },
+        "source_variant_index": 2,
+        "status": "ok",
+        "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v002"
+      }
+    }
+  ],
+  "can_feed_agent": true,
+  "confirmed_useful_features": [
+    "champion keeps phase2_cluster_count=1",
+    "champion edge_artifact_score=0.2558",
+    "champion DOF process_zone_x_shift:x_shift=0"
+  ],
+  "current_cycle_champion": {
+    "batch_id": "b1",
+    "design_ascii_preview": [
+      "....................",
+      ".........2..22......",
+      "....22..222.222.....",
+      "....222.222.22222...",
+      "....222.222.22222...",
+      "......222.222.222...",
+      "......22..222.2.2...",
+      "......22...2........",
+      "...................."
+    ],
+    "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v016_tetris52",
+    "dof_state": {
+      "process_zone_x_shift": {
+        "parameter": "x_shift",
+        "region_names": [
+          "central_process_zone"
+        ],
+        "value": 0
+      }
+    },
+    "objective_value": 0.5686287763478095,
+    "region_allocation": [
+      {
+        "canonical_pattern": "vertical_stagger",
+        "pattern": "vertical_stagger",
+        "placed_blocks": 13,
+        "region": "central_process_zone",
+        "requested_blocks": 13
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.2557544757033248,
+      "energy_balance_effective_75nm": 0.5192297933304075,
+      "instability_penalty": 0.2666666666671429,
+      "largest_snap_nm": 18.666666666700003,
+      "phase2_cluster_count": 1,
+      "residual_load_capacity": 0.4795338060363003,
+      "score": 0.5686287763478095,
+      "stable_crack_growth": 0.6113475177302583,
+      "total_crack_surface": 0.8518518518518549,
+      "work_to_target_extension": 0.11326930500474358
+    },
+    "source_variant_index": 16,
+    "status": "ok",
+    "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v016"
+  },
+  "current_cycle_worst_case": {
+    "batch_id": "b2",
+    "design_ascii_preview": [
+      "....................",
+      ".....22.......2.....",
+      ".....22.222.222.....",
+      "....222.222.222.2...",
+      "....222.22222.2.2...",
+      "....22222.222.222...",
+      "....2..22.222..22...",
+      ".......22...........",
+      "...................."
+    ],
+    "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v002_tetris52",
+    "dof_state": {
+      "process_zone_x_shift": {
+        "parameter": "x_shift",
+        "region_names": [
+          "central_process_zone"
+        ],
+        "value": 0
+      }
+    },
+    "objective_value": 0.49026010801939957,
+    "region_allocation": [
+      {
+        "canonical_pattern": "vertical_stagger",
+        "pattern": "vertical_stagger",
+        "placed_blocks": 13,
+        "region": "central_process_zone",
+        "requested_blocks": 13
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.29069767441860467,
+      "energy_balance_effective_75nm": 0.5039232501217554,
+      "instability_penalty": 0.13809523809571433,
+      "largest_snap_nm": 9.666666666700003,
+      "phase2_cluster_count": 1,
+      "residual_load_capacity": 0.1484464543304801,
+      "score": 0.49026010801939957,
+      "stable_crack_growth": 0.6232600732598351,
+      "total_crack_surface": 0.7494553376906343,
+      "work_to_target_extension": 0.09524153575854219
+    },
+    "source_variant_index": 2,
+    "status": "ok",
+    "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v002"
+  },
+  "evaluated_representatives": [
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".........2..22......",
+        "....22..222.222.....",
+        "....222.222.22222...",
+        "....222.222.22222...",
+        "......222.222.222...",
+        "......22..222.2.2...",
+        "......22...2........",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v016_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5686287763478095,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2557544757033248,
+        "energy_balance_effective_75nm": 0.5192297933304075,
+        "instability_penalty": 0.2666666666671429,
+        "largest_snap_nm": 18.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.4795338060363003,
+        "score": 0.5686287763478095,
+        "stable_crack_growth": 0.6113475177302583,
+        "total_crack_surface": 0.8518518518518549,
+        "work_to_target_extension": 0.11326930500474358
+      },
+      "source_variant_index": 16,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v016"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".......2............",
+        ".....2222222.222....",
+        ".....2222222.222.2..",
+        ".....222222.22.222..",
+        ".....2.222.222.222..",
+        ".......222.222.2.2..",
+        "............2.......",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v011_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.5572788738526891,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.31645569620253167,
+        "energy_balance_effective_75nm": 0.40354899138751193,
+        "instability_penalty": 0.22380952380999994,
+        "largest_snap_nm": 15.666666666699996,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.9459397215975157,
+        "score": 0.5572788738526891,
+        "stable_crack_growth": 0.648095238095,
+        "total_crack_surface": 0.6884531590413968,
+        "work_to_target_extension": 0.10029893327535468
+      },
+      "source_variant_index": 11,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v011"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        ".........2..22......",
+        "....22..222.22......",
+        "....222.222.222.2...",
+        "....2222.22222.22...",
+        "....22222.222.222...",
+        ".....2222..22.2.2...",
+        ".....2.2............",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v018_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5377531929883452,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2932551319648094,
+        "energy_balance_effective_75nm": 0.4870197154786802,
+        "instability_penalty": 0.11904761904714281,
+        "largest_snap_nm": 8.333333333299997,
+        "phase2_cluster_count": 3,
+        "residual_load_capacity": 0.46945127720620417,
+        "score": 0.5377531929883452,
+        "stable_crack_growth": 0.7140610961368059,
+        "total_crack_surface": 0.7429193899782164,
+        "work_to_target_extension": 0.08973913244907998
+      },
+      "source_variant_index": 18,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v018"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "..........2.2.......",
+        ".....22..2222222....",
+        ".....222.2222222....",
+        ".....2222.2222.222..",
+        ".......222.222.222..",
+        ".......222.222.222..",
+        "........2...2.......",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v017_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.5321616505494918,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.22522522522522526,
+        "energy_balance_effective_75nm": 0.5090144497382187,
+        "instability_penalty": 0.2523809523814285,
+        "largest_snap_nm": 17.666666666699996,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.10506111955411804,
+        "score": 0.5321616505494918,
+        "stable_crack_growth": 0.6071428571426192,
+        "total_crack_surface": 0.9673202614379117,
+        "work_to_target_extension": 0.09835120009776378
+      },
+      "source_variant_index": 17,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v017"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "........22..........",
+        "....2.2.22..22.22...",
+        "....222.222.22222...",
+        "....22222.2222222...",
+        "....2.222.222.222...",
+        ".......22.222.222...",
+        "...........2........",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v008_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5214195143411551,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2710027100271003,
+        "energy_balance_effective_75nm": 0.38875940206340975,
+        "instability_penalty": 0.2523809523814286,
+        "largest_snap_nm": 17.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.47943247873564654,
+        "score": 0.5214195143411551,
+        "stable_crack_growth": 0.6129399585918944,
+        "total_crack_surface": 0.8039215686274552,
+        "work_to_target_extension": 0.08100539901937949
+      },
+      "source_variant_index": 8,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v008"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "........2....22.....",
+        "....222.222..22.....",
+        "....222.222.222.2...",
+        "....22.22222222.2...",
+        ".....2222.222.222...",
+        ".....2222.2.2.2.2...",
+        ".......22...........",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v004_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5146410523486195,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.25510204081632654,
+        "energy_balance_effective_75nm": 0.5249697322919882,
+        "instability_penalty": 0.17619047618999994,
+        "largest_snap_nm": 12.333333333299997,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.058168580315471265,
+        "score": 0.5146410523486195,
+        "stable_crack_growth": 0.661904761905,
+        "total_crack_surface": 0.8540305010893275,
+        "work_to_target_extension": 0.10072405543898529
+      },
+      "source_variant_index": 4,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v004"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        ".............2......",
+        "....222.2.2.22222...",
+        "....222.222.22222...",
+        "....222.222222222...",
+        "......222.222.222...",
+        ".......22.222..22...",
+        ".......22...........",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v000_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5097756304847734,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.23980815347721823,
+        "energy_balance_effective_75nm": 0.48714389121147844,
+        "instability_penalty": 0.11428571428571428,
+        "largest_snap_nm": 8.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.084140892045227,
+        "score": 0.5097756304847734,
+        "stable_crack_growth": 0.5142857142857142,
+        "total_crack_surface": 0.9084967320261469,
+        "work_to_target_extension": 0.08895672952558265
+      },
+      "source_variant_index": 0,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v000"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "........2...........",
+        "....22..222.2.222...",
+        "....222.222.222.2...",
+        "....2222222.22222...",
+        "....2.222.222.222...",
+        "......22...22.22....",
+        "...........22.22....",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v014_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5054363205014801,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2570694087403599,
+        "energy_balance_effective_75nm": 0.5054109972929551,
+        "instability_penalty": 0.15714285714285714,
+        "largest_snap_nm": 11.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.10764263340709039,
+        "score": 0.5054363205014801,
+        "stable_crack_growth": 0.5880952380952381,
+        "total_crack_surface": 0.8474945533769097,
+        "work_to_target_extension": 0.09495781739665773
+      },
+      "source_variant_index": 14,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v014"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        ".........2....2.....",
+        ".....2.2.222.222....",
+        ".....222.222.222....",
+        ".....2222222.22222..",
+        ".....2.222.2222222..",
+        "........22..2222.2..",
+        "............222.....",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v013_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.5040824521225671,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.2702702702702703,
+        "energy_balance_effective_75nm": 0.4378332841140566,
+        "instability_penalty": 0.11428571428571428,
+        "largest_snap_nm": 8.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.22687815209020928,
+        "score": 0.5040824521225671,
+        "stable_crack_growth": 0.6270676691729323,
+        "total_crack_surface": 0.8061002178649262,
+        "work_to_target_extension": 0.07971987677069022
+      },
+      "source_variant_index": 13,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v013"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        ".....2...2..........",
+        "....222.222.222.....",
+        "....222.222.222.....",
+        "....222222.222222...",
+        "....22222.222.222...",
+        "....2..22..22..22...",
+        "...........22.......",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v010_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.5000507455616042,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.33444816053511706,
+        "energy_balance_effective_75nm": 0.43926897200604503,
+        "instability_penalty": 0.2333333333328572,
+        "largest_snap_nm": 16.333333333300004,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.5434701877813346,
+        "score": 0.5000507455616042,
+        "stable_crack_growth": 0.6433333333335713,
+        "total_crack_surface": 0.6514161220043605,
+        "work_to_target_extension": 0.09580689697793923
+      },
+      "source_variant_index": 10,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v010"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        ".........22..2......",
+        "....22...22.222.....",
+        "....222.222.222.....",
+        "....22.222222.222...",
+        "....2.2222222.222...",
+        "......2222222.2.2...",
+        "........22..........",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v006_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.4995498265718768,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.25,
+        "energy_balance_effective_75nm": 0.5031620857107263,
+        "instability_penalty": 0.17619047618999994,
+        "largest_snap_nm": 12.333333333299997,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.08983457396369664,
+        "score": 0.4995498265718768,
+        "stable_crack_growth": 0.5482683982686364,
+        "total_crack_surface": 0.8714596949891105,
+        "work_to_target_extension": 0.09352537749403726
+      },
+      "source_variant_index": 6,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v006"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        ".........2....2.....",
+        ".....2.2.222.22222..",
+        ".....222.222.22222..",
+        ".....222.222222222..",
+        ".....2.222.222.222..",
+        ".......22...22..22..",
+        ".......2............",
+        "...................."
+      ],
+      "design_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v019_tetris52",
+      "dof_state": {
+        "process_zone_x_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "central_process_zone"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.49452084600708734,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 13,
+          "region": "central_process_zone",
+          "requested_blocks": 13
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.24875621890547264,
+        "energy_balance_effective_75nm": 0.44914230309441033,
+        "instability_penalty": 0.19047619047571435,
+        "largest_snap_nm": 13.333333333300004,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.06578100879381828,
+        "score": 0.49452084600708734,
+        "stable_crack_growth": 0.6547619047621428,
+        "total_crack_surface": 0.8758169934640548,
+        "work_to_target_extension": 0.07981117915568615
+      },
+      "source_variant_index": 19,
+      "status": "ok",
+      "variant_id": "midspan_staggered_process_zone_v004_interior_bounds_repair_v019"
+    }
+  ],
+  "protocol": "tetris52_paper_v2_cycle_observation_state_v1",
+  "purpose": "Cumulative within-cycle observation record. It may inform later reflections and next-cycle memory, but it does not authorize geometry redesign inside the current cycle.",
+  "role_boundary": {
+    "agent_design": "cycle_boundary_only",
+    "no_within_cycle_redesign": true,
+    "optimizer_action": "select_batches_inside_fixed_compiled_subspace",
+    "reflection_action": "record_and_interpret_evidence_only"
+  },
+  "suspect_or_harmful_features": [
+    "worst-case instability_penalty=0.1381",
+    "worst-case edge_artifact_score=0.2907"
+  ],
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  }
+}

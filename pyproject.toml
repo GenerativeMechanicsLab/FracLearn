@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fraclearn"
+version = "0.1.0"
+description = "Reference implementation and archived records for FracLearn"
+requires-python = ">=3.10"
+dependencies = ["matplotlib>=3.7", "openai>=2.36.0", "PyYAML>=6.0"]
+
+[project.optional-dependencies]
+replay = ["jupyterlab>=4", "numpy>=1.24", "pandas>=2"]
+
+[project.scripts]
+fraclearn-tetris52 = "tetris52_paper_v2.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["game", "fem_agent_tetris", "tetris52_paper_v2"]
+
+[tool.setuptools.package-data]
+fem_agent_tetris = ["prompts/*.md", "*.md"]

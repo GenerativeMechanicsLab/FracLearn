@@ -1,0 +1,56 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "runner",
+  "can_feed_agent": true,
+  "contract_reasons": [
+    "No silent champion-feature removal detected."
+  ],
+  "contract_verdict": "contract_pass",
+  "geometry_repair_loop": {
+    "attempt_count": 2,
+    "final_valid_variant_count": 20,
+    "mechanism": "bounded_agent_geometry_revisions_inside_run_round",
+    "revision_records": [
+      {
+        "accepted": true,
+        "after_valid_variants": 20,
+        "before_valid_variants": 10,
+        "rejection_reason": "",
+        "revision_dir": "geometry_revisions/revision_000",
+        "revision_index": 0,
+        "revision_level": "geometry_repair",
+        "revision_reason": "The previous proposal failed primarily because the enumerated y_shift=1 state moved the single region out of the grid, producing zero placed blocks and invalid 13-block count. This revision preserves the mechanism and single-region architecture, but removes the failing vertical DOF branch and slightly retracts the region height so the full enumerated subspace should remain constructible and interior.",
+        "schema_repair_count": 0,
+        "what_changed": [
+          "Removed process_zone_y_shift DOF entirely because y_shift=1 was a deterministic out-of-bounds failure mode.",
+          "Retracted central_process_zone y_range from [1,8] to [1,7] to restore interior margin while preserving crack-corridor crossing.",
+          "Kept single-region vertical_stagger mechanism and full 13-block budget unchanged.",
+          "Retained only one modest x_shift DOF with values [0,1] as the local perturbation subspace.",
+          "Clarified spacing preference toward interior connected packing to reduce edge-touching risk without changing mechanism."
+        ]
+      }
+    ]
+  },
+  "min_valid_variants": 16,
+  "protocol": "tetris52_paper_v2_geometry_gate_v1",
+  "reasons": [],
+  "region_placement_failure_summary": [],
+  "repair_guidance": [
+    "Preserve the mechanism if it is still expressible; repair only geometry/subspace.",
+    "Use region_placement_failure_summary to broaden failing regions, rebalance budgets, add flexible shapes, or separate competing regions.",
+    "If constrained-first and recipe-order attempts fail in different regions, treat the recipe as over-constrained rather than as a single ordering bug.",
+    "Do not send the family to FEM until the geometry gate is ready_for_fem."
+  ],
+  "round_dir": "experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c000_s002/round_000",
+  "should_run_fem": true,
+  "source_files": {
+    "compiled": "experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c000_s002/round_000/compiled_variants.json",
+    "geometry_feedback": "experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c000_s002/round_000/geometry_mock_feedback.json",
+    "revision_history": "experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c000_s002/round_000/geometry_revision_history.json",
+    "validation_report": "experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c000_s002/round_000/validation_report.json"
+  },
+  "status": "ready_for_fem",
+  "valid_variant_count": 20,
+  "validity_rate": 1.0,
+  "variant_count": 20
+}

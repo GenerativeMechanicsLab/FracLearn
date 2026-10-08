@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: >-
+  If you use FracLearn in your research, please cite this software record.
+title: FracLearn
+type: software
+version: 0.1.0
+authors:
+  - family-names: Ni
+    given-names: Bo
+    orcid: "https://orcid.org/0000-0003-2537-591X"
+    email: nibo@cmu.edu
+    affiliation: >-
+      Carnegie Mellon University; GenMech Lab, a personal research initiative
+repository-code: "https://github.com/GenerativeMechanicsLab/FracLearn"
+url: "https://github.com/GenerativeMechanicsLab/FracLearn"
+license: CC-BY-NC-ND-4.0
+abstract: >-
+  FracLearn is a physics-grounded framework and archived research record for
+  studying how a language-model agent learns fracture-design strategies from
+  finite-element feedback through experience, abstraction, and generalization.
+keywords:
+  - fracture mechanics
+  - materials design
+  - language-model agents
+  - physics-grounded learning
+  - finite-element simulation

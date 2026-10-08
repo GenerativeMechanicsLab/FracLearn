@@ -1,0 +1,50 @@
+{
+  "artifact_risk_controls": {
+    "checks": [
+      "Evaluate full score jointly with target_progress and projected_fracture_progress; reject any candidate that improves a single term while degrading overall objective reliability.",
+      "Screen all proposed variants for edge_artifact_score, off_path_penalty, daughter_crack_score, and instability_penalty before interpreting geometry effects as mechanism evidence.",
+      "Prefer geometry changes away from boundaries/support-sensitive features to reduce hard-boundary artifact risk.",
+      "Require at least one direct diagnostic contrast inside the same low-dimensional subspace so any observed improvement is interpretable."
+    ]
+  },
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_control_no_prior_001",
+  "can_feed_agent": true,
+  "change_level": "diagnostic_test",
+  "change_rationale": "This is a repair attempt under refine pressure, and the previous plan violated the pressure gate by using mechanism_recombination. With no prior mechanics library and no completed-cycle FEM evidence, the appropriate move is a constrained diagnostic test in a small executable subspace rather than a broader mechanism change.",
+  "cycle_id": "s000",
+  "plateau_response": {
+    "old_assumption_under_pressure": "A broad mechanism-level redesign was appropriate despite lacking within-campaign FEM evidence.",
+    "what_is_changed_this_cycle": "The plan is narrowed to a low-dimensional diagnostic exploration that tests whether a central crack-guiding geometry adjustment can improve target-directed progress without triggering artifacts or instability.",
+    "what_is_not_being_repeated": "We are not repeating an unconstrained mechanism recombination step or treating any raw high-score candidate as a champion without validity contrasts."
+  },
+  "primary_design_goal": "generic high-score reliable design task",
+  "protocol": "tetris52_paper_v2_phase2_law_application_plan_v1",
+  "selected_laws": [
+    {
+      "expected_fem_signature": "If the tested geometry change is productive, target_progress and projected_fracture_progress should improve together or remain coherently aligned, while edge_artifact_score, off_path_penalty, daughter_crack_score, and instability_penalty stay low enough that the gain is credible on full score.",
+      "law_id": "neutral_fem_evidence_and_validity_checking",
+      "planned_test": "Primary probe: evaluate a small family of center-focused, boundary-avoiding geometry variants against a simple baseline in the same Tetris-52 subspace; compare full score and the crack-path validity terms jointly.",
+      "role": "productive",
+      "why_selected": "This is the only available core law and it supports choosing a modest executable search direction based on generic crack-guidance and score-validity discipline rather than imported motifs."
+    },
+    {
+      "expected_fem_signature": "A valid interpretation requires that any apparent score gain persists when compared to a nearby ablation-like variant lacking the key interior-guiding feature or using a weakened version of it; if the gain disappears or artifacts rise, the mechanism claim is not supported.",
+      "law_id": "neutral_fem_evidence_and_validity_checking",
+      "planned_test": "Diagnostic contrast: for the same candidate family, include at least one ablation-like control with reduced interior steering complexity or removed central feature concentration to test whether improvement is robust rather than accidental.",
+      "role": "diagnostic",
+      "why_selected": "The campaign contract requires at least one diagnostic or ablation-like comparison, and this law explicitly emphasizes interpreting outcomes through comparative FEM evidence."
+    },
+    {
+      "expected_fem_signature": "Acceptable candidates should avoid hard invalid events and should not trade modest target gains for major losses in stable_crack_growth, residual_load_capacity, or work_to_target_extension unless compensated in the total score without artifact inflation.",
+      "law_id": "neutral_fem_evidence_and_validity_checking",
+      "planned_test": "Validity screen applied uniformly to baseline, primary probe, and diagnostic variants using the full score plus stability/artifact terms before selecting any provisional winner.",
+      "role": "validity",
+      "why_selected": "In a no-prior control setting, validity filtering is essential to avoid false positives from boundary artifacts, secondary cracking, or unstable failure."
+    }
+  ],
+  "synthesis_mode": "openai",
+  "unselected_laws": [],
+  "working_hypothesis": "Within a small boundary-avoiding Tetris-52 subspace, modest interior geometry changes that encourage more target-directed fracture can improve the full objective only if they increase target-relevant progress without causing off-path cracking, edge interaction, daughter cracks, or instability; the next cycle should therefore test this proposition with a primary probe and an ablation-like diagnostic rather than a broader mechanism overhaul."
+}

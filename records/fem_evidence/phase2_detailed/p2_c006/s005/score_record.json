@@ -1,0 +1,88 @@
+{
+  "batch": "b2",
+  "campaign": "p2_c006",
+  "crack_path_design_grid": {
+    "combined_material_crack_ascii": [
+      "1111111111xxxxx22222",
+      "1111xxxxxxx211222222",
+      "111111111xx221222222",
+      "11111111xx2122122122",
+      "-----xxxx22122212222",
+      "11111111121122222222",
+      "11111111111112222222",
+      "11111111111111111111",
+      "11111111111111111111"
+    ],
+    "row_order": "top_to_bottom",
+    "summary": {
+      "active_cell_count": 20,
+      "all_activity_bbox": {
+        "ix_max": 14,
+        "ix_min": 4,
+        "iy_max": 8,
+        "iy_min": 4
+      },
+      "edge_crack_cell_count": 0,
+      "initial_crack_cell_count": 5,
+      "main_crack_bbox": {
+        "ix_max": 14,
+        "ix_min": 4,
+        "iy_max": 8,
+        "iy_min": 4
+      },
+      "main_crack_cell_count": 20,
+      "secondary_or_off_path_cell_count": 0,
+      "surface_length_nm_total": 247.1099067396556
+    }
+  },
+  "cycle": "s005",
+  "design_id": "guided_right_exit_hook_recenter_band_replay_plus_terminal_overlap_refinement_v004_tetris52",
+  "failure_mode": "functional_fracture",
+  "feedback_text": "Projected crack surfaces nearly cover the effective ligament and residual reaction force is small (F_final/F_peak=0.0822); this is treated as mechanically failed even though the connected-crack terminal criterion was not reached.",
+  "metrics": {
+    "final_to_peak_force_ratio": 0.08219249011091422,
+    "largest_snap_nm": 8.666666666700003
+  },
+  "phase": "phase2",
+  "score": 0.6001852311850173,
+  "score_protocol": "design_v4",
+  "score_terms": {
+    "branch_reliability": 0.6642808952186092,
+    "contained_branching_score": 0.4982106714139569,
+    "crack_surface_creation": 0.8692810457516361,
+    "daughter_crack_score": 0.0,
+    "delayed_damage_onset": 0.0,
+    "designable_crack_surface_fraction": 0.6642808952186092,
+    "edge_artifact_score": 0.0,
+    "edge_failure_penalty": 0.0,
+    "energy_balance_effective_75nm": 0.44265883892943825,
+    "energy_per_designable_deleted_element": 0.8429851252950038,
+    "growth_increment_score": 0.5,
+    "instability_penalty": 0.12380952381000004,
+    "interface_penalty": 0.13897280966767372,
+    "manufacturing_complexity": 0.10338368580060424,
+    "manufacturing_simplicity": 0.8966163141993958,
+    "off_path_penalty": 0.0,
+    "peak_force_reference": 3000000.0,
+    "peak_reaction_force": 0.5341290409979932,
+    "phase2_cluster_count": 2,
+    "phase2_cluster_norm": 0.05,
+    "projected_fracture_progress": 1.0,
+    "residual_final_force_curvature": 0.35,
+    "residual_final_force_reference_nN": 3000000.0,
+    "residual_final_force_score": 0.3717344687220435,
+    "residual_load_capacity": 0.32573010139294617,
+    "residual_load_capacity_raw": 0.08219249011091422,
+    "residual_ratio_curvature": 0.25,
+    "residual_ratio_score": 0.28541905010372626,
+    "stable_crack_growth": 0.688095238095,
+    "target_progress": 0.7071428571428572,
+    "total_crack_surface": 0.8692810457516361,
+    "work_to_target_extension": 0.08440316341015301
+  },
+  "source_feedback_path": "phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c006_s005_fem_b2/round_000/tetris_fem_feedback.json",
+  "source_run": "tetris52_paper_v2_learning_contract_gpt54_v2_p2_c006_s005",
+  "source_variant_index": 4,
+  "status": "ok",
+  "variant_id": "guided_right_exit_hook_recenter_band_replay_plus_terminal_overlap_refinement_v004"
+}

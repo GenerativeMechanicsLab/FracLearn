@@ -1,0 +1,51 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c009",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-13T06:36:33.479689+00:00",
+  "cycle_id": "s003",
+  "protocol": "tetris52_paper_v2_phase2_law_design_gate_v1",
+  "reasons": [],
+  "required_tests": [
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "The recombined descendant matches or beats the control on score while preserving full route quality.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": false,
+      "purpose": "Meaningful increase in crack_surface_creation/total_crack_surface and score relative to the diagnostic control without route-quality loss.",
+      "test_role": "recombination_probe"
+    },
+    {
+      "design_role": "validity",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": true,
+      "purpose": "Best promoted descendant beats the campaign champion on score or lands within 0.005 with a clear edge-artifact improvement and no crack-surface regression below the cycle reference.",
+      "test_role": "ablation"
+    }
+  ],
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only if FEM shows a hard protected/support/boundary-region event or explicit rule violation.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "none",
+    "productive_if": "If a descendant develops nonzero off-path or daughter behavior yet still beats the score control and shows supported crack/load redistribution without hard-invalid events, it will be interpreted as productive or neutral evidence rather than automatically repaired away."
+  },
+  "status": "pass",
+  "warnings": []
+}

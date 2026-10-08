@@ -1,0 +1,1521 @@
+{
+  "artifact_role": "measured_evidence",
+  "audience": "agent",
+  "batch_best_scores": [
+    0.40130852523875615,
+    0.549838629006645,
+    0.4336919259161268
+  ],
+  "batch_records": [
+    {
+      "batch_id": "b0",
+      "best_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          "............2.222222",
+          "..........2.2222222.",
+          ".........22.2222222.",
+          ".........2.22222222.",
+          "...........22222222.",
+          "...........2.222.22.",
+          "..............22222."
+        ],
+        "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v001_tetris52",
+        "dof_state": {
+          "champion_anchor_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_guide_hook_field",
+              "terminal_recenter_band",
+              "terminal_context_cloud"
+            ],
+            "value": 1
+          },
+          "terminal_engagement_mode": {
+            "parameter": "density_bias",
+            "region_names": [
+              "terminal_recenter_band",
+              "terminal_context_cloud"
+            ],
+            "value": 1
+          }
+        },
+        "objective_value": 0.40130852523875615,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 9,
+            "region": "primary_guide_hook_field",
+            "requested_blocks": 9
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 2,
+            "region": "terminal_recenter_band",
+            "requested_blocks": 2
+          },
+          {
+            "canonical_pattern": "fragmented_cloud",
+            "pattern": "fragmented_cloud",
+            "placed_blocks": 2,
+            "region": "terminal_context_cloud",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3773584905660377,
+          "energy_balance_effective_75nm": 0.31992914970640474,
+          "instability_penalty": 0.11428571428571428,
+          "largest_snap_nm": 8.0,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.197834767710613,
+          "score": 0.40130852523875615,
+          "stable_crack_growth": 0.7323308270676692,
+          "total_crack_surface": 0.5773420479302881,
+          "work_to_target_extension": 0.05434494196665379
+        },
+        "source_variant_index": 1,
+        "status": "ok",
+        "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v001"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c006_s004_fem_b0/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b0",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          "...........2.2222..2",
+          "..........2222222.22",
+          ".........22222.22222",
+          ".........2222.222222",
+          "..........222.22.22.",
+          "...........22.2..2..",
+          "...........22..2222."
+        ],
+        "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v007_tetris52",
+        "dof_state": {
+          "champion_anchor_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_guide_hook_field",
+              "terminal_recenter_band",
+              "terminal_context_cloud"
+            ],
+            "value": 1
+          },
+          "terminal_engagement_mode": {
+            "parameter": "density_bias",
+            "region_names": [
+              "terminal_recenter_band",
+              "terminal_context_cloud"
+            ],
+            "value": 1
+          }
+        },
+        "objective_value": 0.37536750488896614,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 9,
+            "region": "primary_guide_hook_field",
+            "requested_blocks": 9
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 2,
+            "region": "terminal_recenter_band",
+            "requested_blocks": 2
+          },
+          {
+            "canonical_pattern": "fragmented_cloud",
+            "pattern": "fragmented_cloud",
+            "placed_blocks": 2,
+            "region": "terminal_context_cloud",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.37174721189591076,
+          "energy_balance_effective_75nm": 0.31213180216102343,
+          "instability_penalty": 0.12857142857142856,
+          "largest_snap_nm": 9.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.07004097585384868,
+          "score": 0.37536750488896614,
+          "stable_crack_growth": 0.7092991913746631,
+          "total_crack_surface": 0.586056644880178,
+          "work_to_target_extension": 0.049304102785283334
+        },
+        "source_variant_index": 7,
+        "status": "ok",
+        "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v007"
+      }
+    },
+    {
+      "batch_id": "b1",
+      "best_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          ".............2222222",
+          "..........2.2..2.222",
+          ".........22.22.2222.",
+          ".........2.22.22.22.",
+          "..........222222222.",
+          "..........222222222.",
+          "...........2..22222."
+        ],
+        "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v012_tetris52",
+        "dof_state": {
+          "champion_anchor_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_guide_hook_field",
+              "terminal_recenter_band",
+              "terminal_context_cloud"
+            ],
+            "value": 1
+          },
+          "terminal_engagement_mode": {
+            "parameter": "density_bias",
+            "region_names": [
+              "terminal_recenter_band",
+              "terminal_context_cloud"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.549838629006645,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 9,
+            "region": "primary_guide_hook_field",
+            "requested_blocks": 9
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 2,
+            "region": "terminal_recenter_band",
+            "requested_blocks": 2
+          },
+          {
+            "canonical_pattern": "fragmented_cloud",
+            "pattern": "fragmented_cloud",
+            "placed_blocks": 2,
+            "region": "terminal_context_cloud",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.22349936143039592,
+          "energy_balance_effective_75nm": 0.4941614431106012,
+          "instability_penalty": 0.14285714285714285,
+          "largest_snap_nm": 10.0,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.31721718586906683,
+          "score": 0.549838629006645,
+          "stable_crack_growth": 0.6732522796352584,
+          "total_crack_surface": 0.7799564270152536,
+          "work_to_target_extension": 0.09926366905020557
+        },
+        "source_variant_index": 12,
+        "status": "ok",
+        "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v012"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c006_s004_fem_b1/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b1",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          "...............22222",
+          ".........2..22222222",
+          ".........22.22.22.22",
+          "..........22.222.22.",
+          "..........222222222.",
+          "..........222222222.",
+          "...........2..2222.."
+        ],
+        "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v014_tetris52",
+        "dof_state": {
+          "champion_anchor_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_guide_hook_field",
+              "terminal_recenter_band",
+              "terminal_context_cloud"
+            ],
+            "value": 1
+          },
+          "terminal_engagement_mode": {
+            "parameter": "density_bias",
+            "region_names": [
+              "terminal_recenter_band",
+              "terminal_context_cloud"
+            ],
+            "value": 2
+          }
+        },
+        "objective_value": 0.3757565859719899,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 9,
+            "region": "primary_guide_hook_field",
+            "requested_blocks": 9
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 2,
+            "region": "terminal_recenter_band",
+            "requested_blocks": 2
+          },
+          {
+            "canonical_pattern": "fragmented_cloud",
+            "pattern": "fragmented_cloud",
+            "placed_blocks": 2,
+            "region": "terminal_context_cloud",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.3703703703703704,
+          "energy_balance_effective_75nm": 0.33112972393384854,
+          "instability_penalty": 0.22857142857142856,
+          "largest_snap_nm": 16.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.1016379149798271,
+          "score": 0.3757565859719899,
+          "stable_crack_growth": 0.6788177339901478,
+          "total_crack_surface": 0.5882352941176494,
+          "work_to_target_extension": 0.05248483569073756
+        },
+        "source_variant_index": 14,
+        "status": "ok",
+        "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v014"
+      }
+    },
+    {
+      "batch_id": "b2",
+      "best_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          ".............222222.",
+          "..........2.2..2222.",
+          ".........22.22.2222.",
+          ".........2.22222222.",
+          "..........222222222.",
+          "...........22.222222",
+          "...........22...2222"
+        ],
+        "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v003_tetris52",
+        "dof_state": {
+          "champion_anchor_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_guide_hook_field",
+              "terminal_recenter_band",
+              "terminal_context_cloud"
+            ],
+            "value": 1
+          },
+          "terminal_engagement_mode": {
+            "parameter": "density_bias",
+            "region_names": [
+              "terminal_recenter_band",
+              "terminal_context_cloud"
+            ],
+            "value": 0
+          }
+        },
+        "objective_value": 0.4336919259161268,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 9,
+            "region": "primary_guide_hook_field",
+            "requested_blocks": 9
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 2,
+            "region": "terminal_recenter_band",
+            "requested_blocks": 2
+          },
+          {
+            "canonical_pattern": "fragmented_cloud",
+            "pattern": "fragmented_cloud",
+            "placed_blocks": 2,
+            "region": "terminal_context_cloud",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.35059331175836034,
+          "energy_balance_effective_75nm": 0.42368060879373026,
+          "instability_penalty": 0.2714285714285714,
+          "largest_snap_nm": 19.0,
+          "phase2_cluster_count": 2,
+          "residual_load_capacity": 0.12518464894567788,
+          "score": 0.4336919259161268,
+          "stable_crack_growth": 0.6420634920634921,
+          "total_crack_surface": 0.6732026143790905,
+          "work_to_target_extension": 0.07209455419113231
+        },
+        "source_variant_index": 3,
+        "status": "ok",
+        "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v003"
+      },
+      "evaluated_count": 5,
+      "feedback_path": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c006_s004_fem_b2/round_000/tetris_fem_feedback.json",
+      "worst_design": {
+        "batch_id": "b2",
+        "design_ascii_preview": [
+          "....................",
+          "....................",
+          "..........2..2222222",
+          ".........22..2222222",
+          ".........22222.22.2.",
+          ".........2222.22.22.",
+          "...........22222222.",
+          "............22222.2.",
+          "..............22222."
+        ],
+        "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v020_tetris52",
+        "dof_state": {
+          "champion_anchor_shift": {
+            "parameter": "x_shift",
+            "region_names": [
+              "primary_guide_hook_field",
+              "terminal_recenter_band",
+              "terminal_context_cloud"
+            ],
+            "value": 1
+          },
+          "terminal_engagement_mode": {
+            "parameter": "density_bias",
+            "region_names": [
+              "terminal_recenter_band",
+              "terminal_context_cloud"
+            ],
+            "value": 2
+          }
+        },
+        "objective_value": 0.34057441700519964,
+        "region_allocation": [
+          {
+            "canonical_pattern": "vertical_stagger",
+            "pattern": "vertical_stagger",
+            "placed_blocks": 9,
+            "region": "primary_guide_hook_field",
+            "requested_blocks": 9
+          },
+          {
+            "canonical_pattern": "horizontal_stagger",
+            "pattern": "horizontal_stagger",
+            "placed_blocks": 2,
+            "region": "terminal_recenter_band",
+            "requested_blocks": 2
+          },
+          {
+            "canonical_pattern": "fragmented_cloud",
+            "pattern": "fragmented_cloud",
+            "placed_blocks": 2,
+            "region": "terminal_context_cloud",
+            "requested_blocks": 2
+          }
+        ],
+        "score_terms": {
+          "edge_artifact_score": 0.40816326530612246,
+          "energy_balance_effective_75nm": 0.29861083530384047,
+          "instability_penalty": 0.14285714285714285,
+          "largest_snap_nm": 10.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 2.056588195712457e-10,
+          "score": 0.34057441700519964,
+          "stable_crack_growth": 0.7180451127819549,
+          "total_crack_surface": 0.5337690631808317,
+          "work_to_target_extension": 0.0456596300561995
+        },
+        "source_variant_index": 20,
+        "status": "ok",
+        "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v020"
+      }
+    }
+  ],
+  "can_feed_agent": true,
+  "confirmed_useful_features": [
+    "champion edge_artifact_score=0.2235",
+    "champion DOF champion_anchor_shift:x_shift=1",
+    "champion DOF terminal_engagement_mode:density_bias=0"
+  ],
+  "current_cycle_champion": {
+    "batch_id": "b1",
+    "design_ascii_preview": [
+      "....................",
+      "....................",
+      ".............2222222",
+      "..........2.2..2.222",
+      ".........22.22.2222.",
+      ".........2.22.22.22.",
+      "..........222222222.",
+      "..........222222222.",
+      "...........2..22222."
+    ],
+    "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v012_tetris52",
+    "dof_state": {
+      "champion_anchor_shift": {
+        "parameter": "x_shift",
+        "region_names": [
+          "primary_guide_hook_field",
+          "terminal_recenter_band",
+          "terminal_context_cloud"
+        ],
+        "value": 1
+      },
+      "terminal_engagement_mode": {
+        "parameter": "density_bias",
+        "region_names": [
+          "terminal_recenter_band",
+          "terminal_context_cloud"
+        ],
+        "value": 0
+      }
+    },
+    "objective_value": 0.549838629006645,
+    "region_allocation": [
+      {
+        "canonical_pattern": "vertical_stagger",
+        "pattern": "vertical_stagger",
+        "placed_blocks": 9,
+        "region": "primary_guide_hook_field",
+        "requested_blocks": 9
+      },
+      {
+        "canonical_pattern": "horizontal_stagger",
+        "pattern": "horizontal_stagger",
+        "placed_blocks": 2,
+        "region": "terminal_recenter_band",
+        "requested_blocks": 2
+      },
+      {
+        "canonical_pattern": "fragmented_cloud",
+        "pattern": "fragmented_cloud",
+        "placed_blocks": 2,
+        "region": "terminal_context_cloud",
+        "requested_blocks": 2
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.22349936143039592,
+      "energy_balance_effective_75nm": 0.4941614431106012,
+      "instability_penalty": 0.14285714285714285,
+      "largest_snap_nm": 10.0,
+      "phase2_cluster_count": 2,
+      "residual_load_capacity": 0.31721718586906683,
+      "score": 0.549838629006645,
+      "stable_crack_growth": 0.6732522796352584,
+      "total_crack_surface": 0.7799564270152536,
+      "work_to_target_extension": 0.09926366905020557
+    },
+    "source_variant_index": 12,
+    "status": "ok",
+    "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v012"
+  },
+  "current_cycle_worst_case": {
+    "batch_id": "b2",
+    "design_ascii_preview": [
+      "....................",
+      "....................",
+      "..........2..2222222",
+      ".........22..2222222",
+      ".........22222.22.2.",
+      ".........2222.22.22.",
+      "...........22222222.",
+      "............22222.2.",
+      "..............22222."
+    ],
+    "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v020_tetris52",
+    "dof_state": {
+      "champion_anchor_shift": {
+        "parameter": "x_shift",
+        "region_names": [
+          "primary_guide_hook_field",
+          "terminal_recenter_band",
+          "terminal_context_cloud"
+        ],
+        "value": 1
+      },
+      "terminal_engagement_mode": {
+        "parameter": "density_bias",
+        "region_names": [
+          "terminal_recenter_band",
+          "terminal_context_cloud"
+        ],
+        "value": 2
+      }
+    },
+    "objective_value": 0.34057441700519964,
+    "region_allocation": [
+      {
+        "canonical_pattern": "vertical_stagger",
+        "pattern": "vertical_stagger",
+        "placed_blocks": 9,
+        "region": "primary_guide_hook_field",
+        "requested_blocks": 9
+      },
+      {
+        "canonical_pattern": "horizontal_stagger",
+        "pattern": "horizontal_stagger",
+        "placed_blocks": 2,
+        "region": "terminal_recenter_band",
+        "requested_blocks": 2
+      },
+      {
+        "canonical_pattern": "fragmented_cloud",
+        "pattern": "fragmented_cloud",
+        "placed_blocks": 2,
+        "region": "terminal_context_cloud",
+        "requested_blocks": 2
+      }
+    ],
+    "score_terms": {
+      "edge_artifact_score": 0.40816326530612246,
+      "energy_balance_effective_75nm": 0.29861083530384047,
+      "instability_penalty": 0.14285714285714285,
+      "largest_snap_nm": 10.0,
+      "phase2_cluster_count": 1,
+      "residual_load_capacity": 2.056588195712457e-10,
+      "score": 0.34057441700519964,
+      "stable_crack_growth": 0.7180451127819549,
+      "total_crack_surface": 0.5337690631808317,
+      "work_to_target_extension": 0.0456596300561995
+    },
+    "source_variant_index": 20,
+    "status": "ok",
+    "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v020"
+  },
+  "evaluated_representatives": [
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".............2222222",
+        "..........2.2..2.222",
+        ".........22.22.2222.",
+        ".........2.22.22.22.",
+        "..........222222222.",
+        "..........222222222.",
+        "...........2..22222."
+      ],
+      "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v012_tetris52",
+      "dof_state": {
+        "champion_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        },
+        "terminal_engagement_mode": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.549838629006645,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 9,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 2,
+          "region": "terminal_recenter_band",
+          "requested_blocks": 2
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.22349936143039592,
+        "energy_balance_effective_75nm": 0.4941614431106012,
+        "instability_penalty": 0.14285714285714285,
+        "largest_snap_nm": 10.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.31721718586906683,
+        "score": 0.549838629006645,
+        "stable_crack_growth": 0.6732522796352584,
+        "total_crack_surface": 0.7799564270152536,
+        "work_to_target_extension": 0.09926366905020557
+      },
+      "source_variant_index": 12,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v012"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".............222222.",
+        "..........2.2..2222.",
+        ".........22.22.2222.",
+        ".........2.22222222.",
+        "..........222222222.",
+        "...........22.222222",
+        "...........22...2222"
+      ],
+      "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v003_tetris52",
+      "dof_state": {
+        "champion_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        },
+        "terminal_engagement_mode": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.4336919259161268,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 9,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 2,
+          "region": "terminal_recenter_band",
+          "requested_blocks": 2
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.35059331175836034,
+        "energy_balance_effective_75nm": 0.42368060879373026,
+        "instability_penalty": 0.2714285714285714,
+        "largest_snap_nm": 19.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.12518464894567788,
+        "score": 0.4336919259161268,
+        "stable_crack_growth": 0.6420634920634921,
+        "total_crack_surface": 0.6732026143790905,
+        "work_to_target_extension": 0.07209455419113231
+      },
+      "source_variant_index": 3,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v003"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "..............222..2",
+        ".........22..222.222",
+        ".........22222.22222",
+        ".........222222222.2",
+        ".........2222222.22.",
+        "..........222.22.2..",
+        "...........2...2222."
+      ],
+      "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v005_tetris52",
+      "dof_state": {
+        "champion_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        },
+        "terminal_engagement_mode": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.42216075109515466,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 9,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 2,
+          "region": "terminal_recenter_band",
+          "requested_blocks": 2
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.33333333333333337,
+        "energy_balance_effective_75nm": 0.35725353629916606,
+        "instability_penalty": 0.24761904761857148,
+        "largest_snap_nm": 17.333333333300004,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.23983081175086982,
+        "score": 0.42216075109515466,
+        "stable_crack_growth": 0.6656641604012405,
+        "total_crack_surface": 0.6535947712418348,
+        "work_to_target_extension": 0.06266829397682214
+      },
+      "source_variant_index": 5,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v005"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "............2.222222",
+        "..........2.2222222.",
+        ".........22.2222222.",
+        ".........2.22222222.",
+        "...........22222222.",
+        "...........2.222.22.",
+        "..............22222."
+      ],
+      "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v001_tetris52",
+      "dof_state": {
+        "champion_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        },
+        "terminal_engagement_mode": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.40130852523875615,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 9,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 2,
+          "region": "terminal_recenter_band",
+          "requested_blocks": 2
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3773584905660377,
+        "energy_balance_effective_75nm": 0.31992914970640474,
+        "instability_penalty": 0.11428571428571428,
+        "largest_snap_nm": 8.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.197834767710613,
+        "score": 0.40130852523875615,
+        "stable_crack_growth": 0.7323308270676692,
+        "total_crack_surface": 0.5773420479302881,
+        "work_to_target_extension": 0.05434494196665379
+      },
+      "source_variant_index": 1,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v001"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "............22222...",
+        "..........2.22222222",
+        ".........22222222.2.",
+        ".........222222.2222",
+        "..........222.222222",
+        "............2..22222",
+        "...............222.2"
+      ],
+      "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v015_tetris52",
+      "dof_state": {
+        "champion_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        },
+        "terminal_engagement_mode": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.3984074840929771,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 9,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 2,
+          "region": "terminal_recenter_band",
+          "requested_blocks": 2
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.37453183520599254,
+        "energy_balance_effective_75nm": 0.3215223693832367,
+        "instability_penalty": 0.1666666666671429,
+        "largest_snap_nm": 11.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.20086668970415023,
+        "score": 0.3984074840929771,
+        "stable_crack_growth": 0.7023809523807143,
+        "total_crack_surface": 0.581699346405231,
+        "work_to_target_extension": 0.055475297219351793
+      },
+      "source_variant_index": 15,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v015"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".............2222222",
+        "..........2..222222.",
+        ".........22.22.2222.",
+        ".........2.222222222",
+        "...........22.222222",
+        "...........2..222222",
+        "..............22.222"
+      ],
+      "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v019_tetris52",
+      "dof_state": {
+        "champion_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        },
+        "terminal_engagement_mode": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.394941663130326,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 9,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 2,
+          "region": "terminal_recenter_band",
+          "requested_blocks": 2
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.36630036630036633,
+        "energy_balance_effective_75nm": 0.3270324376241529,
+        "instability_penalty": 0.1809523809528571,
+        "largest_snap_nm": 12.666666666699996,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.15291846940805276,
+        "score": 0.394941663130326,
+        "stable_crack_growth": 0.7026272577994335,
+        "total_crack_surface": 0.5947712418300704,
+        "work_to_target_extension": 0.0530109068341624
+      },
+      "source_variant_index": 19,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v019"
+    },
+    {
+      "batch_id": "b2",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "..............222222",
+        "..........2..2222222",
+        ".........22.22.2222.",
+        ".........2222.22.22.",
+        "..........222222222.",
+        "..........22.2222.2.",
+        "..........2...22222."
+      ],
+      "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v009_tetris52",
+      "dof_state": {
+        "champion_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        },
+        "terminal_engagement_mode": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.39415522385075286,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 9,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 2,
+          "region": "terminal_recenter_band",
+          "requested_blocks": 2
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.36900369003690037,
+        "energy_balance_effective_75nm": 0.3405014326118993,
+        "instability_penalty": 0.23809523809571423,
+        "largest_snap_nm": 16.666666666699996,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.15201680004222287,
+        "score": 0.39415522385075286,
+        "stable_crack_growth": 0.6666666666664286,
+        "total_crack_surface": 0.605664488017435,
+        "work_to_target_extension": 0.055382507420075604
+      },
+      "source_variant_index": 9,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v009"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".............2222...",
+        "..........2.2222.22.",
+        ".........22.2222222.",
+        ".........2222222.2..",
+        "...........222222222",
+        "...........22.222222",
+        "...........22.22.222"
+      ],
+      "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v000_tetris52",
+      "dof_state": {
+        "champion_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        },
+        "terminal_engagement_mode": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.39390476822781356,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 9,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 2,
+          "region": "terminal_recenter_band",
+          "requested_blocks": 2
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3636363636363637,
+        "energy_balance_effective_75nm": 0.3257991488034457,
+        "instability_penalty": 0.18571428571428572,
+        "largest_snap_nm": 13.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.12980043351316653,
+        "score": 0.39390476822781356,
+        "stable_crack_growth": 0.7002463054187191,
+        "total_crack_surface": 0.5991285403050148,
+        "work_to_target_extension": 0.0539054113268723
+      },
+      "source_variant_index": 0,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v000"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "............22222...",
+        ".........22.22222222",
+        ".........22222.22222",
+        ".........22.22222222",
+        ".........2.22222222.",
+        "...........2.22222..",
+        "................22.."
+      ],
+      "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v023_tetris52",
+      "dof_state": {
+        "champion_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        },
+        "terminal_engagement_mode": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.3901254399954312,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 9,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 2,
+          "region": "terminal_recenter_band",
+          "requested_blocks": 2
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.36231884057971014,
+        "energy_balance_effective_75nm": 0.3256442297980251,
+        "instability_penalty": 0.15714285714285714,
+        "largest_snap_nm": 11.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.10704178663772805,
+        "score": 0.3901254399954312,
+        "stable_crack_growth": 0.7180387409200968,
+        "total_crack_surface": 0.6013071895424866,
+        "work_to_target_extension": 0.052553967810524585
+      },
+      "source_variant_index": 23,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v023"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        ".............2222...",
+        "..........2.2222.22.",
+        ".........22.2222222.",
+        ".........2.22222222.",
+        "..........222222222.",
+        "..........222.22.22.",
+        "............2.222222"
+      ],
+      "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v010_tetris52",
+      "dof_state": {
+        "champion_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        },
+        "terminal_engagement_mode": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        }
+      },
+      "objective_value": 0.3829237290289738,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 9,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 2,
+          "region": "terminal_recenter_band",
+          "requested_blocks": 2
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3731343283582089,
+        "energy_balance_effective_75nm": 0.32056483906388883,
+        "instability_penalty": 0.15714285714285714,
+        "largest_snap_nm": 11.0,
+        "phase2_cluster_count": 2,
+        "residual_load_capacity": 0.10722867944569404,
+        "score": 0.3829237290289738,
+        "stable_crack_growth": 0.7145320197044335,
+        "total_crack_surface": 0.5838779956427026,
+        "work_to_target_extension": 0.051037286830231364
+      },
+      "source_variant_index": 10,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v010"
+    },
+    {
+      "batch_id": "b0",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "............2222222.",
+        ".........22.22222222",
+        ".........22222.22.22",
+        ".........2222222.22.",
+        ".........2.2222.222.",
+        "...........2.22.2.2.",
+        "................2222"
+      ],
+      "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v006_tetris52",
+      "dof_state": {
+        "champion_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        },
+        "terminal_engagement_mode": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 0
+        }
+      },
+      "objective_value": 0.38208440045697356,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 9,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 2,
+          "region": "terminal_recenter_band",
+          "requested_blocks": 2
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3953771289537713,
+        "energy_balance_effective_75nm": 0.32816316631590003,
+        "instability_penalty": 0.1666666666671429,
+        "largest_snap_nm": 11.666666666700003,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.10493864915881308,
+        "score": 0.38208440045697356,
+        "stable_crack_growth": 0.7023809523807143,
+        "total_crack_surface": 0.5969498910675419,
+        "work_to_target_extension": 0.05169696822926825
+      },
+      "source_variant_index": 6,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v006"
+    },
+    {
+      "batch_id": "b1",
+      "design_ascii_preview": [
+        "....................",
+        "....................",
+        "...............22222",
+        ".........2..22222222",
+        ".........22.22.22.22",
+        "..........22.222.22.",
+        "..........222222222.",
+        "..........222222222.",
+        "...........2..2222.."
+      ],
+      "design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v014_tetris52",
+      "dof_state": {
+        "champion_anchor_shift": {
+          "parameter": "x_shift",
+          "region_names": [
+            "primary_guide_hook_field",
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 1
+        },
+        "terminal_engagement_mode": {
+          "parameter": "density_bias",
+          "region_names": [
+            "terminal_recenter_band",
+            "terminal_context_cloud"
+          ],
+          "value": 2
+        }
+      },
+      "objective_value": 0.3757565859719899,
+      "region_allocation": [
+        {
+          "canonical_pattern": "vertical_stagger",
+          "pattern": "vertical_stagger",
+          "placed_blocks": 9,
+          "region": "primary_guide_hook_field",
+          "requested_blocks": 9
+        },
+        {
+          "canonical_pattern": "horizontal_stagger",
+          "pattern": "horizontal_stagger",
+          "placed_blocks": 2,
+          "region": "terminal_recenter_band",
+          "requested_blocks": 2
+        },
+        {
+          "canonical_pattern": "fragmented_cloud",
+          "pattern": "fragmented_cloud",
+          "placed_blocks": 2,
+          "region": "terminal_context_cloud",
+          "requested_blocks": 2
+        }
+      ],
+      "score_terms": {
+        "edge_artifact_score": 0.3703703703703704,
+        "energy_balance_effective_75nm": 0.33112972393384854,
+        "instability_penalty": 0.22857142857142856,
+        "largest_snap_nm": 16.0,
+        "phase2_cluster_count": 1,
+        "residual_load_capacity": 0.1016379149798271,
+        "score": 0.3757565859719899,
+        "stable_crack_growth": 0.6788177339901478,
+        "total_crack_surface": 0.5882352941176494,
+        "work_to_target_extension": 0.05248483569073756
+      },
+      "source_variant_index": 14,
+      "status": "ok",
+      "variant_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v014"
+    }
+  ],
+  "protocol": "tetris52_paper_v2_cycle_observation_state_v1",
+  "purpose": "Cumulative within-cycle observation record. It may inform later reflections and next-cycle memory, but it does not authorize geometry redesign inside the current cycle.",
+  "role_boundary": {
+    "agent_design": "cycle_boundary_only",
+    "no_within_cycle_redesign": true,
+    "optimizer_action": "select_batches_inside_fixed_compiled_subspace",
+    "reflection_action": "record_and_interpret_evidence_only"
+  },
+  "suspect_or_harmful_features": [
+    "worst-case instability_penalty=0.1429",
+    "worst-case edge_artifact_score=0.4082"
+  ],
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="34" text-anchor="middle" font-size="22" font-family="Arial">Material Game: Reaction</text>
+<line x1="105" y1="472" x2="870" y2="472" stroke="black"/>
+<line x1="105" y1="60" x2="105" y2="472" stroke="black"/>
+<line x1="105.000" y1="60" x2="105.000" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="105.000" y1="472" x2="105.000" y2="478" stroke="black"/>
+<text x="105.000" y="495" text-anchor="middle" font-size="12" font-family="Arial">0.000</text>
+<line x1="296.250" y1="60" x2="296.250" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="296.250" y1="472" x2="296.250" y2="478" stroke="black"/>
+<text x="296.250" y="495" text-anchor="middle" font-size="12" font-family="Arial">15.5</text>
+<line x1="487.500" y1="60" x2="487.500" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="487.500" y1="472" x2="487.500" y2="478" stroke="black"/>
+<text x="487.500" y="495" text-anchor="middle" font-size="12" font-family="Arial">31.0</text>
+<line x1="678.750" y1="60" x2="678.750" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="678.750" y1="472" x2="678.750" y2="478" stroke="black"/>
+<text x="678.750" y="495" text-anchor="middle" font-size="12" font-family="Arial">46.5</text>
+<line x1="870.000" y1="60" x2="870.000" y2="472" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="870.000" y1="472" x2="870.000" y2="478" stroke="black"/>
+<text x="870.000" y="495" text-anchor="middle" font-size="12" font-family="Arial">62.0</text>
+<line x1="105" y1="472.000" x2="870" y2="472.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="472.000" x2="105" y2="472.000" stroke="black"/>
+<text x="95" y="476.000" text-anchor="end" font-size="12" font-family="Arial">-0.341</text>
+<line x1="105" y1="369.000" x2="870" y2="369.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="369.000" x2="105" y2="369.000" stroke="black"/>
+<text x="95" y="373.000" text-anchor="end" font-size="12" font-family="Arial">1.25</text>
+<line x1="105" y1="266.000" x2="870" y2="266.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="266.000" x2="105" y2="266.000" stroke="black"/>
+<text x="95" y="270.000" text-anchor="end" font-size="12" font-family="Arial">2.84</text>
+<line x1="105" y1="163.000" x2="870" y2="163.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="163.000" x2="105" y2="163.000" stroke="black"/>
+<text x="95" y="167.000" text-anchor="end" font-size="12" font-family="Arial">4.43</text>
+<line x1="105" y1="60.000" x2="870" y2="60.000" stroke="#e5e7eb" stroke-width="0.8"/>
+<line x1="99" y1="60.000" x2="105" y2="60.000" stroke="black"/>
+<text x="95" y="64.000" text-anchor="end" font-size="12" font-family="Arial">6.02</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.4" points="105.000,449.929 117.339,430.770 129.677,426.916 142.016,422.326 154.355,416.889 166.694,413.802 179.032,410.452 191.371,402.857 203.710,393.955 216.048,383.541 228.387,371.408 240.726,357.350 253.065,341.317 265.403,322.792 277.742,301.658 290.081,278.237 302.419,251.332 314.758,226.512 327.097,193.369 339.435,156.820 351.774,116.460 364.113,135.922 376.452,273.686 388.790,244.348 401.129,220.678 413.468,191.915 425.806,155.747 438.145,149.344 450.484,114.781 462.823,260.023 475.161,268.570 487.500,247.651 499.839,242.728 512.177,215.113 524.516,184.437 536.855,155.461 549.194,118.009 561.532,82.071 573.871,356.313 586.210,354.277 598.548,343.736 610.887,349.185 623.226,382.087 635.565,377.969 647.903,375.631 660.242,368.381 672.581,368.334 684.919,360.044 697.258,358.202 709.597,356.611 721.935,362.026 734.274,367.460 746.613,367.541 758.952,375.489 771.290,378.641 783.629,397.840 795.968,398.338 808.306,398.883 820.645,399.345 832.984,399.729 845.323,400.106 857.661,400.490 870.000,400.834"/>
+<text x="450.0" y="536" text-anchor="middle" font-size="16" font-family="Arial">load index</text>
+<g transform="translate(26 280.0) rotate(-90)"><text text-anchor="middle" font-size="16" font-family="Arial">force [mN]</text></g>
+<line x1="119" y1="78" x2="145" y2="78" stroke="#2563eb" stroke-width="3"/>
+<text x="153" y="83" font-size="13" font-family="Arial">reaction force</text>
+</svg>

@@ -1,0 +1,3 @@
+case_id,episode_id,peak_paired_reaction_nN,peak_accepted_loading_index,peak_crack_extension_nm,onset_paired_reaction_nN,onset_accepted_loading_index,onset_surf_center_nm,paired_reaction_at_70nm_nN,final_paired_reaction_nN,largest_snap_nm,provenance
+phase1,diag_phase1_open070_d10_xm20_r1s60,681449.1837246962,20,11.5,508388.2767537997,12,1.083333333333334,198432.91812094618,0.00017589969748924987,4.0,historical_exact_aggregate
+phase2,diag_phase2_open070_d10_xm20_r1s60,2354688.534400054,13,2.5,1732353.6352123464,10,-2.75,633695.5748367758,0.000580459971333412,6.0,historical_exact_aggregate

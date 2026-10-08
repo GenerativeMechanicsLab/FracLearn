@@ -1,0 +1,51 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c009",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-13T16:26:06.005168+00:00",
+  "cycle_id": "s006",
+  "protocol": "tetris52_paper_v2_phase2_law_design_gate_v1",
+  "reasons": [],
+  "required_tests": [
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_guided_main_path_interaction",
+      "minimum_required": true,
+      "purpose": "A refined descendant preserves route quality and residual support while raising score or delivering a near-equal cleaner result under the contract's acceptable secondary criterion.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": false,
+      "purpose": "A locally refined width-2/y_shift=-1 design beats 0.5385 on score, or comes within 0.005 with a clearly better edge_artifact_score or instability_penalty and preserved residual_load_capacity.",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "design_role": "validity",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "minimum_required": true,
+      "purpose": "Diagnostic matrix cleanly separates a true width-2 local advance from a width-3 false positive driven by isolated submetric gains.",
+      "test_role": "ablation"
+    }
+  ],
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only a hard boundary/support/rule event or explicit invalid FEM evidence would make a secondary fracture artifactual.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "none",
+    "productive_if": "A nonzero daughter/off-path signal would only be considered productive if score improves and crack/load evidence shows beneficial redistribution without hard invalid events."
+  },
+  "status": "pass",
+  "warnings": []
+}

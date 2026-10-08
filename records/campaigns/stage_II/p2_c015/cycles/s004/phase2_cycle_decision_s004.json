@@ -1,0 +1,48 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "blocked_move_patterns": [],
+  "campaign_id": "p2_c006",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-06-12T01:32:20.097818+00:00",
+  "cycle_id": "s004",
+  "decision_rules": {
+    "accepted_improvement_threshold": 0.01,
+    "flat_or_regressed_streak": 1,
+    "plateau_patience": 2
+  },
+  "evidence_state": "valid_flat",
+  "evidence_summary": {
+    "accepted_best_design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v012_tetris52",
+    "accepted_best_objective": 0.549838629006645,
+    "accepted_clean_score_delta": 0.00048080641102865584,
+    "accepted_performance_status": "flat",
+    "accepted_score_delta": 0.00048080641102865584,
+    "contamination_warnings": [],
+    "raw_best_design_id": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v012_tetris52",
+    "raw_best_objective": 0.549838629006645,
+    "raw_performance_status": "flat",
+    "raw_secondary_fracture_classification": "neutral_secondary_fracture"
+  },
+  "instruction_to_agent": "Valid performance is flat. Continue controlled refinement, but watch for plateau pressure.",
+  "next_pressure": "refine",
+  "plateaued_context": {
+    "accepted_champion": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v012_tetris52",
+    "flat_or_regressed_streak": 1,
+    "raw_artifact_champion": "guided_right_exit_hook_recenter_band_recombination_v003_local_band_continuity_probe_v012_tetris52"
+  },
+  "pressure_reason": "baseline or valid-improvement state supports controlled refinement",
+  "protocol": "tetris52_paper_v2_phase2_cycle_decision_v1",
+  "required_change_level": [
+    "local_refinement",
+    "diagnostic_test"
+  ],
+  "source_paths": {
+    "cycle_summary": "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_c006/cycles/s004/cycle_summary.json",
+    "feedback": [
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c006_s004_fem_b0/round_000/tetris_fem_feedback.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c006_s004_fem_b1/round_000/tetris_fem_feedback.json",
+      "archive://historical-workspace/experiments_tetris_paper_v2/random_cluster_v1/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_c006_s004_fem_b2/round_000/tetris_fem_feedback.json"
+    ]
+  }
+}

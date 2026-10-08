@@ -1,0 +1,3 @@
+case_id,phase,youngs_3d_gpa,strength_3d_gpa,youngs_2d_native,strength_2d_native,critical_membrane_energy_density_eV_per_angstrom2,fixed_h_eff_over_thickness,reference_g_delete_j_m2,measured_g_balance_j_m2,fracture_energy_numerator_fJ,crack_extension_nm,measured_reference_ratio,reported_ratio_3dp
+phase1,1,5.0,0.25,500000.0,25000.0,625.0,0.7071067811865476,7080.687266000233,7427.7275052305895,555.8416083078416,74.8333333333,1.0490122252534384,1.049
+phase2,2,50.0,1.5,5000000.0,150000.0,2250.0,0.7071067811865476,25490.47415760084,24033.954650451273,1798.5409396746359,74.8333333333,0.9428602426873548,0.943

@@ -1,0 +1,51 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c015",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-09-24T08:12:02.500776+00:00",
+  "cycle_id": "s009",
+  "protocol": "tetris52_paper_v2_phase2_law_design_gate_v1",
+  "reasons": [],
+  "required_tests": [
+    {
+      "design_role": "primary_productive",
+      "law_id": "core_law_realized_interaction_field",
+      "minimum_required": true,
+      "purpose": "A primary-law row beats the cycle reference on score and moves materially toward the campaign champion package, especially via off-path reduction and residual recovery without collapse in total_crack_surface or work_to_target_extension.",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "new_candidate:right_exit_two_cluster_restoration",
+      "minimum_required": true,
+      "purpose": "The preserved two-cluster-capable row outperforms or clearly outpackages the matched single-cluster ablation on score plus residual/off-path terms.",
+      "test_role": "ablation"
+    },
+    {
+      "design_role": "secondary_productive",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "minimum_required": false,
+      "purpose": "Secondary-fracture-bearing rows are retained only if they win on full package; otherwise the cleaner champion-restoration branch becomes preferred.",
+      "test_role": "secondary_law_probe"
+    }
+  ],
+  "secondary_fracture_policy": {
+    "allowed_statuses": [
+      "artifact_secondary_fracture",
+      "neutral_secondary_fracture",
+      "none",
+      "productive_secondary_fracture"
+    ],
+    "artifact_if": "Only if FEM shows a hard protected/support/boundary-region fracture or explicit rule violation.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "none",
+    "productive_if": "If a row with nonzero daughter/off-path activity exceeds the control on full score and simultaneously improves or preserves target_progress, total_crack_surface, work_to_target_extension, and residual_load_capacity without any hard boundary/support/rule event, then secondary fracture can be interpreted as productive rather than rejected."
+  },
+  "status": "pass",
+  "warnings": []
+}

@@ -1,0 +1,46 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "blocked_move_patterns": [],
+  "campaign_id": "p2_control_no_prior_001",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-07-03T17:01:05.648296+00:00",
+  "cycle_id": "s000",
+  "decision_rules": {
+    "accepted_improvement_threshold": 0.01,
+    "flat_or_regressed_streak": 0,
+    "plateau_patience": 2
+  },
+  "evidence_state": "baseline",
+  "evidence_summary": {
+    "accepted_best_design_id": "center_guided_band_diagnostic_v023_tetris52",
+    "accepted_best_objective": 0.5264557804995723,
+    "accepted_clean_score_delta": null,
+    "accepted_performance_status": "baseline_or_inconclusive",
+    "contamination_warnings": [],
+    "raw_best_design_id": "center_guided_band_diagnostic_v023_tetris52",
+    "raw_best_objective": 0.5264557804995723,
+    "raw_performance_status": "baseline_or_inconclusive"
+  },
+  "instruction_to_agent": "This is the baseline evidence state. Establish a clean champion and controlled tests.",
+  "next_pressure": "refine",
+  "plateaued_context": {
+    "accepted_champion": "center_guided_band_diagnostic_v023_tetris52",
+    "flat_or_regressed_streak": 0,
+    "raw_artifact_champion": "center_guided_band_diagnostic_v023_tetris52"
+  },
+  "pressure_reason": "baseline or clean-improvement state supports controlled refinement",
+  "protocol": "tetris52_paper_v2_phase2_cycle_decision_v1",
+  "required_change_level": [
+    "local_refinement",
+    "diagnostic_test"
+  ],
+  "source_paths": {
+    "cycle_summary": "archive://paper/paper_reruns/no_prior_phase2/experiments_tetris_paper_v2/no_knowledge/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_control_no_prior_001/cycles/s000/cycle_summary.json",
+    "feedback": [
+      "archive://paper/paper_reruns/no_prior_phase2/experiments_tetris_paper_v2/no_knowledge/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_control_no_prior_001_s000_fem_b0/round_000/tetris_fem_feedback.json",
+      "archive://paper/paper_reruns/no_prior_phase2/experiments_tetris_paper_v2/no_knowledge/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_control_no_prior_001_s000_fem_b1/round_000/tetris_fem_feedback.json",
+      "archive://paper/paper_reruns/no_prior_phase2/experiments_tetris_paper_v2/no_knowledge/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_control_no_prior_001_s000_fem_b2/round_000/tetris_fem_feedback.json"
+    ]
+  }
+}

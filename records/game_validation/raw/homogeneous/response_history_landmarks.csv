@@ -1,0 +1,5 @@
+case_id,episode_id,state,accepted_loading_index,surf_center_angstrom,surf_center_nm,connected_crack_extension_nm,top_ry_eV_per_angstrom,bottom_ry_eV_per_angstrom,cumulative_external_work_fJ_reported,cumulative_external_work_eV_derived,stored_strain_energy_fJ_reported,stored_strain_energy_eV_derived,is_ramp_end,is_final,provenance
+phase1,diag_phase1_open070_d10_xm20_r1s60,ramp_end,1,-200.0,-20.0,0.0,,,5.88,36700.073357829286,5.88,36700.073357829286,1,0,historical_reported_landmark_rounded_to_0.01_fJ
+phase1,diag_phase1_open070_d10_xm20_r1s60,final,61,950.0,95.0,74.8333333333,,,655.65,4092245.4246701994,99.81,622965.0207219288,0,1,historical_reported_landmark_rounded_to_0.01_fJ
+phase2,diag_phase2_open070_d10_xm20_r1s60,ramp_end,1,-200.0,-20.0,0.0,,,21.09,131633.4263803775,21.09,131633.4263803775,1,0,historical_reported_landmark_rounded_to_0.01_fJ
+phase2,diag_phase2_open070_d10_xm20_r1s60,final,61,950.0,95.0,74.8333333333,,,2162.67,13498324.43006406,364.13,2272720.6992833978,0,1,historical_reported_landmark_rounded_to_0.01_fJ

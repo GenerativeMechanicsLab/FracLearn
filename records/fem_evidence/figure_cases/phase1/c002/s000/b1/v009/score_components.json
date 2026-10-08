@@ -1,0 +1,43 @@
+{
+  "failure_mode": "target_extension_reached",
+  "metrics": {
+    "final_to_peak_force_ratio": 0.013797461039245144,
+    "largest_snap_nm": 16.666666666700003
+  },
+  "score": 0.4846645760240394,
+  "score_protocol": "design_v4",
+  "score_terms": {
+    "branch_reliability": 0.984251968503937,
+    "contained_branching_score": 0.6811023622047244,
+    "crack_surface_creation": 0.8300653594771233,
+    "daughter_crack_score": 0.0,
+    "delayed_damage_onset": 0.0,
+    "designable_crack_surface_fraction": 1.0,
+    "edge_artifact_score": 0.26246719160104987,
+    "edge_failure_penalty": 0.06299212598425197,
+    "energy_balance_effective_75nm": 0.4355063397799675,
+    "energy_per_designable_deleted_element": 0.7913009816026568,
+    "growth_increment_score": 0.5384615384615384,
+    "instability_penalty": 0.23809523809571434,
+    "interface_penalty": 0.10876132930513595,
+    "manufacturing_complexity": 0.06525679758308156,
+    "manufacturing_simplicity": 0.9347432024169184,
+    "off_path_penalty": 0.0,
+    "peak_force_reference": 3000000.0,
+    "peak_reaction_force": 0.49540697936866424,
+    "phase2_cluster_count": 1,
+    "phase2_cluster_norm": 0.0,
+    "projected_fracture_progress": 1.0,
+    "residual_final_force_curvature": 0.35,
+    "residual_final_force_reference_nN": 3000000.0,
+    "residual_final_force_score": 0.06379024346546991,
+    "residual_load_capacity": 0.059068531561268664,
+    "residual_load_capacity_raw": 0.013797461039245144,
+    "residual_ratio_curvature": 0.25,
+    "residual_ratio_score": 0.054696317669539245,
+    "stable_crack_growth": 0.6501831501829121,
+    "target_progress": 1.0,
+    "total_crack_surface": 0.8300653594771233,
+    "work_to_target_extension": 0.07585299498266374
+  }
+}

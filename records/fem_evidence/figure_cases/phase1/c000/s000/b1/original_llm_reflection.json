@@ -1,0 +1,2254 @@
+{
+  "payload": {
+    "feedback_type": "real_fem",
+    "previous_learning_memory": null,
+    "protocol": "tetris52_fem_v1",
+    "scientific_reflection_context": {
+      "current_batch_summary": {
+        "best_metrics": {
+          "edge_artifact_score": 0.21186440677966104,
+          "energy_balance_effective_75nm": 0.4743735700525806,
+          "instability_penalty": 0.10476190476142863,
+          "largest_snap_nm": 7.333333333300004,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 4.1140271130474907e-10,
+          "score": 0.5317019429038408,
+          "stable_crack_growth": 0.7253968253970635,
+          "total_crack_surface": 1.0,
+          "work_to_target_extension": 0.07810649158618096
+        },
+        "best_variant_id": "midspan_staggered_process_zone_v019",
+        "scored_count": 5,
+        "selected_count": 5,
+        "worst_metrics": {
+          "edge_artifact_score": 0.3278688524590164,
+          "energy_balance_effective_75nm": 0.3408547792634229,
+          "instability_penalty": 0.18571428571428572,
+          "largest_snap_nm": 13.0,
+          "phase2_cluster_count": 1,
+          "residual_load_capacity": 0.4049104325291041,
+          "score": 0.4620355965118398,
+          "stable_crack_growth": 0.6807277628032344,
+          "total_crack_surface": 0.664488017429195,
+          "work_to_target_extension": 0.06655878670721113
+        },
+        "worst_variant_id": "midspan_staggered_process_zone_v018"
+      },
+      "evidence_rows": [
+        {
+          "crack_map_summary": {
+            "active_cell_count": 27,
+            "all_activity_bbox": {
+              "ix_max": 19,
+              "ix_min": 1,
+              "iy_max": 8,
+              "iy_min": 4
+            },
+            "edge_crack_cell_count": 1,
+            "initial_crack_cell_count": 5,
+            "main_crack_bbox": {
+              "ix_max": 19,
+              "ix_min": 1,
+              "iy_max": 8,
+              "iy_min": 4
+            },
+            "main_crack_cell_count": 27,
+            "secondary_or_off_path_cell_count": 0,
+            "surface_length_nm_total": 321.1719905109564
+          },
+          "design_id": "midspan_staggered_process_zone_v008_tetris52",
+          "dof_state": {
+            "process_zone_stagger": {
+              "parameter": "stagger",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": 2
+            },
+            "process_zone_x_shift": {
+              "parameter": "x_shift",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": 1
+            }
+          },
+          "metrics": {
+            "edge_artifact_score": 0.2770083102493075,
+            "energy_balance_effective_75nm": 0.4101501699012421,
+            "instability_penalty": 0.15714285714285714,
+            "largest_snap_nm": 11.0,
+            "phase2_cluster_count": 1,
+            "residual_load_capacity": 0.05585775217971158,
+            "score": 0.4671045500157142,
+            "stable_crack_growth": 0.6906593406593406,
+            "total_crack_surface": 0.7864923747276698,
+            "work_to_target_extension": 0.07005255135136104
+          },
+          "status": "ok",
+          "variant_id": "midspan_staggered_process_zone_v008"
+        },
+        {
+          "crack_map_summary": {
+            "active_cell_count": 31,
+            "all_activity_bbox": {
+              "ix_max": 19,
+              "ix_min": 1,
+              "iy_max": 7,
+              "iy_min": 0
+            },
+            "edge_crack_cell_count": 1,
+            "initial_crack_cell_count": 5,
+            "main_crack_bbox": {
+              "ix_max": 19,
+              "ix_min": 1,
+              "iy_max": 4,
+              "iy_min": 0
+            },
+            "main_crack_cell_count": 29,
+            "secondary_or_off_path_cell_count": 2,
+            "surface_length_nm_total": 334.8562649187501
+          },
+          "design_id": "midspan_staggered_process_zone_v014_tetris52",
+          "dof_state": {
+            "process_zone_stagger": {
+              "parameter": "stagger",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": 1
+            },
+            "process_zone_x_shift": {
+              "parameter": "x_shift",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": 1
+            }
+          },
+          "metrics": {
+            "edge_artifact_score": 0.2604166666666667,
+            "energy_balance_effective_75nm": 0.4360936754823085,
+            "instability_penalty": 0.2,
+            "largest_snap_nm": 14.0,
+            "phase2_cluster_count": 1,
+            "residual_load_capacity": 0.04306978150471398,
+            "score": 0.47764488523203286,
+            "stable_crack_growth": 0.6818181818181819,
+            "total_crack_surface": 0.8366013071895461,
+            "work_to_target_extension": 0.07576684035859199
+          },
+          "status": "ok",
+          "variant_id": "midspan_staggered_process_zone_v014"
+        },
+        {
+          "crack_map_summary": {
+            "active_cell_count": 24,
+            "all_activity_bbox": {
+              "ix_max": 19,
+              "ix_min": 4,
+              "iy_max": 8,
+              "iy_min": 4
+            },
+            "edge_crack_cell_count": 1,
+            "initial_crack_cell_count": 5,
+            "main_crack_bbox": {
+              "ix_max": 19,
+              "ix_min": 4,
+              "iy_max": 8,
+              "iy_min": 4
+            },
+            "main_crack_cell_count": 24,
+            "secondary_or_off_path_cell_count": 0,
+            "surface_length_nm_total": 274.44382679478275
+          },
+          "design_id": "midspan_staggered_process_zone_v018_tetris52",
+          "dof_state": {
+            "process_zone_stagger": {
+              "parameter": "stagger",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": 0
+            },
+            "process_zone_x_shift": {
+              "parameter": "x_shift",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": -1
+            }
+          },
+          "metrics": {
+            "edge_artifact_score": 0.3278688524590164,
+            "energy_balance_effective_75nm": 0.3408547792634229,
+            "instability_penalty": 0.18571428571428572,
+            "largest_snap_nm": 13.0,
+            "phase2_cluster_count": 1,
+            "residual_load_capacity": 0.4049104325291041,
+            "score": 0.4620355965118398,
+            "stable_crack_growth": 0.6807277628032344,
+            "total_crack_surface": 0.664488017429195,
+            "work_to_target_extension": 0.06655878670721113
+          },
+          "status": "ok",
+          "variant_id": "midspan_staggered_process_zone_v018"
+        },
+        {
+          "crack_map_summary": {
+            "active_cell_count": 31,
+            "all_activity_bbox": {
+              "ix_max": 19,
+              "ix_min": 2,
+              "iy_max": 4,
+              "iy_min": 0
+            },
+            "edge_crack_cell_count": 1,
+            "initial_crack_cell_count": 5,
+            "main_crack_bbox": {
+              "ix_max": 9,
+              "ix_min": 5,
+              "iy_max": 4,
+              "iy_min": 1
+            },
+            "main_crack_cell_count": 9,
+            "secondary_or_off_path_cell_count": 22,
+            "surface_length_nm_total": 330.2510086052994
+          },
+          "design_id": "midspan_staggered_process_zone_v006_tetris52",
+          "dof_state": {
+            "process_zone_stagger": {
+              "parameter": "stagger",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": 2
+            },
+            "process_zone_x_shift": {
+              "parameter": "x_shift",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": -1
+            }
+          },
+          "metrics": {
+            "edge_artifact_score": 0.25974025974025977,
+            "energy_balance_effective_75nm": 0.5295415691160267,
+            "instability_penalty": 0.11428571428571428,
+            "largest_snap_nm": 8.0,
+            "phase2_cluster_count": 1,
+            "residual_load_capacity": 0.07832286593796511,
+            "score": 0.523291264566511,
+            "stable_crack_growth": 0.6095238095238095,
+            "total_crack_surface": 0.8387799564270186,
+            "work_to_target_extension": 0.10143278118269573
+          },
+          "status": "ok",
+          "variant_id": "midspan_staggered_process_zone_v006"
+        },
+        {
+          "crack_map_summary": {
+            "active_cell_count": 36,
+            "all_activity_bbox": {
+              "ix_max": 19,
+              "ix_min": 4,
+              "iy_max": 8,
+              "iy_min": 0
+            },
+            "edge_crack_cell_count": 1,
+            "initial_crack_cell_count": 5,
+            "main_crack_bbox": {
+              "ix_max": 19,
+              "ix_min": 4,
+              "iy_max": 8,
+              "iy_min": 0
+            },
+            "main_crack_cell_count": 36,
+            "secondary_or_off_path_cell_count": 0,
+            "surface_length_nm_total": 411.20987951330585
+          },
+          "design_id": "midspan_staggered_process_zone_v019_tetris52",
+          "dof_state": {
+            "process_zone_stagger": {
+              "parameter": "stagger",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": 0
+            },
+            "process_zone_x_shift": {
+              "parameter": "x_shift",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": 0
+            }
+          },
+          "metrics": {
+            "edge_artifact_score": 0.21186440677966104,
+            "energy_balance_effective_75nm": 0.4743735700525806,
+            "instability_penalty": 0.10476190476142863,
+            "largest_snap_nm": 7.333333333300004,
+            "phase2_cluster_count": 1,
+            "residual_load_capacity": 4.1140271130474907e-10,
+            "score": 0.5317019429038408,
+            "stable_crack_growth": 0.7253968253970635,
+            "total_crack_surface": 1.0,
+            "work_to_target_extension": 0.07810649158618096
+          },
+          "status": "ok",
+          "variant_id": "midspan_staggered_process_zone_v019"
+        }
+      ],
+      "protocol": "tetris52_scientific_reflection_context_v1",
+      "purpose": "Force evidence-before-interpretation. The agent should use these rows to update a hypothesis ledger and propose preserve/perturb/ablate next steps.",
+      "required_reflection_disciplines": [
+        "Fill evidence_table with concrete observed score/crack/design facts before interpretation.",
+        "Compare current best to any provided global/campaign champion; do not ignore champion features.",
+        "Update the hypothesis ledger with claims, evidence for, evidence against, status, and action.",
+        "Use next_design_experiment to separate preserve_features, perturb_features, and ablation_tests.",
+        "Do not silently remove a design feature that was present in the current or global champion."
+      ],
+      "system_goal": {
+        "avoid_metrics": [
+          "edge_artifact_score",
+          "instability_penalty"
+        ],
+        "goal_id": "full_score",
+        "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+        "maximize": true,
+        "primary_metric": "score",
+        "secondary_metrics": [
+          "total_crack_surface",
+          "residual_load_capacity",
+          "edge_artifact_score"
+        ]
+      }
+    },
+    "system_goal": {
+      "avoid_metrics": [
+        "edge_artifact_score",
+        "instability_penalty"
+      ],
+      "goal_id": "full_score",
+      "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+      "maximize": true,
+      "primary_metric": "score",
+      "secondary_metrics": [
+        "total_crack_surface",
+        "residual_load_capacity",
+        "edge_artifact_score"
+      ]
+    },
+    "tetris_fem_feedback": {
+      "agent_recipe_summary": {
+        "design_dofs": [
+          {
+            "name": "process_zone_x_shift",
+            "parameter": "x_shift",
+            "purpose": "Test whether slight left-right repositioning changes crack interception quality while keeping the zone interior and away from the boundaries.",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "values": [
+              -1,
+              0,
+              1
+            ]
+          },
+          {
+            "name": "process_zone_stagger",
+            "parameter": "stagger",
+            "purpose": "Vary alternation strength from milder to stronger lane offset to test whether more segmented engagement improves tortuosity or instead becomes too discontinuous.",
+            "region_names": [
+              "central_process_zone"
+            ],
+            "values": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "family_name": "midspan_staggered_process_zone",
+        "mechanistic_hypothesis": "A broad midspan vertical-staggered phase-2 zone, centered away from the outer edges, may encourage repeated crack deflection and segmented crack advance while avoiding the strong edge-connected coarse clusters that in prior observations were associated with branching/instability or edge-sensitive behavior. The cautious transferable signal from the neutral prior pack is that moderate crack-row engagement with a mesoscale connected region looked more promising than either very fine dispersion with high interface burden or very large edge-leaning coarse masses. This recipe therefore tests one simple geometry family: a single broad, constructible central staggered cloud with modest left-right and staggering variation.",
+        "regions": [
+          {
+            "allowed_shapes": [
+              "I",
+              "O",
+              "T",
+              "L",
+              "J",
+              "S",
+              "Z"
+            ],
+            "block_budget": 13,
+            "name": "central_process_zone",
+            "pattern": "vertical_stagger",
+            "purpose": "Primary crack-interaction region intended to create repeated interior crack deflection and segmented advance without relying on edge-connected phase-2 placement.",
+            "spacing_preference": "moderate spacing with partial overlap between adjacent stagger lanes to preserve mesoscale connectivity",
+            "x_range": [
+              5,
+              14
+            ],
+            "y_range": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      "evidence_type": "real_fem",
+      "mode": "real",
+      "objective_guidance": {
+        "avoid_metrics": [
+          "edge_artifact_score",
+          "instability_penalty"
+        ],
+        "do_not_optimize": "Do not exploit edge artifacts or storage/report artifacts unless explicitly studying artifact suppression.",
+        "maximize": true,
+        "primary": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+        "primary_metric": "score",
+        "secondary_metrics": [
+          "total_crack_surface",
+          "residual_load_capacity",
+          "edge_artifact_score"
+        ]
+      },
+      "phase2_count": 52,
+      "phase_fraction_target": 0.28888888888888886,
+      "protocol": "tetris52_fem_v1",
+      "rankings": {
+        "best_by_score": [
+          {
+            "crack_path_design_grid": {
+              "combined_material_crack_ascii": [
+                "111111xxxxxxxxxxx111",
+                "11111xx2222222211111",
+                "11111x22212122211111",
+                "1111xx22212222211111",
+                "----x212222222211111",
+                "1111x222221222211111",
+                "1111xx22221222211111",
+                "11111xx1211121211111",
+                "111111xxxxxxxxxxxxxx"
+              ],
+              "row_order": "top_to_bottom",
+              "summary": {
+                "active_cell_count": 36,
+                "all_activity_bbox": {
+                  "ix_max": 19,
+                  "ix_min": 4,
+                  "iy_max": 8,
+                  "iy_min": 0
+                },
+                "edge_crack_cell_count": 1,
+                "initial_crack_cell_count": 5,
+                "main_crack_bbox": {
+                  "ix_max": 19,
+                  "ix_min": 4,
+                  "iy_max": 8,
+                  "iy_min": 0
+                },
+                "main_crack_cell_count": 36,
+                "secondary_or_off_path_cell_count": 0,
+                "surface_length_nm_total": 411.20987951330585
+              }
+            },
+            "design_ascii_preview": [
+              "....................",
+              "........2...2.2.....",
+              "......2222.2222.....",
+              ".....22222.2222.....",
+              ".....2.22222222.....",
+              "......222.22222.....",
+              "......222.2.222.....",
+              ".......22222222.....",
+              "...................."
+            ],
+            "design_id": "midspan_staggered_process_zone_v019_tetris52",
+            "dof_state": {
+              "process_zone_stagger": {
+                "parameter": "stagger",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": 0
+              },
+              "process_zone_x_shift": {
+                "parameter": "x_shift",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": 0
+              }
+            },
+            "failure_mode": "target_extension_reached",
+            "feedback_text": "Crack reached the target extension of 70 nm at load index 53.",
+            "metrics": {
+              "final_to_peak_force_ratio": 1.1008778423123553e-10,
+              "largest_snap_nm": 7.333333333300004
+            },
+            "region_allocation": [
+              {
+                "canonical_pattern": "vertical_stagger",
+                "pattern": "vertical_stagger",
+                "placed_blocks": 13,
+                "region": "central_process_zone",
+                "requested_blocks": 13
+              }
+            ],
+            "score": 0.5317019429038408,
+            "score_protocol": "design_v4",
+            "score_terms": {
+              "branch_reliability": 0.9872881355932204,
+              "contained_branching_score": 0.694385593220339,
+              "crack_surface_creation": 1.0,
+              "daughter_crack_score": 0.0,
+              "delayed_damage_onset": 0.0,
+              "designable_crack_surface_fraction": 1.0,
+              "edge_artifact_score": 0.21186440677966104,
+              "edge_failure_penalty": 0.05084745762711865,
+              "energy_balance_effective_75nm": 0.4743735700525806,
+              "energy_per_designable_deleted_element": 0.7816708339760261,
+              "growth_increment_score": 0.5555555555555556,
+              "instability_penalty": 0.10476190476142863,
+              "interface_penalty": 0.1691842900302115,
+              "manufacturing_complexity": 0.1015105740181269,
+              "manufacturing_simplicity": 0.8984894259818731,
+              "off_path_penalty": 0.0,
+              "peak_force_reference": 3000000.0,
+              "peak_reaction_force": 0.4137404034349462,
+              "phase2_cluster_count": 1,
+              "phase2_cluster_norm": 0.0,
+              "projected_fracture_progress": 1.0,
+              "residual_final_force_curvature": 0.35,
+              "residual_final_force_reference_nN": 3000000.0,
+              "residual_final_force_score": 3.7731762913315255e-10,
+              "residual_load_capacity": 4.1140271130474907e-10,
+              "residual_load_capacity_raw": 1.1008778423123553e-10,
+              "residual_ratio_curvature": 0.25,
+              "residual_ratio_score": 4.4856687787882523e-10,
+              "stable_crack_growth": 0.7253968253970635,
+              "target_progress": 1.0,
+              "total_crack_surface": 1.0,
+              "work_to_target_extension": 0.07810649158618096
+            },
+            "source_variant_index": 19,
+            "status": "ok",
+            "variant_id": "midspan_staggered_process_zone_v019"
+          },
+          {
+            "crack_path_design_grid": {
+              "combined_material_crack_ascii": [
+                "11111111111111111111",
+                "11111121122221111111",
+                "11111222222222111111",
+                "11111222222222111111",
+                "-----xX2222222ssssss",
+                "111122XX22222ss11111",
+                "1111122XXX22ss111111",
+                "11111122Xx2ss1111111",
+                "11ssssssssss11111111"
+              ],
+              "row_order": "top_to_bottom",
+              "summary": {
+                "active_cell_count": 31,
+                "all_activity_bbox": {
+                  "ix_max": 19,
+                  "ix_min": 2,
+                  "iy_max": 4,
+                  "iy_min": 0
+                },
+                "edge_crack_cell_count": 1,
+                "initial_crack_cell_count": 5,
+                "main_crack_bbox": {
+                  "ix_max": 9,
+                  "ix_min": 5,
+                  "iy_max": 4,
+                  "iy_min": 1
+                },
+                "main_crack_cell_count": 9,
+                "secondary_or_off_path_cell_count": 22,
+                "surface_length_nm_total": 330.2510086052994
+              }
+            },
+            "design_ascii_preview": [
+              "....................",
+              "......222.2.........",
+              ".....2222222........",
+              "....222222222.......",
+              "....2.22222222......",
+              ".....222222222......",
+              ".....222222222......",
+              "......2..2222.......",
+              "...................."
+            ],
+            "design_id": "midspan_staggered_process_zone_v006_tetris52",
+            "dof_state": {
+              "process_zone_stagger": {
+                "parameter": "stagger",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": 2
+              },
+              "process_zone_x_shift": {
+                "parameter": "x_shift",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": -1
+              }
+            },
+            "failure_mode": "functional_bypass_fracture",
+            "feedback_text": "Projected crack surfaces nearly cover the effective ligament and residual reaction force is small (F_final/F_peak=0.016); this is treated as mechanically failed even though the connected-crack terminal criterion was not reached. Branch-aware classification marks this as functional bypass fracture: projected crack coverage is 1.2, but seed-connected forward progress is only 0.355 of target. Secondary disconnected crack components detected: 1.",
+            "metrics": {
+              "final_to_peak_force_ratio": 0.015966971216978116,
+              "largest_snap_nm": 8.0
+            },
+            "region_allocation": [
+              {
+                "canonical_pattern": "vertical_stagger",
+                "pattern": "vertical_stagger",
+                "placed_blocks": 13,
+                "region": "central_process_zone",
+                "requested_blocks": 13
+              }
+            ],
+            "score": 0.523291264566511,
+            "score_protocol": "design_v4",
+            "score_terms": {
+              "branch_reliability": 0.616218586608197,
+              "contained_branching_score": 0.7741477272727273,
+              "crack_surface_creation": 0.8387799564270186,
+              "daughter_crack_score": 1.0,
+              "delayed_damage_onset": 0.0,
+              "designable_crack_surface_fraction": 1.0,
+              "edge_artifact_score": 0.25974025974025977,
+              "edge_failure_penalty": 0.06233766233766234,
+              "energy_balance_effective_75nm": 0.5295415691160267,
+              "energy_per_designable_deleted_element": 0.8455432497621502,
+              "growth_increment_score": 0.3333333333333333,
+              "instability_penalty": 0.11428571428571428,
+              "interface_penalty": 0.1268882175226586,
+              "manufacturing_complexity": 0.07613293051359517,
+              "manufacturing_simplicity": 0.9238670694864048,
+              "off_path_penalty": 0.7480519480519481,
+              "peak_force_reference": 3000000.0,
+              "peak_reaction_force": 0.5683234026435431,
+              "phase2_cluster_count": 1,
+              "phase2_cluster_norm": 0.0,
+              "projected_fracture_progress": 1.0,
+              "residual_final_force_curvature": 0.35,
+              "residual_final_force_reference_nN": 3000000.0,
+              "residual_final_force_score": 0.09733328998428137,
+              "residual_load_capacity": 0.07832286593796511,
+              "residual_load_capacity_raw": 0.015966971216978116,
+              "residual_ratio_curvature": 0.25,
+              "residual_ratio_score": 0.06302541843317049,
+              "stable_crack_growth": 0.6095238095238095,
+              "target_progress": 0.35476190476142855,
+              "total_crack_surface": 0.8387799564270186,
+              "work_to_target_extension": 0.10143278118269573
+            },
+            "source_variant_index": 6,
+            "status": "ok",
+            "variant_id": "midspan_staggered_process_zone_v006"
+          },
+          {
+            "crack_path_design_grid": {
+              "combined_material_crack_ascii": [
+                "11111111111111111111",
+                "111111221SS122211111",
+                "11111122122122211111",
+                "11111122122222221111",
+                "-----x22122122221111",
+                "11111xx222222222xxxx",
+                "111111x22222222xx111",
+                "111111xx21x222xx1111",
+                "1xxxxxxxxxxxxxx11111"
+              ],
+              "row_order": "top_to_bottom",
+              "summary": {
+                "active_cell_count": 31,
+                "all_activity_bbox": {
+                  "ix_max": 19,
+                  "ix_min": 1,
+                  "iy_max": 7,
+                  "iy_min": 0
+                },
+                "edge_crack_cell_count": 1,
+                "initial_crack_cell_count": 5,
+                "main_crack_bbox": {
+                  "ix_max": 19,
+                  "ix_min": 1,
+                  "iy_max": 4,
+                  "iy_min": 0
+                },
+                "main_crack_cell_count": 29,
+                "secondary_or_off_path_cell_count": 2,
+                "surface_length_nm_total": 334.8562649187501
+              }
+            },
+            "design_ascii_preview": [
+              "....................",
+              "........2..222......",
+              ".......22222222.....",
+              ".......222222222....",
+              "......22.22.2222....",
+              "......22.2222222....",
+              "......22.22.222.....",
+              "......22.22.222.....",
+              "...................."
+            ],
+            "design_id": "midspan_staggered_process_zone_v014_tetris52",
+            "dof_state": {
+              "process_zone_stagger": {
+                "parameter": "stagger",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": 1
+              },
+              "process_zone_x_shift": {
+                "parameter": "x_shift",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": 1
+              }
+            },
+            "failure_mode": "target_extension_reached",
+            "feedback_text": "Crack reached the target extension of 70 nm at load index 51. Secondary disconnected crack components detected: 1.",
+            "metrics": {
+              "final_to_peak_force_ratio": 0.011451175908936587,
+              "largest_snap_nm": 14.0
+            },
+            "region_allocation": [
+              {
+                "canonical_pattern": "vertical_stagger",
+                "pattern": "vertical_stagger",
+                "placed_blocks": 13,
+                "region": "central_process_zone",
+                "requested_blocks": 13
+              }
+            ],
+            "score": 0.47764488523203286,
+            "score_protocol": "design_v4",
+            "score_terms": {
+              "branch_reliability": 0.96514892578125,
+              "contained_branching_score": 0.9088541666666666,
+              "crack_surface_creation": 0.8366013071895461,
+              "daughter_crack_score": 0.15625,
+              "delayed_damage_onset": 0.0,
+              "designable_crack_surface_fraction": 1.0,
+              "edge_artifact_score": 0.2604166666666667,
+              "edge_failure_penalty": 0.0625,
+              "energy_balance_effective_75nm": 0.4360936754823085,
+              "energy_per_designable_deleted_element": 0.7903987816683544,
+              "growth_increment_score": 0.5636363636363636,
+              "instability_penalty": 0.2,
+              "interface_penalty": 0.15709969788519637,
+              "manufacturing_complexity": 0.09425981873111781,
+              "manufacturing_simplicity": 0.9057401812688822,
+              "off_path_penalty": 0.0390625,
+              "peak_force_reference": 3000000.0,
+              "peak_reaction_force": 0.427182170877049,
+              "phase2_cluster_count": 1,
+              "phase2_cluster_norm": 0.0,
+              "projected_fracture_progress": 1.0,
+              "residual_final_force_curvature": 0.35,
+              "residual_final_force_reference_nN": 3000000.0,
+              "residual_final_force_score": 0.04067387333965416,
+              "residual_load_capacity": 0.04306978150471398,
+              "residual_load_capacity_raw": 0.011451175908936587,
+              "residual_ratio_curvature": 0.25,
+              "residual_ratio_score": 0.04560682144464717,
+              "stable_crack_growth": 0.6818181818181819,
+              "target_progress": 1.0,
+              "total_crack_surface": 0.8366013071895461,
+              "work_to_target_extension": 0.07576684035859199
+            },
+            "source_variant_index": 14,
+            "status": "ok",
+            "variant_id": "midspan_staggered_process_zone_v014"
+          }
+        ],
+        "best_by_system_goal": [
+          {
+            "crack_path_design_grid": {
+              "combined_material_crack_ascii": [
+                "111111xxxxxxxxxxx111",
+                "11111xx2222222211111",
+                "11111x22212122211111",
+                "1111xx22212222211111",
+                "----x212222222211111",
+                "1111x222221222211111",
+                "1111xx22221222211111",
+                "11111xx1211121211111",
+                "111111xxxxxxxxxxxxxx"
+              ],
+              "row_order": "top_to_bottom",
+              "summary": {
+                "active_cell_count": 36,
+                "all_activity_bbox": {
+                  "ix_max": 19,
+                  "ix_min": 4,
+                  "iy_max": 8,
+                  "iy_min": 0
+                },
+                "edge_crack_cell_count": 1,
+                "initial_crack_cell_count": 5,
+                "main_crack_bbox": {
+                  "ix_max": 19,
+                  "ix_min": 4,
+                  "iy_max": 8,
+                  "iy_min": 0
+                },
+                "main_crack_cell_count": 36,
+                "secondary_or_off_path_cell_count": 0,
+                "surface_length_nm_total": 411.20987951330585
+              }
+            },
+            "design_ascii_preview": [
+              "....................",
+              "........2...2.2.....",
+              "......2222.2222.....",
+              ".....22222.2222.....",
+              ".....2.22222222.....",
+              "......222.22222.....",
+              "......222.2.222.....",
+              ".......22222222.....",
+              "...................."
+            ],
+            "design_id": "midspan_staggered_process_zone_v019_tetris52",
+            "dof_state": {
+              "process_zone_stagger": {
+                "parameter": "stagger",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": 0
+              },
+              "process_zone_x_shift": {
+                "parameter": "x_shift",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": 0
+              }
+            },
+            "failure_mode": "target_extension_reached",
+            "feedback_text": "Crack reached the target extension of 70 nm at load index 53.",
+            "metrics": {
+              "final_to_peak_force_ratio": 1.1008778423123553e-10,
+              "largest_snap_nm": 7.333333333300004
+            },
+            "region_allocation": [
+              {
+                "canonical_pattern": "vertical_stagger",
+                "pattern": "vertical_stagger",
+                "placed_blocks": 13,
+                "region": "central_process_zone",
+                "requested_blocks": 13
+              }
+            ],
+            "score": 0.5317019429038408,
+            "score_protocol": "design_v4",
+            "score_terms": {
+              "branch_reliability": 0.9872881355932204,
+              "contained_branching_score": 0.694385593220339,
+              "crack_surface_creation": 1.0,
+              "daughter_crack_score": 0.0,
+              "delayed_damage_onset": 0.0,
+              "designable_crack_surface_fraction": 1.0,
+              "edge_artifact_score": 0.21186440677966104,
+              "edge_failure_penalty": 0.05084745762711865,
+              "energy_balance_effective_75nm": 0.4743735700525806,
+              "energy_per_designable_deleted_element": 0.7816708339760261,
+              "growth_increment_score": 0.5555555555555556,
+              "instability_penalty": 0.10476190476142863,
+              "interface_penalty": 0.1691842900302115,
+              "manufacturing_complexity": 0.1015105740181269,
+              "manufacturing_simplicity": 0.8984894259818731,
+              "off_path_penalty": 0.0,
+              "peak_force_reference": 3000000.0,
+              "peak_reaction_force": 0.4137404034349462,
+              "phase2_cluster_count": 1,
+              "phase2_cluster_norm": 0.0,
+              "projected_fracture_progress": 1.0,
+              "residual_final_force_curvature": 0.35,
+              "residual_final_force_reference_nN": 3000000.0,
+              "residual_final_force_score": 3.7731762913315255e-10,
+              "residual_load_capacity": 4.1140271130474907e-10,
+              "residual_load_capacity_raw": 1.1008778423123553e-10,
+              "residual_ratio_curvature": 0.25,
+              "residual_ratio_score": 4.4856687787882523e-10,
+              "stable_crack_growth": 0.7253968253970635,
+              "target_progress": 1.0,
+              "total_crack_surface": 1.0,
+              "work_to_target_extension": 0.07810649158618096
+            },
+            "source_variant_index": 19,
+            "status": "ok",
+            "variant_id": "midspan_staggered_process_zone_v019"
+          },
+          {
+            "crack_path_design_grid": {
+              "combined_material_crack_ascii": [
+                "11111111111111111111",
+                "11111121122221111111",
+                "11111222222222111111",
+                "11111222222222111111",
+                "-----xX2222222ssssss",
+                "111122XX22222ss11111",
+                "1111122XXX22ss111111",
+                "11111122Xx2ss1111111",
+                "11ssssssssss11111111"
+              ],
+              "row_order": "top_to_bottom",
+              "summary": {
+                "active_cell_count": 31,
+                "all_activity_bbox": {
+                  "ix_max": 19,
+                  "ix_min": 2,
+                  "iy_max": 4,
+                  "iy_min": 0
+                },
+                "edge_crack_cell_count": 1,
+                "initial_crack_cell_count": 5,
+                "main_crack_bbox": {
+                  "ix_max": 9,
+                  "ix_min": 5,
+                  "iy_max": 4,
+                  "iy_min": 1
+                },
+                "main_crack_cell_count": 9,
+                "secondary_or_off_path_cell_count": 22,
+                "surface_length_nm_total": 330.2510086052994
+              }
+            },
+            "design_ascii_preview": [
+              "....................",
+              "......222.2.........",
+              ".....2222222........",
+              "....222222222.......",
+              "....2.22222222......",
+              ".....222222222......",
+              ".....222222222......",
+              "......2..2222.......",
+              "...................."
+            ],
+            "design_id": "midspan_staggered_process_zone_v006_tetris52",
+            "dof_state": {
+              "process_zone_stagger": {
+                "parameter": "stagger",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": 2
+              },
+              "process_zone_x_shift": {
+                "parameter": "x_shift",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": -1
+              }
+            },
+            "failure_mode": "functional_bypass_fracture",
+            "feedback_text": "Projected crack surfaces nearly cover the effective ligament and residual reaction force is small (F_final/F_peak=0.016); this is treated as mechanically failed even though the connected-crack terminal criterion was not reached. Branch-aware classification marks this as functional bypass fracture: projected crack coverage is 1.2, but seed-connected forward progress is only 0.355 of target. Secondary disconnected crack components detected: 1.",
+            "metrics": {
+              "final_to_peak_force_ratio": 0.015966971216978116,
+              "largest_snap_nm": 8.0
+            },
+            "region_allocation": [
+              {
+                "canonical_pattern": "vertical_stagger",
+                "pattern": "vertical_stagger",
+                "placed_blocks": 13,
+                "region": "central_process_zone",
+                "requested_blocks": 13
+              }
+            ],
+            "score": 0.523291264566511,
+            "score_protocol": "design_v4",
+            "score_terms": {
+              "branch_reliability": 0.616218586608197,
+              "contained_branching_score": 0.7741477272727273,
+              "crack_surface_creation": 0.8387799564270186,
+              "daughter_crack_score": 1.0,
+              "delayed_damage_onset": 0.0,
+              "designable_crack_surface_fraction": 1.0,
+              "edge_artifact_score": 0.25974025974025977,
+              "edge_failure_penalty": 0.06233766233766234,
+              "energy_balance_effective_75nm": 0.5295415691160267,
+              "energy_per_designable_deleted_element": 0.8455432497621502,
+              "growth_increment_score": 0.3333333333333333,
+              "instability_penalty": 0.11428571428571428,
+              "interface_penalty": 0.1268882175226586,
+              "manufacturing_complexity": 0.07613293051359517,
+              "manufacturing_simplicity": 0.9238670694864048,
+              "off_path_penalty": 0.7480519480519481,
+              "peak_force_reference": 3000000.0,
+              "peak_reaction_force": 0.5683234026435431,
+              "phase2_cluster_count": 1,
+              "phase2_cluster_norm": 0.0,
+              "projected_fracture_progress": 1.0,
+              "residual_final_force_curvature": 0.35,
+              "residual_final_force_reference_nN": 3000000.0,
+              "residual_final_force_score": 0.09733328998428137,
+              "residual_load_capacity": 0.07832286593796511,
+              "residual_load_capacity_raw": 0.015966971216978116,
+              "residual_ratio_curvature": 0.25,
+              "residual_ratio_score": 0.06302541843317049,
+              "stable_crack_growth": 0.6095238095238095,
+              "target_progress": 0.35476190476142855,
+              "total_crack_surface": 0.8387799564270186,
+              "work_to_target_extension": 0.10143278118269573
+            },
+            "source_variant_index": 6,
+            "status": "ok",
+            "variant_id": "midspan_staggered_process_zone_v006"
+          },
+          {
+            "crack_path_design_grid": {
+              "combined_material_crack_ascii": [
+                "11111111111111111111",
+                "111111221SS122211111",
+                "11111122122122211111",
+                "11111122122222221111",
+                "-----x22122122221111",
+                "11111xx222222222xxxx",
+                "111111x22222222xx111",
+                "111111xx21x222xx1111",
+                "1xxxxxxxxxxxxxx11111"
+              ],
+              "row_order": "top_to_bottom",
+              "summary": {
+                "active_cell_count": 31,
+                "all_activity_bbox": {
+                  "ix_max": 19,
+                  "ix_min": 1,
+                  "iy_max": 7,
+                  "iy_min": 0
+                },
+                "edge_crack_cell_count": 1,
+                "initial_crack_cell_count": 5,
+                "main_crack_bbox": {
+                  "ix_max": 19,
+                  "ix_min": 1,
+                  "iy_max": 4,
+                  "iy_min": 0
+                },
+                "main_crack_cell_count": 29,
+                "secondary_or_off_path_cell_count": 2,
+                "surface_length_nm_total": 334.8562649187501
+              }
+            },
+            "design_ascii_preview": [
+              "....................",
+              "........2..222......",
+              ".......22222222.....",
+              ".......222222222....",
+              "......22.22.2222....",
+              "......22.2222222....",
+              "......22.22.222.....",
+              "......22.22.222.....",
+              "...................."
+            ],
+            "design_id": "midspan_staggered_process_zone_v014_tetris52",
+            "dof_state": {
+              "process_zone_stagger": {
+                "parameter": "stagger",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": 1
+              },
+              "process_zone_x_shift": {
+                "parameter": "x_shift",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": 1
+              }
+            },
+            "failure_mode": "target_extension_reached",
+            "feedback_text": "Crack reached the target extension of 70 nm at load index 51. Secondary disconnected crack components detected: 1.",
+            "metrics": {
+              "final_to_peak_force_ratio": 0.011451175908936587,
+              "largest_snap_nm": 14.0
+            },
+            "region_allocation": [
+              {
+                "canonical_pattern": "vertical_stagger",
+                "pattern": "vertical_stagger",
+                "placed_blocks": 13,
+                "region": "central_process_zone",
+                "requested_blocks": 13
+              }
+            ],
+            "score": 0.47764488523203286,
+            "score_protocol": "design_v4",
+            "score_terms": {
+              "branch_reliability": 0.96514892578125,
+              "contained_branching_score": 0.9088541666666666,
+              "crack_surface_creation": 0.8366013071895461,
+              "daughter_crack_score": 0.15625,
+              "delayed_damage_onset": 0.0,
+              "designable_crack_surface_fraction": 1.0,
+              "edge_artifact_score": 0.2604166666666667,
+              "edge_failure_penalty": 0.0625,
+              "energy_balance_effective_75nm": 0.4360936754823085,
+              "energy_per_designable_deleted_element": 0.7903987816683544,
+              "growth_increment_score": 0.5636363636363636,
+              "instability_penalty": 0.2,
+              "interface_penalty": 0.15709969788519637,
+              "manufacturing_complexity": 0.09425981873111781,
+              "manufacturing_simplicity": 0.9057401812688822,
+              "off_path_penalty": 0.0390625,
+              "peak_force_reference": 3000000.0,
+              "peak_reaction_force": 0.427182170877049,
+              "phase2_cluster_count": 1,
+              "phase2_cluster_norm": 0.0,
+              "projected_fracture_progress": 1.0,
+              "residual_final_force_curvature": 0.35,
+              "residual_final_force_reference_nN": 3000000.0,
+              "residual_final_force_score": 0.04067387333965416,
+              "residual_load_capacity": 0.04306978150471398,
+              "residual_load_capacity_raw": 0.011451175908936587,
+              "residual_ratio_curvature": 0.25,
+              "residual_ratio_score": 0.04560682144464717,
+              "stable_crack_growth": 0.6818181818181819,
+              "target_progress": 1.0,
+              "total_crack_surface": 0.8366013071895461,
+              "work_to_target_extension": 0.07576684035859199
+            },
+            "source_variant_index": 14,
+            "status": "ok",
+            "variant_id": "midspan_staggered_process_zone_v014"
+          }
+        ],
+        "worst_by_score": [
+          {
+            "crack_path_design_grid": {
+              "combined_material_crack_ascii": [
+                "1111xxxxxxxx11111111",
+                "1111xx22222xxxx11111",
+                "1111x222222122x11111",
+                "1111x222222222xxxxxx",
+                "----x221222222111111",
+                "11112222212222111111",
+                "11112221222222111111",
+                "11111212221111111111",
+                "11111111111111111111"
+              ],
+              "row_order": "top_to_bottom",
+              "summary": {
+                "active_cell_count": 24,
+                "all_activity_bbox": {
+                  "ix_max": 19,
+                  "ix_min": 4,
+                  "iy_max": 8,
+                  "iy_min": 4
+                },
+                "edge_crack_cell_count": 1,
+                "initial_crack_cell_count": 5,
+                "main_crack_bbox": {
+                  "ix_max": 19,
+                  "ix_min": 4,
+                  "iy_max": 8,
+                  "iy_min": 4
+                },
+                "main_crack_cell_count": 24,
+                "secondary_or_off_path_cell_count": 0,
+                "surface_length_nm_total": 274.44382679478275
+              }
+            },
+            "design_ascii_preview": [
+              "....................",
+              ".....2.222..........",
+              "....222.222222......",
+              "....22222.2222......",
+              ".....22.222222......",
+              ".....222222222......",
+              ".....222222.22......",
+              "......22222.........",
+              "...................."
+            ],
+            "design_id": "midspan_staggered_process_zone_v018_tetris52",
+            "dof_state": {
+              "process_zone_stagger": {
+                "parameter": "stagger",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": 0
+              },
+              "process_zone_x_shift": {
+                "parameter": "x_shift",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": -1
+              }
+            },
+            "failure_mode": "target_extension_reached",
+            "feedback_text": "Crack reached the target extension of 70 nm at load index 51.",
+            "metrics": {
+              "final_to_peak_force_ratio": 0.1319499649593833,
+              "largest_snap_nm": 13.0
+            },
+            "region_allocation": [
+              {
+                "canonical_pattern": "vertical_stagger",
+                "pattern": "vertical_stagger",
+                "placed_blocks": 13,
+                "region": "central_process_zone",
+                "requested_blocks": 13
+              }
+            ],
+            "score": 0.4620355965118398,
+            "score_protocol": "design_v4",
+            "score_terms": {
+              "branch_reliability": 0.980327868852459,
+              "contained_branching_score": 0.6639344262295082,
+              "crack_surface_creation": 0.664488017429195,
+              "daughter_crack_score": 0.0,
+              "delayed_damage_onset": 0.0,
+              "designable_crack_surface_fraction": 1.0,
+              "edge_artifact_score": 0.3278688524590164,
+              "edge_failure_penalty": 0.07868852459016394,
+              "energy_balance_effective_75nm": 0.3408547792634229,
+              "energy_per_designable_deleted_element": 0.7604604076767547,
+              "growth_increment_score": 0.5471698113207547,
+              "instability_penalty": 0.18571428571428572,
+              "interface_penalty": 0.1510574018126888,
+              "manufacturing_complexity": 0.09063444108761329,
+              "manufacturing_simplicity": 0.9093655589123867,
+              "off_path_penalty": 0.0,
+              "peak_force_reference": 3000000.0,
+              "peak_reaction_force": 0.4333433186438213,
+              "phase2_cluster_count": 1,
+              "phase2_cluster_norm": 0.0,
+              "projected_fracture_progress": 1.0,
+              "residual_final_force_curvature": 0.35,
+              "residual_final_force_reference_nN": 3000000.0,
+              "residual_final_force_score": 0.39246553825734587,
+              "residual_load_capacity": 0.4049104325291041,
+              "residual_load_capacity_raw": 0.1319499649593833,
+              "residual_ratio_curvature": 0.25,
+              "residual_ratio_score": 0.41774994843852997,
+              "stable_crack_growth": 0.6807277628032344,
+              "target_progress": 1.0,
+              "total_crack_surface": 0.664488017429195,
+              "work_to_target_extension": 0.06655878670721113
+            },
+            "source_variant_index": 18,
+            "status": "ok",
+            "variant_id": "midspan_staggered_process_zone_v018"
+          },
+          {
+            "crack_path_design_grid": {
+              "combined_material_crack_ascii": [
+                "1xxxxxxxxxxxx1111111",
+                "111111x22112xxxxx111",
+                "111111x222222222x111",
+                "11111xx222222222xxxx",
+                "-----x22222221221111",
+                "11111122222222211111",
+                "11111112222122211111",
+                "11111122222112111111",
+                "11111111111111111111"
+              ],
+              "row_order": "top_to_bottom",
+              "summary": {
+                "active_cell_count": 27,
+                "all_activity_bbox": {
+                  "ix_max": 19,
+                  "ix_min": 1,
+                  "iy_max": 8,
+                  "iy_min": 4
+                },
+                "edge_crack_cell_count": 1,
+                "initial_crack_cell_count": 5,
+                "main_crack_bbox": {
+                  "ix_max": 19,
+                  "ix_min": 1,
+                  "iy_max": 8,
+                  "iy_min": 4
+                },
+                "main_crack_cell_count": 27,
+                "secondary_or_off_path_cell_count": 0,
+                "surface_length_nm_total": 321.1719905109564
+              }
+            },
+            "design_ascii_preview": [
+              "....................",
+              "......22222..2......",
+              ".......2222.222.....",
+              "......222222222.....",
+              "......2222222.22....",
+              ".......222222222....",
+              ".......222222222....",
+              ".......22..2........",
+              "...................."
+            ],
+            "design_id": "midspan_staggered_process_zone_v008_tetris52",
+            "dof_state": {
+              "process_zone_stagger": {
+                "parameter": "stagger",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": 2
+              },
+              "process_zone_x_shift": {
+                "parameter": "x_shift",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": 1
+              }
+            },
+            "failure_mode": "target_extension_reached",
+            "feedback_text": "Crack reached the target extension of 70 nm at load index 52.",
+            "metrics": {
+              "final_to_peak_force_ratio": 0.014387293856083365,
+              "largest_snap_nm": 11.0
+            },
+            "region_allocation": [
+              {
+                "canonical_pattern": "vertical_stagger",
+                "pattern": "vertical_stagger",
+                "placed_blocks": 13,
+                "region": "central_process_zone",
+                "requested_blocks": 13
+              }
+            ],
+            "score": 0.4671045500157142,
+            "score_protocol": "design_v4",
+            "score_terms": {
+              "branch_reliability": 0.9833795013850416,
+              "contained_branching_score": 0.6772853185595569,
+              "crack_surface_creation": 0.7864923747276698,
+              "daughter_crack_score": 0.0,
+              "delayed_damage_onset": 0.0,
+              "designable_crack_surface_fraction": 1.0,
+              "edge_artifact_score": 0.2770083102493075,
+              "edge_failure_penalty": 0.0664819944598338,
+              "energy_balance_effective_75nm": 0.4101501699012421,
+              "energy_per_designable_deleted_element": 0.7829229435138803,
+              "growth_increment_score": 0.5384615384615384,
+              "instability_penalty": 0.15714285714285714,
+              "interface_penalty": 0.13897280966767372,
+              "manufacturing_complexity": 0.08338368580060423,
+              "manufacturing_simplicity": 0.9166163141993957,
+              "off_path_penalty": 0.0,
+              "peak_force_reference": 3000000.0,
+              "peak_reaction_force": 0.44592094770717783,
+              "phase2_cluster_count": 1,
+              "phase2_cluster_norm": 0.0,
+              "projected_fracture_progress": 1.0,
+              "residual_final_force_curvature": 0.35,
+              "residual_final_force_reference_nN": 3000000.0,
+              "residual_final_force_score": 0.05476919935547405,
+              "residual_load_capacity": 0.05585775217971158,
+              "residual_load_capacity_raw": 0.014387293856083365,
+              "residual_ratio_curvature": 0.25,
+              "residual_ratio_score": 0.05696794028920251,
+              "stable_crack_growth": 0.6906593406593406,
+              "target_progress": 1.0,
+              "total_crack_surface": 0.7864923747276698,
+              "work_to_target_extension": 0.07005255135136104
+            },
+            "source_variant_index": 8,
+            "status": "ok",
+            "variant_id": "midspan_staggered_process_zone_v008"
+          },
+          {
+            "crack_path_design_grid": {
+              "combined_material_crack_ascii": [
+                "11111111111111111111",
+                "111111221SS122211111",
+                "11111122122122211111",
+                "11111122122222221111",
+                "-----x22122122221111",
+                "11111xx222222222xxxx",
+                "111111x22222222xx111",
+                "111111xx21x222xx1111",
+                "1xxxxxxxxxxxxxx11111"
+              ],
+              "row_order": "top_to_bottom",
+              "summary": {
+                "active_cell_count": 31,
+                "all_activity_bbox": {
+                  "ix_max": 19,
+                  "ix_min": 1,
+                  "iy_max": 7,
+                  "iy_min": 0
+                },
+                "edge_crack_cell_count": 1,
+                "initial_crack_cell_count": 5,
+                "main_crack_bbox": {
+                  "ix_max": 19,
+                  "ix_min": 1,
+                  "iy_max": 4,
+                  "iy_min": 0
+                },
+                "main_crack_cell_count": 29,
+                "secondary_or_off_path_cell_count": 2,
+                "surface_length_nm_total": 334.8562649187501
+              }
+            },
+            "design_ascii_preview": [
+              "....................",
+              "........2..222......",
+              ".......22222222.....",
+              ".......222222222....",
+              "......22.22.2222....",
+              "......22.2222222....",
+              "......22.22.222.....",
+              "......22.22.222.....",
+              "...................."
+            ],
+            "design_id": "midspan_staggered_process_zone_v014_tetris52",
+            "dof_state": {
+              "process_zone_stagger": {
+                "parameter": "stagger",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": 1
+              },
+              "process_zone_x_shift": {
+                "parameter": "x_shift",
+                "region_names": [
+                  "central_process_zone"
+                ],
+                "value": 1
+              }
+            },
+            "failure_mode": "target_extension_reached",
+            "feedback_text": "Crack reached the target extension of 70 nm at load index 51. Secondary disconnected crack components detected: 1.",
+            "metrics": {
+              "final_to_peak_force_ratio": 0.011451175908936587,
+              "largest_snap_nm": 14.0
+            },
+            "region_allocation": [
+              {
+                "canonical_pattern": "vertical_stagger",
+                "pattern": "vertical_stagger",
+                "placed_blocks": 13,
+                "region": "central_process_zone",
+                "requested_blocks": 13
+              }
+            ],
+            "score": 0.47764488523203286,
+            "score_protocol": "design_v4",
+            "score_terms": {
+              "branch_reliability": 0.96514892578125,
+              "contained_branching_score": 0.9088541666666666,
+              "crack_surface_creation": 0.8366013071895461,
+              "daughter_crack_score": 0.15625,
+              "delayed_damage_onset": 0.0,
+              "designable_crack_surface_fraction": 1.0,
+              "edge_artifact_score": 0.2604166666666667,
+              "edge_failure_penalty": 0.0625,
+              "energy_balance_effective_75nm": 0.4360936754823085,
+              "energy_per_designable_deleted_element": 0.7903987816683544,
+              "growth_increment_score": 0.5636363636363636,
+              "instability_penalty": 0.2,
+              "interface_penalty": 0.15709969788519637,
+              "manufacturing_complexity": 0.09425981873111781,
+              "manufacturing_simplicity": 0.9057401812688822,
+              "off_path_penalty": 0.0390625,
+              "peak_force_reference": 3000000.0,
+              "peak_reaction_force": 0.427182170877049,
+              "phase2_cluster_count": 1,
+              "phase2_cluster_norm": 0.0,
+              "projected_fracture_progress": 1.0,
+              "residual_final_force_curvature": 0.35,
+              "residual_final_force_reference_nN": 3000000.0,
+              "residual_final_force_score": 0.04067387333965416,
+              "residual_load_capacity": 0.04306978150471398,
+              "residual_load_capacity_raw": 0.011451175908936587,
+              "residual_ratio_curvature": 0.25,
+              "residual_ratio_score": 0.04560682144464717,
+              "stable_crack_growth": 0.6818181818181819,
+              "target_progress": 1.0,
+              "total_crack_surface": 0.8366013071895461,
+              "work_to_target_extension": 0.07576684035859199
+            },
+            "source_variant_index": 14,
+            "status": "ok",
+            "variant_id": "midspan_staggered_process_zone_v014"
+          }
+        ]
+      },
+      "selected_designs": [
+        {
+          "crack_path_design_grid": {
+            "combined_material_crack_ascii": [
+              "1xxxxxxxxxxxx1111111",
+              "111111x22112xxxxx111",
+              "111111x222222222x111",
+              "11111xx222222222xxxx",
+              "-----x22222221221111",
+              "11111122222222211111",
+              "11111112222122211111",
+              "11111122222112111111",
+              "11111111111111111111"
+            ],
+            "row_order": "top_to_bottom",
+            "summary": {
+              "active_cell_count": 27,
+              "all_activity_bbox": {
+                "ix_max": 19,
+                "ix_min": 1,
+                "iy_max": 8,
+                "iy_min": 4
+              },
+              "edge_crack_cell_count": 1,
+              "initial_crack_cell_count": 5,
+              "main_crack_bbox": {
+                "ix_max": 19,
+                "ix_min": 1,
+                "iy_max": 8,
+                "iy_min": 4
+              },
+              "main_crack_cell_count": 27,
+              "secondary_or_off_path_cell_count": 0,
+              "surface_length_nm_total": 321.1719905109564
+            }
+          },
+          "design_ascii_preview": [
+            "....................",
+            "......22222..2......",
+            ".......2222.222.....",
+            "......222222222.....",
+            "......2222222.22....",
+            ".......222222222....",
+            ".......222222222....",
+            ".......22..2........",
+            "...................."
+          ],
+          "design_id": "midspan_staggered_process_zone_v008_tetris52",
+          "dof_state": {
+            "process_zone_stagger": {
+              "parameter": "stagger",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": 2
+            },
+            "process_zone_x_shift": {
+              "parameter": "x_shift",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": 1
+            }
+          },
+          "failure_mode": "target_extension_reached",
+          "feedback_text": "Crack reached the target extension of 70 nm at load index 52.",
+          "metrics": {
+            "final_to_peak_force_ratio": 0.014387293856083365,
+            "largest_snap_nm": 11.0
+          },
+          "region_allocation": [
+            {
+              "canonical_pattern": "vertical_stagger",
+              "pattern": "vertical_stagger",
+              "placed_blocks": 13,
+              "region": "central_process_zone",
+              "requested_blocks": 13
+            }
+          ],
+          "score": 0.4671045500157142,
+          "score_protocol": "design_v4",
+          "score_terms": {
+            "branch_reliability": 0.9833795013850416,
+            "contained_branching_score": 0.6772853185595569,
+            "crack_surface_creation": 0.7864923747276698,
+            "daughter_crack_score": 0.0,
+            "delayed_damage_onset": 0.0,
+            "designable_crack_surface_fraction": 1.0,
+            "edge_artifact_score": 0.2770083102493075,
+            "edge_failure_penalty": 0.0664819944598338,
+            "energy_balance_effective_75nm": 0.4101501699012421,
+            "energy_per_designable_deleted_element": 0.7829229435138803,
+            "growth_increment_score": 0.5384615384615384,
+            "instability_penalty": 0.15714285714285714,
+            "interface_penalty": 0.13897280966767372,
+            "manufacturing_complexity": 0.08338368580060423,
+            "manufacturing_simplicity": 0.9166163141993957,
+            "off_path_penalty": 0.0,
+            "peak_force_reference": 3000000.0,
+            "peak_reaction_force": 0.44592094770717783,
+            "phase2_cluster_count": 1,
+            "phase2_cluster_norm": 0.0,
+            "projected_fracture_progress": 1.0,
+            "residual_final_force_curvature": 0.35,
+            "residual_final_force_reference_nN": 3000000.0,
+            "residual_final_force_score": 0.05476919935547405,
+            "residual_load_capacity": 0.05585775217971158,
+            "residual_load_capacity_raw": 0.014387293856083365,
+            "residual_ratio_curvature": 0.25,
+            "residual_ratio_score": 0.05696794028920251,
+            "stable_crack_growth": 0.6906593406593406,
+            "target_progress": 1.0,
+            "total_crack_surface": 0.7864923747276698,
+            "work_to_target_extension": 0.07005255135136104
+          },
+          "source_variant_index": 8,
+          "status": "ok",
+          "variant_id": "midspan_staggered_process_zone_v008"
+        },
+        {
+          "crack_path_design_grid": {
+            "combined_material_crack_ascii": [
+              "11111111111111111111",
+              "111111221SS122211111",
+              "11111122122122211111",
+              "11111122122222221111",
+              "-----x22122122221111",
+              "11111xx222222222xxxx",
+              "111111x22222222xx111",
+              "111111xx21x222xx1111",
+              "1xxxxxxxxxxxxxx11111"
+            ],
+            "row_order": "top_to_bottom",
+            "summary": {
+              "active_cell_count": 31,
+              "all_activity_bbox": {
+                "ix_max": 19,
+                "ix_min": 1,
+                "iy_max": 7,
+                "iy_min": 0
+              },
+              "edge_crack_cell_count": 1,
+              "initial_crack_cell_count": 5,
+              "main_crack_bbox": {
+                "ix_max": 19,
+                "ix_min": 1,
+                "iy_max": 4,
+                "iy_min": 0
+              },
+              "main_crack_cell_count": 29,
+              "secondary_or_off_path_cell_count": 2,
+              "surface_length_nm_total": 334.8562649187501
+            }
+          },
+          "design_ascii_preview": [
+            "....................",
+            "........2..222......",
+            ".......22222222.....",
+            ".......222222222....",
+            "......22.22.2222....",
+            "......22.2222222....",
+            "......22.22.222.....",
+            "......22.22.222.....",
+            "...................."
+          ],
+          "design_id": "midspan_staggered_process_zone_v014_tetris52",
+          "dof_state": {
+            "process_zone_stagger": {
+              "parameter": "stagger",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": 1
+            },
+            "process_zone_x_shift": {
+              "parameter": "x_shift",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": 1
+            }
+          },
+          "failure_mode": "target_extension_reached",
+          "feedback_text": "Crack reached the target extension of 70 nm at load index 51. Secondary disconnected crack components detected: 1.",
+          "metrics": {
+            "final_to_peak_force_ratio": 0.011451175908936587,
+            "largest_snap_nm": 14.0
+          },
+          "region_allocation": [
+            {
+              "canonical_pattern": "vertical_stagger",
+              "pattern": "vertical_stagger",
+              "placed_blocks": 13,
+              "region": "central_process_zone",
+              "requested_blocks": 13
+            }
+          ],
+          "score": 0.47764488523203286,
+          "score_protocol": "design_v4",
+          "score_terms": {
+            "branch_reliability": 0.96514892578125,
+            "contained_branching_score": 0.9088541666666666,
+            "crack_surface_creation": 0.8366013071895461,
+            "daughter_crack_score": 0.15625,
+            "delayed_damage_onset": 0.0,
+            "designable_crack_surface_fraction": 1.0,
+            "edge_artifact_score": 0.2604166666666667,
+            "edge_failure_penalty": 0.0625,
+            "energy_balance_effective_75nm": 0.4360936754823085,
+            "energy_per_designable_deleted_element": 0.7903987816683544,
+            "growth_increment_score": 0.5636363636363636,
+            "instability_penalty": 0.2,
+            "interface_penalty": 0.15709969788519637,
+            "manufacturing_complexity": 0.09425981873111781,
+            "manufacturing_simplicity": 0.9057401812688822,
+            "off_path_penalty": 0.0390625,
+            "peak_force_reference": 3000000.0,
+            "peak_reaction_force": 0.427182170877049,
+            "phase2_cluster_count": 1,
+            "phase2_cluster_norm": 0.0,
+            "projected_fracture_progress": 1.0,
+            "residual_final_force_curvature": 0.35,
+            "residual_final_force_reference_nN": 3000000.0,
+            "residual_final_force_score": 0.04067387333965416,
+            "residual_load_capacity": 0.04306978150471398,
+            "residual_load_capacity_raw": 0.011451175908936587,
+            "residual_ratio_curvature": 0.25,
+            "residual_ratio_score": 0.04560682144464717,
+            "stable_crack_growth": 0.6818181818181819,
+            "target_progress": 1.0,
+            "total_crack_surface": 0.8366013071895461,
+            "work_to_target_extension": 0.07576684035859199
+          },
+          "source_variant_index": 14,
+          "status": "ok",
+          "variant_id": "midspan_staggered_process_zone_v014"
+        },
+        {
+          "crack_path_design_grid": {
+            "combined_material_crack_ascii": [
+              "1111xxxxxxxx11111111",
+              "1111xx22222xxxx11111",
+              "1111x222222122x11111",
+              "1111x222222222xxxxxx",
+              "----x221222222111111",
+              "11112222212222111111",
+              "11112221222222111111",
+              "11111212221111111111",
+              "11111111111111111111"
+            ],
+            "row_order": "top_to_bottom",
+            "summary": {
+              "active_cell_count": 24,
+              "all_activity_bbox": {
+                "ix_max": 19,
+                "ix_min": 4,
+                "iy_max": 8,
+                "iy_min": 4
+              },
+              "edge_crack_cell_count": 1,
+              "initial_crack_cell_count": 5,
+              "main_crack_bbox": {
+                "ix_max": 19,
+                "ix_min": 4,
+                "iy_max": 8,
+                "iy_min": 4
+              },
+              "main_crack_cell_count": 24,
+              "secondary_or_off_path_cell_count": 0,
+              "surface_length_nm_total": 274.44382679478275
+            }
+          },
+          "design_ascii_preview": [
+            "....................",
+            ".....2.222..........",
+            "....222.222222......",
+            "....22222.2222......",
+            ".....22.222222......",
+            ".....222222222......",
+            ".....222222.22......",
+            "......22222.........",
+            "...................."
+          ],
+          "design_id": "midspan_staggered_process_zone_v018_tetris52",
+          "dof_state": {
+            "process_zone_stagger": {
+              "parameter": "stagger",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": 0
+            },
+            "process_zone_x_shift": {
+              "parameter": "x_shift",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": -1
+            }
+          },
+          "failure_mode": "target_extension_reached",
+          "feedback_text": "Crack reached the target extension of 70 nm at load index 51.",
+          "metrics": {
+            "final_to_peak_force_ratio": 0.1319499649593833,
+            "largest_snap_nm": 13.0
+          },
+          "region_allocation": [
+            {
+              "canonical_pattern": "vertical_stagger",
+              "pattern": "vertical_stagger",
+              "placed_blocks": 13,
+              "region": "central_process_zone",
+              "requested_blocks": 13
+            }
+          ],
+          "score": 0.4620355965118398,
+          "score_protocol": "design_v4",
+          "score_terms": {
+            "branch_reliability": 0.980327868852459,
+            "contained_branching_score": 0.6639344262295082,
+            "crack_surface_creation": 0.664488017429195,
+            "daughter_crack_score": 0.0,
+            "delayed_damage_onset": 0.0,
+            "designable_crack_surface_fraction": 1.0,
+            "edge_artifact_score": 0.3278688524590164,
+            "edge_failure_penalty": 0.07868852459016394,
+            "energy_balance_effective_75nm": 0.3408547792634229,
+            "energy_per_designable_deleted_element": 0.7604604076767547,
+            "growth_increment_score": 0.5471698113207547,
+            "instability_penalty": 0.18571428571428572,
+            "interface_penalty": 0.1510574018126888,
+            "manufacturing_complexity": 0.09063444108761329,
+            "manufacturing_simplicity": 0.9093655589123867,
+            "off_path_penalty": 0.0,
+            "peak_force_reference": 3000000.0,
+            "peak_reaction_force": 0.4333433186438213,
+            "phase2_cluster_count": 1,
+            "phase2_cluster_norm": 0.0,
+            "projected_fracture_progress": 1.0,
+            "residual_final_force_curvature": 0.35,
+            "residual_final_force_reference_nN": 3000000.0,
+            "residual_final_force_score": 0.39246553825734587,
+            "residual_load_capacity": 0.4049104325291041,
+            "residual_load_capacity_raw": 0.1319499649593833,
+            "residual_ratio_curvature": 0.25,
+            "residual_ratio_score": 0.41774994843852997,
+            "stable_crack_growth": 0.6807277628032344,
+            "target_progress": 1.0,
+            "total_crack_surface": 0.664488017429195,
+            "work_to_target_extension": 0.06655878670721113
+          },
+          "source_variant_index": 18,
+          "status": "ok",
+          "variant_id": "midspan_staggered_process_zone_v018"
+        },
+        {
+          "crack_path_design_grid": {
+            "combined_material_crack_ascii": [
+              "11111111111111111111",
+              "11111121122221111111",
+              "11111222222222111111",
+              "11111222222222111111",
+              "-----xX2222222ssssss",
+              "111122XX22222ss11111",
+              "1111122XXX22ss111111",
+              "11111122Xx2ss1111111",
+              "11ssssssssss11111111"
+            ],
+            "row_order": "top_to_bottom",
+            "summary": {
+              "active_cell_count": 31,
+              "all_activity_bbox": {
+                "ix_max": 19,
+                "ix_min": 2,
+                "iy_max": 4,
+                "iy_min": 0
+              },
+              "edge_crack_cell_count": 1,
+              "initial_crack_cell_count": 5,
+              "main_crack_bbox": {
+                "ix_max": 9,
+                "ix_min": 5,
+                "iy_max": 4,
+                "iy_min": 1
+              },
+              "main_crack_cell_count": 9,
+              "secondary_or_off_path_cell_count": 22,
+              "surface_length_nm_total": 330.2510086052994
+            }
+          },
+          "design_ascii_preview": [
+            "....................",
+            "......222.2.........",
+            ".....2222222........",
+            "....222222222.......",
+            "....2.22222222......",
+            ".....222222222......",
+            ".....222222222......",
+            "......2..2222.......",
+            "...................."
+          ],
+          "design_id": "midspan_staggered_process_zone_v006_tetris52",
+          "dof_state": {
+            "process_zone_stagger": {
+              "parameter": "stagger",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": 2
+            },
+            "process_zone_x_shift": {
+              "parameter": "x_shift",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": -1
+            }
+          },
+          "failure_mode": "functional_bypass_fracture",
+          "feedback_text": "Projected crack surfaces nearly cover the effective ligament and residual reaction force is small (F_final/F_peak=0.016); this is treated as mechanically failed even though the connected-crack terminal criterion was not reached. Branch-aware classification marks this as functional bypass fracture: projected crack coverage is 1.2, but seed-connected forward progress is only 0.355 of target. Secondary disconnected crack components detected: 1.",
+          "metrics": {
+            "final_to_peak_force_ratio": 0.015966971216978116,
+            "largest_snap_nm": 8.0
+          },
+          "region_allocation": [
+            {
+              "canonical_pattern": "vertical_stagger",
+              "pattern": "vertical_stagger",
+              "placed_blocks": 13,
+              "region": "central_process_zone",
+              "requested_blocks": 13
+            }
+          ],
+          "score": 0.523291264566511,
+          "score_protocol": "design_v4",
+          "score_terms": {
+            "branch_reliability": 0.616218586608197,
+            "contained_branching_score": 0.7741477272727273,
+            "crack_surface_creation": 0.8387799564270186,
+            "daughter_crack_score": 1.0,
+            "delayed_damage_onset": 0.0,
+            "designable_crack_surface_fraction": 1.0,
+            "edge_artifact_score": 0.25974025974025977,
+            "edge_failure_penalty": 0.06233766233766234,
+            "energy_balance_effective_75nm": 0.5295415691160267,
+            "energy_per_designable_deleted_element": 0.8455432497621502,
+            "growth_increment_score": 0.3333333333333333,
+            "instability_penalty": 0.11428571428571428,
+            "interface_penalty": 0.1268882175226586,
+            "manufacturing_complexity": 0.07613293051359517,
+            "manufacturing_simplicity": 0.9238670694864048,
+            "off_path_penalty": 0.7480519480519481,
+            "peak_force_reference": 3000000.0,
+            "peak_reaction_force": 0.5683234026435431,
+            "phase2_cluster_count": 1,
+            "phase2_cluster_norm": 0.0,
+            "projected_fracture_progress": 1.0,
+            "residual_final_force_curvature": 0.35,
+            "residual_final_force_reference_nN": 3000000.0,
+            "residual_final_force_score": 0.09733328998428137,
+            "residual_load_capacity": 0.07832286593796511,
+            "residual_load_capacity_raw": 0.015966971216978116,
+            "residual_ratio_curvature": 0.25,
+            "residual_ratio_score": 0.06302541843317049,
+            "stable_crack_growth": 0.6095238095238095,
+            "target_progress": 0.35476190476142855,
+            "total_crack_surface": 0.8387799564270186,
+            "work_to_target_extension": 0.10143278118269573
+          },
+          "source_variant_index": 6,
+          "status": "ok",
+          "variant_id": "midspan_staggered_process_zone_v006"
+        },
+        {
+          "crack_path_design_grid": {
+            "combined_material_crack_ascii": [
+              "111111xxxxxxxxxxx111",
+              "11111xx2222222211111",
+              "11111x22212122211111",
+              "1111xx22212222211111",
+              "----x212222222211111",
+              "1111x222221222211111",
+              "1111xx22221222211111",
+              "11111xx1211121211111",
+              "111111xxxxxxxxxxxxxx"
+            ],
+            "row_order": "top_to_bottom",
+            "summary": {
+              "active_cell_count": 36,
+              "all_activity_bbox": {
+                "ix_max": 19,
+                "ix_min": 4,
+                "iy_max": 8,
+                "iy_min": 0
+              },
+              "edge_crack_cell_count": 1,
+              "initial_crack_cell_count": 5,
+              "main_crack_bbox": {
+                "ix_max": 19,
+                "ix_min": 4,
+                "iy_max": 8,
+                "iy_min": 0
+              },
+              "main_crack_cell_count": 36,
+              "secondary_or_off_path_cell_count": 0,
+              "surface_length_nm_total": 411.20987951330585
+            }
+          },
+          "design_ascii_preview": [
+            "....................",
+            "........2...2.2.....",
+            "......2222.2222.....",
+            ".....22222.2222.....",
+            ".....2.22222222.....",
+            "......222.22222.....",
+            "......222.2.222.....",
+            ".......22222222.....",
+            "...................."
+          ],
+          "design_id": "midspan_staggered_process_zone_v019_tetris52",
+          "dof_state": {
+            "process_zone_stagger": {
+              "parameter": "stagger",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": 0
+            },
+            "process_zone_x_shift": {
+              "parameter": "x_shift",
+              "region_names": [
+                "central_process_zone"
+              ],
+              "value": 0
+            }
+          },
+          "failure_mode": "target_extension_reached",
+          "feedback_text": "Crack reached the target extension of 70 nm at load index 53.",
+          "metrics": {
+            "final_to_peak_force_ratio": 1.1008778423123553e-10,
+            "largest_snap_nm": 7.333333333300004
+          },
+          "region_allocation": [
+            {
+              "canonical_pattern": "vertical_stagger",
+              "pattern": "vertical_stagger",
+              "placed_blocks": 13,
+              "region": "central_process_zone",
+              "requested_blocks": 13
+            }
+          ],
+          "score": 0.5317019429038408,
+          "score_protocol": "design_v4",
+          "score_terms": {
+            "branch_reliability": 0.9872881355932204,
+            "contained_branching_score": 0.694385593220339,
+            "crack_surface_creation": 1.0,
+            "daughter_crack_score": 0.0,
+            "delayed_damage_onset": 0.0,
+            "designable_crack_surface_fraction": 1.0,
+            "edge_artifact_score": 0.21186440677966104,
+            "edge_failure_penalty": 0.05084745762711865,
+            "energy_balance_effective_75nm": 0.4743735700525806,
+            "energy_per_designable_deleted_element": 0.7816708339760261,
+            "growth_increment_score": 0.5555555555555556,
+            "instability_penalty": 0.10476190476142863,
+            "interface_penalty": 0.1691842900302115,
+            "manufacturing_complexity": 0.1015105740181269,
+            "manufacturing_simplicity": 0.8984894259818731,
+            "off_path_penalty": 0.0,
+            "peak_force_reference": 3000000.0,
+            "peak_reaction_force": 0.4137404034349462,
+            "phase2_cluster_count": 1,
+            "phase2_cluster_norm": 0.0,
+            "projected_fracture_progress": 1.0,
+            "residual_final_force_curvature": 0.35,
+            "residual_final_force_reference_nN": 3000000.0,
+            "residual_final_force_score": 3.7731762913315255e-10,
+            "residual_load_capacity": 4.1140271130474907e-10,
+            "residual_load_capacity_raw": 1.1008778423123553e-10,
+            "residual_ratio_curvature": 0.25,
+            "residual_ratio_score": 4.4856687787882523e-10,
+            "stable_crack_growth": 0.7253968253970635,
+            "target_progress": 1.0,
+            "total_crack_surface": 1.0,
+            "work_to_target_extension": 0.07810649158618096
+          },
+          "source_variant_index": 19,
+          "status": "ok",
+          "variant_id": "midspan_staggered_process_zone_v019"
+        }
+      ],
+      "source_round": 0,
+      "source_run": "tetris52_paper_v2_learning_contract_gpt54_v2_c000_s000",
+      "summary": {
+        "best_score": 0.5317019429038408,
+        "failed_count": 0,
+        "keep_ovito_dump": false,
+        "ok_count": 5,
+        "selected_count": 5,
+        "worst_score": 0.4620355965118398
+      },
+      "system_goal": {
+        "avoid_metrics": [
+          "edge_artifact_score",
+          "instability_penalty"
+        ],
+        "goal_id": "full_score",
+        "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+        "maximize": true,
+        "primary_metric": "score",
+        "secondary_metrics": [
+          "total_crack_surface",
+          "residual_load_capacity",
+          "edge_artifact_score"
+        ]
+      }
+    }
+  },
+  "reflection": {
+    "avoid_next_round": [
+      "Avoid broad left shifts; the tested left-shifted designs v018 and v006 did not produce a better full objective than the centered champion.",
+      "Avoid global strong stagger (stagger=2) as a default direction; it either lowered score directly (v008) or produced functional bypass fracture (v006).",
+      "Avoid optimizing for residual capacity alone; v018 shows this can coincide with poor fracture-energy-related outcomes.",
+      "Avoid designs that encourage secondary/disconnected cracking as a target behavior; v006 demonstrates the penalty risk despite strong energy-related submetrics.",
+      "Avoid silently removing the champion\u2019s centered, single-cluster, low-stagger character; any such removal must be run as an explicit ablation against v019."
+    ],
+    "champion_comparison": [
+      "No external/campaign champion was supplied in memory; therefore the current batch champion is the comparison baseline.",
+      "Compared with runner-up v006, champion v019 has slightly lower energy_balance (0.4744 vs 0.5295) and lower work_to_target_extension (0.0781 vs 0.1014), but much better connected crack progression: score 0.5317 vs 0.5233, stable_crack_growth 0.7254 vs 0.6095, target_progress 1.0 vs 0.3548, off-path cells 0 vs 22, edge_artifact 0.2119 vs 0.2597, and total_crack_surface 1.0 vs 0.8388.",
+      "Compared with v014, champion v019 improves score (0.5317 vs 0.4776), total_crack_surface (1.0 vs 0.8366), stable_crack_growth (0.7254 vs 0.6818), edge_artifact (0.2119 vs 0.2604), and instability (0.1048 vs 0.2000), while also removing the observed secondary disconnected component (0 off-path cells vs 2).",
+      "Compared with v018, champion v019 strongly improves all fracture-energy-related and score-related metrics except residual capacity: score 0.5317 vs 0.4620, energy_balance 0.4744 vs 0.3409, crack surface 1.0 vs 0.6645, surface length 411.21 vs 274.44 nm, edge_artifact 0.2119 vs 0.3279, instability 0.1048 vs 0.1857. The much larger residual capacity of v018 did not compensate."
+    ],
+    "evidence_table": [
+      "v019 | x_shift=0, stagger=0 | score 0.5317 (best) | energy_balance 0.4744 | work_to_target_extension 0.0781 | total_crack_surface 1.0000 (best) | stable_crack_growth 0.7254 (best) | instability 0.1048 (best) | edge_artifact 0.2119 (best) | residual_load_capacity ~4.11e-10 | active cells 36 | main crack cells 36 | off-path cells 0 | surface length 411.21 nm | target extension reached.",
+      "v006 | x_shift=-1, stagger=2 | score 0.5233 | energy_balance 0.5295 (best in batch) | work_to_target_extension 0.1014 (best in batch) | total_crack_surface 0.8388 | stable_crack_growth 0.6095 | instability 0.1143 | edge_artifact 0.2597 | residual_load_capacity 0.0783 | active cells 31 | main crack cells 9 | off-path cells 22 | surface length 330.25 nm | functional bypass fracture; target_progress 0.3548.",
+      "v014 | x_shift=1, stagger=1 | score 0.4776 | energy_balance 0.4361 | work_to_target_extension 0.0758 | total_crack_surface 0.8366 | stable_crack_growth 0.6818 | instability 0.2000 | edge_artifact 0.2604 | residual_load_capacity 0.0431 | active cells 31 | main crack cells 29 | off-path cells 2 | surface length 334.86 nm | target extension reached with one secondary disconnected component.",
+      "v008 | x_shift=1, stagger=2 | score 0.4671 | energy_balance 0.4102 | work_to_target_extension 0.0701 | total_crack_surface 0.7865 | stable_crack_growth 0.6907 | instability 0.1571 | edge_artifact 0.2770 | residual_load_capacity 0.0559 | active cells 27 | main crack cells 27 | off-path cells 0 | surface length 321.17 nm | target extension reached.",
+      "v018 | x_shift=-1, stagger=0 | score 0.4620 (worst) | energy_balance 0.3409 (worst) | work_to_target_extension 0.0666 (worst) | total_crack_surface 0.6645 (worst) | stable_crack_growth 0.6807 | instability 0.1857 | edge_artifact 0.3279 (worst) | residual_load_capacity 0.4049 (best) | active cells 24 | main crack cells 24 | off-path cells 0 | surface length 274.44 nm | target extension reached."
+    ],
+    "evidence_used": [
+      "Current-batch best metrics identify v019 as top score design.",
+      "Evidence rows for v006, v008, v014, v018, and v019 provide direct metric and crack-summary comparisons.",
+      "Ranking tables confirm v019 is best by score and by system goal, with v006 second despite functional bypass fracture.",
+      "Worst-by-score table identifies v018 as the weakest design and shows its high residual capacity does not translate to best score.",
+      "No previous_learning_memory or external campaign champion was provided, so comparison is limited to the present batch champion."
+    ],
+    "harness_issues": [
+      "No apparent harness failure; all 5 selected designs returned status ok.",
+      "There is a metric-tension issue to watch: high energy_balance/work_to_target_extension can coexist with poor connected crack progress and functional bypass fracture (v006), so single-metric interpretation would be misleading.",
+      "No external/global memory champion was provided, limiting comparison to the current batch champion only."
+    ],
+    "hypothesis_ledger_updates": [
+      {
+        "action": "Preserve the centered single-cluster architecture as the next-round baseline.",
+        "claim": "A broad centered single-cluster process zone is a strong baseline for this family.",
+        "evidence_against": [
+          "Only one exact centered non-staggered sample was tested, so robustness to local geometric edits is not yet established."
+        ],
+        "evidence_for": [
+          "v019 (x_shift=0, stagger=0) is best by score at 0.5317.",
+          "v019 also has best total_crack_surface (1.0), best stable_crack_growth (0.7254), best edge_artifact_score (0.2119), and best instability_penalty (0.1048)."
+        ],
+        "status": "supported"
+      },
+      {
+        "action": "Do not globally increase stagger; only test small local/partial staggering as controlled perturbations around the champion.",
+        "claim": "Increasing stagger improves fracture performance by promoting segmented engagement.",
+        "evidence_against": [
+          "v019 with stagger=0 outperformed v014 (stagger=1) and v008/v006 (stagger=2) on score.",
+          "Higher-stagger examples either increased instability/off-path behavior (v006, v014) or reduced crack-surface creation (v008)."
+        ],
+        "evidence_for": [
+          "None in this batch on the primary score."
+        ],
+        "status": "not_supported"
+      },
+      {
+        "action": "Keep global x centering; if shift is tested, restrict to very local asymmetry rather than whole-zone translation.",
+        "claim": "Lateral shifting of the process zone improves crack interception quality.",
+        "evidence_against": [
+          "x_shift=-1, stagger=0 in v018 was worst by score and poor on fracture-energy metrics.",
+          "x_shift=1 variants v014 and v008 were also clearly below v019 on score and edge/instability metrics.",
+          "x_shift=-1, stagger=2 in v006 gave high energy_balance but poor connected progress due to off-path cracking."
+        ],
+        "evidence_for": [
+          "No shifted design exceeded the centered champion on score."
+        ],
+        "status": "not_supported"
+      },
+      {
+        "action": "Treat off-path generation as a risky side effect, not a design target; only allow tiny local perturbations that can be rejected quickly if secondary/off-path cells rise.",
+        "claim": "More off-path or disconnected cracking can be beneficial because it raises energy-related metrics.",
+        "evidence_against": [
+          "v006 also had 22 off-path cells, target_progress only 0.3548, stable_crack_growth 0.6095, and lower score than v019.",
+          "v019 achieved better overall score with zero off-path cells and full target progress."
+        ],
+        "evidence_for": [
+          "v006 had highest energy_balance_effective_75nm (0.5295) and work_to_target_extension (0.1014)."
+        ],
+        "status": "partially_supported"
+      },
+      {
+        "action": "Only accept residual-capacity-oriented changes if score and fracture-energy-related metrics are not degraded.",
+        "claim": "Higher residual capacity should be pursued as a co-objective in this family.",
+        "evidence_against": [
+          "v018 was worst by score and also worst on energy_balance, total_crack_surface, work_to_target_extension, and edge_artifact_score.",
+          "The best-score design v019 had near-zero residual capacity, indicating residual is secondary and can conflict with the primary objective."
+        ],
+        "evidence_for": [
+          "v018 had the highest residual_load_capacity at 0.4049."
+        ],
+        "status": "not_supported"
+      }
+    ],
+    "hypothesis_status": "partially_supported",
+    "next_design_experiment": {
+      "ablation_tests": [
+        "Ablation test: remove the champion's strict centering by testing one minimally left-biased and one minimally right-biased local asymmetry while keeping most of the v019 footprint unchanged. Accept removal of strict centering only if score exceeds 0.5317 without increasing off-path cells and without worsening edge_artifact_score or instability_penalty; reject if performance resembles v014/v018 shift behavior.",
+        "Ablation test: remove the champion's fully non-staggered internal arrangement by adding a very small partial stagger to only one subregion of the footprint. Accept if energy_balance_effective_75nm or work_to_target_extension increases while score stays at or above the champion and off-path cells remain 0; reject if instability or secondary/off-path activity rises.",
+        "Ablation test: trim a small amount of champion footprint material from one interior subsection to see whether the full crack-surface result depends on complete occupancy. Accept only if total_crack_surface remains near 1.0 and score improves; reject if crack surface drops toward the poorer v018 level."
+      ],
+      "continue_or_revise_reason": "Continue the family but revise locally around v019 rather than exploring broader x_shift/stagger sweeps. The batch champion already satisfies the full-objective direction best, and the main failure mode in alternatives is either excessive off-path cracking (v006) or reduced crack-surface creation with worse edge/instability behavior (v018, v008, v014).",
+      "perturb_features": [
+        "Locally perturb the internal porosity/gaps of the centered low-stagger zone while preserving overall centering and one-cluster connectivity.",
+        "Test small local top-vs-bottom or left-vs-right adjustments around the champion footprint rather than whole-zone translation; the goal is to seek higher energy_balance/work_to_target_extension without creating disconnected cracking.",
+        "Introduce only mild, localized lane offsets or notch-like interruptions inside the v019-style zone, instead of global stagger=1 or 2, to probe whether a small increase in tortuosity can be gained without raising instability.",
+        "Probe slight local densification or sparse trimming near the interior of the champion footprint to see whether total_crack_surface can be maintained at ~1.0 while nudging work_to_target_extension upward."
+      ],
+      "preserve_features": [
+        "Keep a single broad interior central_process_zone with 13 placed blocks and phase2_cluster_count target of 1.",
+        "Keep the zone globally centered in x as in the champion (x_shift baseline 0).",
+        "Keep the champion-level crack behavior target: connected main path with zero secondary/off-path cells if possible.",
+        "Keep the non-edge-reliant architecture; do not extend phase-2 placement toward boundaries as a performance strategy.",
+        "Keep the low-stagger baseline geometry family as the reference arm, since stagger=0 produced the champion."
+      ]
+    },
+    "next_round_updates": [
+      "Use v019 as the explicit seed/champion baseline in the next round.",
+      "Center the search on local edits to the champion footprint rather than changing global x_shift or global stagger levels.",
+      "Include at least one exact champion replicate/control if protocol permits, to ensure local perturbation effects are measured against the current best.",
+      "Track off-path cells and target_progress as hard screening indicators because v006 showed that energy gains can be misleading when connected crack progress collapses.",
+      "Screen any residual-capacity improvement against score, total_crack_surface, and edge_artifact_score before considering it promising."
+    ],
+    "reflection_summary": "Evidence-first summary: within this batch, the best design is midspan_staggered_process_zone_v019 (x_shift=0, stagger=0). It achieved the top score (0.5317), full normalized crack surface (1.0), low edge_artifact_score (0.2119, best in batch), low instability_penalty (0.1048, best in batch), and the best stable_crack_growth (0.7254). More aggressive staggering or lateral shifts did not improve the full score. The strongest counterexample is v006, which had the highest energy_balance_effective_75nm (0.5295) and work_to_target_extension (0.1014) but also 22 secondary/off-path cells, severe off-path penalty, only 0.355 target_progress, and lower stable_crack_growth (0.6095), so it underperformed the champion on the primary score despite strong fracture-energy-related submetrics. Left shift with no stagger (v018) was especially poor for fracture-energy-related outcomes: lower total_crack_surface (0.6645), lower energy_balance (0.3409), higher edge artifact (0.3279), and higher instability (0.1857), even though residual capacity was much higher. Since no prior/global champion outside this batch was provided, the batch champion v019 is the operative champion. Mechanistically, the evidence supports preserving the broad centered single-cluster process zone and testing only local perturbations around the centered low-stagger geometry. Residual capacity improvements should not be prioritized if they reduce crack surface or score, because the only high-residual example here is also the weakest overall.",
+    "what_fem_failed": [
+      "The specific hypothesis that stronger segmented engagement from vertical staggering would improve tortuosity and overall performance was not supported in this batch; stronger stagger did not beat the non-staggered centered case.",
+      "The idea that modest left-right repositioning might improve crack interception quality was not supported by the tested shifts; both x_shift=-1 and x_shift=1 underperformed x_shift=0 in the best observed combinations.",
+      "Increasing branching/off-path activity as a route to higher fracture energy failed at the full-objective level: v006 gained energy-related submetrics but suffered functional bypass fracture and reduced connected crack progress.",
+      "Using residual load capacity as a secondary target failed when it conflicted with fracture-energy-related performance, as shown by v018."
+    ],
+    "what_fem_supported": [
+      "A single central process zone away from edges can produce the batch-best full score without relying on edge artifacts; v019 had the lowest edge_artifact_score and top score.",
+      "Maintaining one connected phase-2 cluster is compatible with strong fracture performance; all designs had phase2_cluster_count=1, and the best performer kept that property.",
+      "Centering the zone is favorable in this tested family: x_shift=0 outperformed both left-shifted and right-shifted variants on the primary score.",
+      "Lower staggering is favored over the tested staggered variants for the full objective in this family; stagger=0 at x_shift=0 beat stagger=1 or 2 with shifted placements.",
+      "Large off-path/disconnected cracking is harmful to the primary objective even when energy_balance and work_to_target_extension are high; v006 demonstrates this clearly.",
+      "Residual capacity is not a reliable optimization direction here; the highest-residual design v018 was the worst by score and poor on fracture-surface and energy metrics."
+    ]
+  },
+  "validation_errors": []
+}

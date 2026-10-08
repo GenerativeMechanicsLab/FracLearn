@@ -1,0 +1,7 @@
+{
+  "fem_source_commit": "bf52a376271551c1ee2c73232dad7a3c7c2d941c",
+  "paper_archive_commit": "31df02c271ccd87a1f29abf01982cdff91cef759",
+  "schema_version": 1,
+  "scope_status": "approved",
+  "source_locations": "Logical identifiers only; local filesystem paths are excluded."
+}

@@ -1,0 +1,17 @@
+{
+  "champion_comparison": [
+    "No external/campaign champion was supplied in memory; therefore the current batch champion is the comparison baseline.",
+    "Compared with runner-up v006, champion v019 has slightly lower energy_balance (0.4744 vs 0.5295) and lower work_to_target_extension (0.0781 vs 0.1014), but much better connected crack progression: score 0.5317 vs 0.5233, stable_crack_growth 0.7254 vs 0.6095, target_progress 1.0 vs 0.3548, off-path cells 0 vs 22, edge_artifact 0.2119 vs 0.2597, and total_crack_surface 1.0 vs 0.8388.",
+    "Compared with v014, champion v019 improves score (0.5317 vs 0.4776), total_crack_surface (1.0 vs 0.8366), stable_crack_growth (0.7254 vs 0.6818), edge_artifact (0.2119 vs 0.2604), and instability (0.1048 vs 0.2000), while also removing the observed secondary disconnected component (0 off-path cells vs 2).",
+    "Compared with v018, champion v019 strongly improves all fracture-energy-related and score-related metrics except residual capacity: score 0.5317 vs 0.4620, energy_balance 0.4744 vs 0.3409, crack surface 1.0 vs 0.6645, surface length 411.21 vs 274.44 nm, edge_artifact 0.2119 vs 0.3279, instability 0.1048 vs 0.1857. The much larger residual capacity of v018 did not compensate."
+  ],
+  "evidence_table": [
+    "v019 | x_shift=0, stagger=0 | score 0.5317 (best) | energy_balance 0.4744 | work_to_target_extension 0.0781 | total_crack_surface 1.0000 (best) | stable_crack_growth 0.7254 (best) | instability 0.1048 (best) | edge_artifact 0.2119 (best) | residual_load_capacity ~4.11e-10 | active cells 36 | main crack cells 36 | off-path cells 0 | surface length 411.21 nm | target extension reached.",
+    "v006 | x_shift=-1, stagger=2 | score 0.5233 | energy_balance 0.5295 (best in batch) | work_to_target_extension 0.1014 (best in batch) | total_crack_surface 0.8388 | stable_crack_growth 0.6095 | instability 0.1143 | edge_artifact 0.2597 | residual_load_capacity 0.0783 | active cells 31 | main crack cells 9 | off-path cells 22 | surface length 330.25 nm | functional bypass fracture; target_progress 0.3548.",
+    "v014 | x_shift=1, stagger=1 | score 0.4776 | energy_balance 0.4361 | work_to_target_extension 0.0758 | total_crack_surface 0.8366 | stable_crack_growth 0.6818 | instability 0.2000 | edge_artifact 0.2604 | residual_load_capacity 0.0431 | active cells 31 | main crack cells 29 | off-path cells 2 | surface length 334.86 nm | target extension reached with one secondary disconnected component.",
+    "v008 | x_shift=1, stagger=2 | score 0.4671 | energy_balance 0.4102 | work_to_target_extension 0.0701 | total_crack_surface 0.7865 | stable_crack_growth 0.6907 | instability 0.1571 | edge_artifact 0.2770 | residual_load_capacity 0.0559 | active cells 27 | main crack cells 27 | off-path cells 0 | surface length 321.17 nm | target extension reached.",
+    "v018 | x_shift=-1, stagger=0 | score 0.4620 (worst) | energy_balance 0.3409 (worst) | work_to_target_extension 0.0666 (worst) | total_crack_surface 0.6645 (worst) | stable_crack_growth 0.6807 | instability 0.1857 | edge_artifact 0.3279 (worst) | residual_load_capacity 0.4049 (best) | active cells 24 | main crack cells 24 | off-path cells 0 | surface length 274.44 nm | target extension reached."
+  ],
+  "note": "Exact fields extracted from original_llm_reflection.json without reinterpretation.",
+  "source": "backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c000_s000_fem_b1/round_000/agent_fem_reflection/reflection_output.json"
+}

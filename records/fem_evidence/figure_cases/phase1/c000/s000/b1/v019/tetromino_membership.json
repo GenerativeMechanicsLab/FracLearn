@@ -1,0 +1,720 @@
+{
+  "block_label_ascii_preview": [
+    "....................",
+    "........J...H.K.....",
+    "......DJJE.FHKK.....",
+    ".....DDJEE.FHHK.....",
+    ".....D.BEAAFCGG.....",
+    "......IBB.AFCCG.....",
+    "......IIB.A.MCG.....",
+    ".......ILLLLMMM.....",
+    "...................."
+  ],
+  "blocks": [
+    {
+      "anchor": [
+        9,
+        4
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B00",
+      "canonical_region_pattern": "vertical_stagger",
+      "cells": [
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          6
+        ]
+      ],
+      "region_name": "central_process_zone",
+      "region_pattern": "vertical_stagger",
+      "role": "Primary crack-interaction region intended to create repeated interior crack deflection and segmented advance without relying on edge-connected phase-2 placement.",
+      "rotation": 180,
+      "shape": "L"
+    },
+    {
+      "anchor": [
+        7,
+        4
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B01",
+      "canonical_region_pattern": "vertical_stagger",
+      "cells": [
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "region_name": "central_process_zone",
+      "region_pattern": "vertical_stagger",
+      "role": "Primary crack-interaction region intended to create repeated interior crack deflection and segmented advance without relying on edge-connected phase-2 placement.",
+      "rotation": 90,
+      "shape": "S"
+    },
+    {
+      "anchor": [
+        12,
+        4
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B02",
+      "canonical_region_pattern": "vertical_stagger",
+      "cells": [
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          13,
+          6
+        ]
+      ],
+      "region_name": "central_process_zone",
+      "region_pattern": "vertical_stagger",
+      "role": "Primary crack-interaction region intended to create repeated interior crack deflection and segmented advance without relying on edge-connected phase-2 placement.",
+      "rotation": 90,
+      "shape": "S"
+    },
+    {
+      "anchor": [
+        5,
+        2
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B03",
+      "canonical_region_pattern": "vertical_stagger",
+      "cells": [
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "region_name": "central_process_zone",
+      "region_pattern": "vertical_stagger",
+      "role": "Primary crack-interaction region intended to create repeated interior crack deflection and segmented advance without relying on edge-connected phase-2 placement.",
+      "rotation": 270,
+      "shape": "Z"
+    },
+    {
+      "anchor": [
+        8,
+        2
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B04",
+      "canonical_region_pattern": "vertical_stagger",
+      "cells": [
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ]
+      ],
+      "region_name": "central_process_zone",
+      "region_pattern": "vertical_stagger",
+      "role": "Primary crack-interaction region intended to create repeated interior crack deflection and segmented advance without relying on edge-connected phase-2 placement.",
+      "rotation": 90,
+      "shape": "Z"
+    },
+    {
+      "anchor": [
+        11,
+        2
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B05",
+      "canonical_region_pattern": "vertical_stagger",
+      "cells": [
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          5
+        ]
+      ],
+      "region_name": "central_process_zone",
+      "region_pattern": "vertical_stagger",
+      "role": "Primary crack-interaction region intended to create repeated interior crack deflection and segmented advance without relying on edge-connected phase-2 placement.",
+      "rotation": 270,
+      "shape": "I"
+    },
+    {
+      "anchor": [
+        13,
+        4
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B06",
+      "canonical_region_pattern": "vertical_stagger",
+      "cells": [
+        [
+          13,
+          4
+        ],
+        [
+          14,
+          4
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          14,
+          6
+        ]
+      ],
+      "region_name": "central_process_zone",
+      "region_pattern": "vertical_stagger",
+      "role": "Primary crack-interaction region intended to create repeated interior crack deflection and segmented advance without relying on edge-connected phase-2 placement.",
+      "rotation": 180,
+      "shape": "L"
+    },
+    {
+      "anchor": [
+        12,
+        1
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B07",
+      "canonical_region_pattern": "vertical_stagger",
+      "cells": [
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          13,
+          3
+        ]
+      ],
+      "region_name": "central_process_zone",
+      "region_pattern": "vertical_stagger",
+      "role": "Primary crack-interaction region intended to create repeated interior crack deflection and segmented advance without relying on edge-connected phase-2 placement.",
+      "rotation": 0,
+      "shape": "L"
+    },
+    {
+      "anchor": [
+        6,
+        5
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B08",
+      "canonical_region_pattern": "vertical_stagger",
+      "cells": [
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "region_name": "central_process_zone",
+      "region_pattern": "vertical_stagger",
+      "role": "Primary crack-interaction region intended to create repeated interior crack deflection and segmented advance without relying on edge-connected phase-2 placement.",
+      "rotation": 90,
+      "shape": "S"
+    },
+    {
+      "anchor": [
+        7,
+        1
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B09",
+      "canonical_region_pattern": "vertical_stagger",
+      "cells": [
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "region_name": "central_process_zone",
+      "region_pattern": "vertical_stagger",
+      "role": "Primary crack-interaction region intended to create repeated interior crack deflection and segmented advance without relying on edge-connected phase-2 placement.",
+      "rotation": 270,
+      "shape": "Z"
+    },
+    {
+      "anchor": [
+        13,
+        1
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B10",
+      "canonical_region_pattern": "vertical_stagger",
+      "cells": [
+        [
+          13,
+          2
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          14,
+          3
+        ]
+      ],
+      "region_name": "central_process_zone",
+      "region_pattern": "vertical_stagger",
+      "role": "Primary crack-interaction region intended to create repeated interior crack deflection and segmented advance without relying on edge-connected phase-2 placement.",
+      "rotation": 270,
+      "shape": "T"
+    },
+    {
+      "anchor": [
+        8,
+        7
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B11",
+      "canonical_region_pattern": "vertical_stagger",
+      "cells": [
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          7
+        ]
+      ],
+      "region_name": "central_process_zone",
+      "region_pattern": "vertical_stagger",
+      "role": "Primary crack-interaction region intended to create repeated interior crack deflection and segmented advance without relying on edge-connected phase-2 placement.",
+      "rotation": 180,
+      "shape": "I"
+    },
+    {
+      "anchor": [
+        12,
+        6
+      ],
+      "applied_translation": {
+        "dx": 0,
+        "dy": 0
+      },
+      "block_id": "R00B12",
+      "canonical_region_pattern": "vertical_stagger",
+      "cells": [
+        [
+          12,
+          6
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          7
+        ]
+      ],
+      "region_name": "central_process_zone",
+      "region_pattern": "vertical_stagger",
+      "role": "Primary crack-interaction region intended to create repeated interior crack deflection and segmented advance without relying on edge-connected phase-2 placement.",
+      "rotation": 270,
+      "shape": "J"
+    }
+  ],
+  "dof_state": {
+    "process_zone_stagger": {
+      "parameter": "stagger",
+      "region_names": [
+        "central_process_zone"
+      ],
+      "value": 0
+    },
+    "process_zone_x_shift": {
+      "parameter": "x_shift",
+      "region_names": [
+        "central_process_zone"
+      ],
+      "value": 0
+    }
+  },
+  "phase2_cells": [
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      9,
+      3
+    ],
+    [
+      9,
+      4
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      10,
+      4
+    ],
+    [
+      10,
+      5
+    ],
+    [
+      10,
+      6
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      11,
+      2
+    ],
+    [
+      11,
+      3
+    ],
+    [
+      11,
+      4
+    ],
+    [
+      11,
+      5
+    ],
+    [
+      11,
+      7
+    ],
+    [
+      12,
+      1
+    ],
+    [
+      12,
+      2
+    ],
+    [
+      12,
+      3
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      12,
+      5
+    ],
+    [
+      12,
+      6
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      13,
+      2
+    ],
+    [
+      13,
+      3
+    ],
+    [
+      13,
+      4
+    ],
+    [
+      13,
+      5
+    ],
+    [
+      13,
+      6
+    ],
+    [
+      13,
+      7
+    ],
+    [
+      14,
+      1
+    ],
+    [
+      14,
+      2
+    ],
+    [
+      14,
+      3
+    ],
+    [
+      14,
+      4
+    ],
+    [
+      14,
+      5
+    ],
+    [
+      14,
+      6
+    ],
+    [
+      14,
+      7
+    ]
+  ],
+  "protocol": "archived_tetromino_membership_v1",
+  "region_allocation": [
+    {
+      "canonical_pattern": "vertical_stagger",
+      "pattern": "vertical_stagger",
+      "placed_blocks": 13,
+      "region": "central_process_zone",
+      "requested_blocks": 13
+    }
+  ],
+  "source_compiled_variants_path": "backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_c000_s000/round_000/compiled_variants.json",
+  "validation": {
+    "compiled_phase2_cell_count": 52,
+    "design_phase2_cell_count": 52,
+    "each_block_has_four_cells": true,
+    "membership_matches_compiled_phase2_cells": true,
+    "membership_matches_exported_design": true,
+    "membership_row_count": 52,
+    "no_overlapping_block_cells": true,
+    "tetromino_count": 13,
+    "unique_membership_cell_count": 52
+  },
+  "variant_id": "midspan_staggered_process_zone_v019",
+  "variant_index": 19
+}

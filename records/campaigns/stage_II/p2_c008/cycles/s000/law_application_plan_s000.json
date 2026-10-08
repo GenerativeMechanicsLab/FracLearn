@@ -1,0 +1,347 @@
+{
+  "artifact_risk_controls": {
+    "checks": [
+      "Uses Phase-2 fracture-pattern interpretation; does not mark off-path/daughter fracture invalid without hard boundary/support/rule evidence.",
+      "Converts recalled evidence into new testable law roles and region recipes rather than replaying a historical design.",
+      "Includes distinguishable causal jobs for selected laws with matched tests and ablations.",
+      "Controls for placement/realized interaction field explicitly.",
+      "Does not optimize edge_artifact_score, instability_penalty, residual_load_capacity, or total_crack_surface in isolation."
+    ]
+  },
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "campaign_id": "p2_c008",
+  "can_feed_agent": true,
+  "champion_reference_use": {
+    "active_reference_mode": "none",
+    "exact_replay_requested": false,
+    "exact_replay_source_path": "",
+    "expected_fem_signature": "Not applicable because no active Phase-2 cycle reference or campaign champion is supplied. Relation to recalled Phase-1 benchmark will instead be judged by whether a new recombined design reaches projected_fracture_progress near 1 with either full target_progress or a productive partial/off-path tradeoff that raises full score beyond 0.5916.",
+    "failure_to_avoid": "Blindly copying a recalled geometry family or assuming that low edge artifact alone is sufficient.",
+    "ingredients_to_preserve_or_translate": "Translate, not replay: preserve interiorized placement, corridor engagement, and guided target-reaching behavior from strong on-path examples; also preserve the possibility that productive partial/off-path interaction can win if it raises full score without hard invalidity.",
+    "rationale": "There is no active in-campaign reference yet, so the scientifically useful comparison is to recalled evidence operators spanning clean target-reaching and productive off-path partial cases.",
+    "reference_policy": "recall_only",
+    "relation": "not_available",
+    "relation_to_campaign_champion": "not_available",
+    "relation_to_cycle_reference": "not_available",
+    "score_terms_to_protect": [
+      "projected_fracture_progress",
+      "target_progress",
+      "stable_crack_growth",
+      "total_crack_surface"
+    ],
+    "source_cycle_id": "",
+    "source_design_id": "",
+    "why_this_reference": "No Phase-2 reference is available; recalled Phase-1 evidence is used as a laboratory notebook only."
+  },
+  "change_level": "mechanism_recombination",
+  "change_rationale": "There is no accepted Phase-2 local reference to refine, and the target is to beat a strong Phase-1 benchmark. The evidence supports recombining two productive motifs: clean interior guided target-reaching families and the stronger-but-partial right-exit off-path family. This is bolder than local refinement but more evidence-grounded than full hypothesis replacement.",
+  "cycle_id": "s000",
+  "historical_champion_reference": {
+    "available": false,
+    "can_feed_agent": true,
+    "design_id": "",
+    "design_json_path": "",
+    "exact_replay_requested": false,
+    "feedback_path": "",
+    "figure_paths": {},
+    "note": "Historical champion is recalled evidence, not a generated FEM slot.",
+    "objective_value": null,
+    "reference_policy": "recall_only",
+    "score_terms": {},
+    "source_campaign_id": "",
+    "source_cycle_id": "",
+    "source_paths": {},
+    "variant_id": ""
+  },
+  "phase1_evidence_use": {
+    "how_it_changes_design_search": "Search moves to a recombined interior-right-exit guided corridor family: keep the interiorized, target-reaching load-path continuity seen in midspan/dual-flank/upper-lower examples, but add a controlled downstream asymmetric exit/hook DOF inspired by the strongest Phase-1 benchmark so FEM can test whether partial off-path load-bearing can be made more productive or converted into near-full target-reaching behavior.",
+    "operator_strategy": "recombine_phase1_operators",
+    "rejected_examples": [
+      "c003:s000:left_entry_ladder_deflector_v008_tetris52 rejected as a direct escape source because its extremely low target_progress with very high off_path_penalty indicates bypass dominance rather than a useful primary recipe.",
+      "c004:s000:upper_lower_braid_gate_process_zone_v008_tetris52 rejected as a main template because low score despite target reaching suggests insufficient interaction quality even with acceptable validity.",
+      "c001:s001:dual_flank_protected_channel_v003_constructibility_repair_v009_tetris52 not used as the main off-path exemplar because its bypass signature is weaker and less score-productive than the c002 right-exit partial cases."
+    ],
+    "rethink_escape_source": "c002:s001:terminal_right_hook_process_zone_right_exit_recenter_band_v005_tetris52",
+    "used_examples": [
+      "c002:s001:terminal_right_hook_process_zone_right_exit_recenter_band_v005_tetris52",
+      "c002:s002:terminal_right_hook_process_zone_right_exit_recenter_band_cleanup_v019_tetris52",
+      "c000:s002:midspan_staggered_process_zone_v004_interior_bounds_repair_v016_tetris52",
+      "c004:s001:upper_lower_braid_gate_process_zone_refinement_v004_tetris52",
+      "c001:s002:dual_flank_protected_channel_v004_clean_bias_refinement_v003_tetris52"
+    ]
+  },
+  "phase2_reference_context": {
+    "active_reference": {
+      "available": false,
+      "can_feed_agent": true,
+      "design_id": "",
+      "design_json_path": "",
+      "exact_replay_requested": false,
+      "feedback_path": "",
+      "figure_paths": {},
+      "note": "Historical champion is recalled evidence, not a generated FEM slot.",
+      "objective_value": null,
+      "reference_policy": "recall_only",
+      "score_terms": {},
+      "source_campaign_id": "",
+      "source_cycle_id": "",
+      "source_paths": {},
+      "variant_id": ""
+    },
+    "active_reference_mode": "none",
+    "available": false,
+    "campaign_champion_beats_cycle_reference": false,
+    "campaign_champion_reference": {
+      "available": false,
+      "can_feed_agent": true,
+      "design_id": "",
+      "design_json_path": "",
+      "exact_replay_requested": false,
+      "feedback_path": "",
+      "figure_paths": {},
+      "note": "Historical champion is recalled evidence, not a generated FEM slot.",
+      "objective_value": null,
+      "reference_kind": "campaign_champion_reference",
+      "reference_policy": "recall_only",
+      "score_terms": {},
+      "source_campaign_id": "",
+      "source_cycle_id": "",
+      "source_paths": {},
+      "variant_id": ""
+    },
+    "can_feed_agent": true,
+    "cycle_reference": {
+      "available": false,
+      "can_feed_agent": true,
+      "design_id": "",
+      "design_json_path": "",
+      "exact_replay_requested": false,
+      "feedback_path": "",
+      "figure_paths": {},
+      "note": "Historical champion is recalled evidence, not a generated FEM slot.",
+      "objective_value": null,
+      "reference_kind": "cycle_reference",
+      "reference_policy": "recall_only",
+      "score_terms": {},
+      "source_campaign_id": "",
+      "source_cycle_id": "",
+      "source_paths": {},
+      "variant_id": ""
+    },
+    "note": "Cycle reference is latest accepted evidence; campaign champion is best accepted valid evidence from this Phase-2 campaign. Neither is a generated FEM slot.",
+    "reference_policy": "recall_only"
+  },
+  "phase2_test_role_rules": {
+    "ablation": {
+      "dof_constraints": {
+        "placement": "match primary placement as closely as legal realization allows",
+        "topology": "remove or weaken exactly one claimed ingredient at a time",
+        "variation": "Ablation A suppresses downstream hook/taper; Ablation B weakens interior guidance span/continuity"
+      },
+      "tag": "ablation"
+    },
+    "diagnostic_control": {
+      "dof_constraints": {
+        "placement": "constructed interior comparators only",
+        "topology": "hold recombined topology fixed",
+        "variation": "change only x recentering and/or slight vertical bandwidth/overlap DOF"
+      },
+      "tag": "diagnostic_control"
+    },
+    "primary_law_probe": {
+      "dof_constraints": {
+        "placement": "interior only; maintain corridor overlap through mid-to-downstream region",
+        "topology": "must include both interior guidance span and medium downstream right-exit asymmetry",
+        "variation": "local geometric tuning allowed only within the recombined family"
+      },
+      "tag": "primary_law_probe"
+    },
+    "recombination_probe": {
+      "dof_constraints": {
+        "placement": "interior only",
+        "topology": "must explicitly combine an interior guidance motif with a downstream right-exit motif",
+        "variation": "may tune connection continuity between the two motifs"
+      },
+      "tag": "recombination_probe"
+    },
+    "secondary_law_probe": {
+      "dof_constraints": {
+        "placement": "match primary placement",
+        "topology": "same recombined family",
+        "variation": "sweep only downstream exit-bias amplitude low/medium/high"
+      },
+      "tag": "secondary_law_probe"
+    }
+  },
+  "phase2_vocabulary_policy_summary": {
+    "agent_instruction": "Use Phase-2 preferred terms in active design reasoning. Do not instruct the backend to replay a champion unless exact_replay is explicitly requested with exact source paths. Treat off-path/daughter/branched fracture as valid fracture-pattern evidence unless a hard boundary/support/rule event is shown.",
+    "phase1_framing": "Phase 1 is single-mechanism exploration evidence, not obsolete or invalid evidence.",
+    "preferred_reference_terms": [
+      "cycle_reference",
+      "campaign_champion_reference",
+      "recalled_historical_reference",
+      "in_subspace_diagnostic_control"
+    ]
+  },
+  "plateau_response": {
+    "old_assumption_under_pressure": "The old assumption that the best next move should simply clean away off-path behavior and stay within a single on-path family is under pressure because the best full-score benchmark is a valid load-bearing off-path partial case.",
+    "what_is_changed_this_cycle": "The next cycle changes from single-family clean-target optimization to a recombined family that explicitly tests whether a controlled right-exit asymmetric release can raise score while preserving interior corridor guidance.",
+    "what_is_not_being_repeated": "Not repeating a same-family local perturbation around only midspan, only dual-flank, or only braid-gate motifs; also not repeating an ablation-only campaign that assumes off-path removal is automatically beneficial."
+  },
+  "previous_fem_lesson_use": {
+    "failure_to_avoid": "No previous_cycle_update.fem_lesson supplied; avoid generic failures seen in recalled evidence: dead-barrier suppression, early bypass with collapsing target_progress, and placement-driven loss of corridor overlap.",
+    "lesson_action": "not_available",
+    "rationale": "No compact previous FEM lesson is present in the harness state.",
+    "source_cycle_id": "",
+    "what_is_changed": "Mechanism recombination and explicit placement/exit DOFs are introduced.",
+    "what_is_preserved": "Need for interior placement, useful load-path continuity, and full-score-first evaluation."
+  },
+  "primary_design_goal": "Beat the recalled Phase-1 full-score benchmark with a reliable new Phase-2 design by recombining guided corridor interaction with a controlled asymmetric downstream exit field.",
+  "protocol": "tetris52_paper_v2_phase2_law_application_plan_v1",
+  "secondary_fracture_policy": {
+    "artifact_if": "Only if FEM shows a hard protected/support/boundary-region fracture or explicit rule violation.",
+    "evidence_needed": [
+      "crack path",
+      "load history",
+      "score terms"
+    ],
+    "predicted_status": "neutral_secondary_fracture",
+    "productive_if": "Secondary fracture is considered productive if FEM shows that a daughter/off-path branch preserves projected_fracture_progress near 1, keeps target_progress from collapsing too early relative to strong partial cases, and improves objective value through useful stress redistribution/load-bearing continuation rather than simple bypass."
+  },
+  "selected_laws": [
+    {
+      "controlled_region_or_dof": "Interior mid-to-downstream corridor overlap and downstream asymmetric exit bias.",
+      "expected_fem_signature": "Main crack stays engaged with the designed corridor, projected_fracture_progress remains near 1, and either target_progress stays high or partial target progress improves over the c002 right-exit benchmark while maintaining strong total score.",
+      "failure_condition": "Crack stalls at the process zone, snaps terminally without useful corridor engagement, or bypasses too early with target_progress collapsing below the productive partial range.",
+      "geometry_realization": "A recombined interior guided corridor with a mild right-exit hook or tapered release near the downstream half, designed to deflect and extend interaction rather than block.",
+      "law_id": "core_law_guided_main_path_interaction",
+      "planned_test": "Primary recombined probe versus a no-exit ablation and a stronger-exit perturbation.",
+      "required_test_role": "primary_law_probe",
+      "role": "productive",
+      "success_condition": "Higher objective value with maintained or improved projected_fracture_progress, acceptable stable_crack_growth, and no early collapse of target_progress compared with bypass-prone controls.",
+      "why_selected": "This is the central law for turning geometry into useful crack guidance rather than dead obstruction."
+    },
+    {
+      "controlled_region_or_dof": "Global x/y interiorization, corridor width, and overlap of the process zone with the likely crack corridor.",
+      "expected_fem_signature": "Small placement changes materially alter target_progress, off_path_penalty, and edge_artifact_score; the best realizations should be interiorized and maintain engagement through the intended downstream interaction field.",
+      "failure_condition": "A score gain appears only near boundary-sensitive placements or disappears under slight interior recentering.",
+      "geometry_realization": "Use the same recombined topology across matched placements: centered interior baseline, slight right recenter, and slight vertical bandwidth adjustment.",
+      "law_id": "core_law_realized_interaction_field",
+      "planned_test": "Matched diagnostic controls holding topology fixed while shifting placement/overlap DOFs.",
+      "required_test_role": "diagnostic_control",
+      "role": "realization",
+      "success_condition": "The preferred design remains strong under controlled interior placements and shows a coherent overlap-dependent trend rather than a boundary artifact.",
+      "why_selected": "Past evidence shows placement is first-order and can masquerade as topology improvement."
+    },
+    {
+      "controlled_region_or_dof": "Downstream release notch / exit hook amplitude controlling whether secondary branching is suppressed, neutral, or productive.",
+      "expected_fem_signature": "If secondary fracture appears, it should coincide with a useful score pattern: projected_fracture_progress near 1, target_progress not collapsing catastrophically, and score improvement over the no-exit ablation.",
+      "failure_condition": "Secondary cracking appears mainly as functional_bypass_fracture with high off_path_penalty and no score benefit, or it vanishes with no score cost in the ablation.",
+      "geometry_realization": "Parametric downstream asymmetry DOF with low, medium, and high exit-bias amplitudes.",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "planned_test": "Secondary-law probe comparing low/medium/high exit-bias amplitudes under matched placement.",
+      "required_test_role": "secondary_law_probe",
+      "role": "diagnostic",
+      "success_condition": "FEM identifies whether branch formation is productive, neutral, or weak, enabling the family to preserve a useful branch if it raises score.",
+      "why_selected": "The benchmark itself is a valid off-path partial case, so branch behavior must be interpreted rather than pre-cleaned."
+    },
+    {
+      "controlled_region_or_dof": "Same-topology ablations that separately weaken crack-guidance span and weaken downstream exit asymmetry.",
+      "expected_fem_signature": "If the recombination is real, removing guidance should reduce corridor-following quality, while removing exit asymmetry should reduce any productive partial/off-path advantage or alter target-reaching mode.",
+      "failure_condition": "Ablations perform equivalently, implying the supposed mechanism roles were not causal.",
+      "geometry_realization": "One ablation removes the downstream hook while keeping interior corridor scaffolding; another thins or shortens the interior guidance span while keeping exit asymmetry.",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "planned_test": "Mechanism-isolating ablations judged by validity, fracture path, objective value, then submetrics.",
+      "required_test_role": "ablation",
+      "role": "auxiliary",
+      "success_condition": "Multi-metric comparison supports a real causal split between guidance and exit-release roles rather than a single misleading scalar gain.",
+      "why_selected": "The cycle needs hierarchy-based auditing so local gains are not over-read from one submetric."
+    }
+  ],
+  "synthesis_mode": "openai",
+  "test_matrix": [
+    {
+      "expected_score_terms": [
+        "objective_value",
+        "projected_fracture_progress",
+        "target_progress",
+        "stable_crack_growth",
+        "off_path_penalty",
+        "daughter_crack_score"
+      ],
+      "failure_condition": "Dead-barrier stall, unstable terminal snap, or early bypass with poor target_progress and no compensating score gain.",
+      "geometry_or_dof": "Interior guided corridor plus medium downstream right-exit hook/taper",
+      "law_id": "core_law_guided_main_path_interaction",
+      "test_role": "primary_law_probe"
+    },
+    {
+      "expected_score_terms": [
+        "objective_value",
+        "edge_artifact_score",
+        "target_progress",
+        "off_path_penalty"
+      ],
+      "failure_condition": "Topology appears good only at one precarious placement or near a boundary-sensitive overlap state.",
+      "geometry_or_dof": "Same topology with centered interior placement and slight right-recenter comparator",
+      "law_id": "core_law_realized_interaction_field",
+      "test_role": "diagnostic_control"
+    },
+    {
+      "expected_score_terms": [
+        "objective_value",
+        "off_path_penalty",
+        "daughter_crack_score",
+        "target_progress",
+        "projected_fracture_progress"
+      ],
+      "failure_condition": "Increasing exit bias only increases bypass severity or reduces score.",
+      "geometry_or_dof": "Low/medium/high downstream exit-bias amplitude sweep",
+      "law_id": "core_law_secondary_fracture_requires_mechanics_classification",
+      "test_role": "secondary_law_probe"
+    },
+    {
+      "expected_score_terms": [
+        "objective_value",
+        "target_progress",
+        "total_crack_surface",
+        "stable_crack_growth"
+      ],
+      "failure_condition": "Removing the exit hook does not reduce score or changes only irrelevant submetrics.",
+      "geometry_or_dof": "No-exit ablation: preserve interior corridor, suppress downstream hook/taper",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "test_role": "ablation"
+    },
+    {
+      "expected_score_terms": [
+        "objective_value",
+        "projected_fracture_progress",
+        "stable_crack_growth",
+        "target_progress"
+      ],
+      "failure_condition": "Weakening guidance span leaves performance unchanged, implying corridor guidance was not causal.",
+      "geometry_or_dof": "Short-span guidance ablation: preserve exit asymmetry, weaken interior corridor span/continuity",
+      "law_id": "core_law_metric_hierarchy_for_fracture_mechanics",
+      "test_role": "ablation"
+    },
+    {
+      "expected_score_terms": [
+        "objective_value",
+        "edge_artifact_score",
+        "instability_penalty",
+        "target_progress"
+      ],
+      "failure_condition": "Bandwidth/vertical placement shift causes a hidden boundary or overlap failure that dominates the outcome.",
+      "geometry_or_dof": "Same recombined topology with slight vertical bandwidth adjustment",
+      "law_id": "core_law_realized_interaction_field",
+      "test_role": "diagnostic_control"
+    }
+  ],
+  "unselected_laws": [
+    {
+      "law_id": "new_candidate:none",
+      "reason": "Current core laws already explain the main uncertainties; no new law is needed before FEM tests."
+    }
+  ],
+  "working_hypothesis": "A new interior recombined process zone can beat the recalled 0.5916 benchmark if it preserves the guided, target-capable corridor behavior of strong clean families while adding a controlled downstream right-exit release that converts the benchmark's productive partial/off-path tendency into either a higher-scoring load-bearing partial pattern or a near-target-reaching guided fracture without dead-barrier stalling."
+}

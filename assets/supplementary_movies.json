@@ -1,0 +1,134 @@
+{
+  "media_distribution": "Supplementary files distributed with the publication release.",
+  "media_tracked_in_git": false,
+  "movies": [
+    {
+      "cases": [
+        {
+          "accepted_states": 63,
+          "design_id": "left_entry_ladder_deflector_recenter_repair_v003_tetris52",
+          "manuscript_label": "Stage I, Campaign 4, Cycle 2",
+          "outcome": "functional_bypass_fracture",
+          "panel": "A",
+          "record_id": "c003/s001/b2/v003",
+          "score": 0.47957045015148525
+        },
+        {
+          "accepted_states": 65,
+          "design_id": "left_entry_ladder_deflector_recenter_bandwidth_repair_v016_tetris52",
+          "manuscript_label": "Stage I, Campaign 4, Cycle 3",
+          "outcome": "target_extension_reached",
+          "panel": "B",
+          "record_id": "c003/s002/b2/v016",
+          "score": 0.5253317488211454
+        }
+      ],
+      "file_size_bytes": 7069751,
+      "frames": 480,
+      "media": [
+        {
+          "bytes": 7069751,
+          "filename": "movie_s1_particles_dense_1080p.mp4",
+          "resolution_px": [
+            1920,
+            1080
+          ],
+          "role": "submission",
+          "sha256": "0ebae63605dcd9e77978131bed56aa6ef059aba19cf16dafde7c23d5116e7f41"
+        }
+      ],
+      "movie_id": "S1",
+      "paper_role": "Stage I Campaign 4 comparison from bypass-dominated fracture to target-reaching fracture",
+      "resolution_px": [
+        1920,
+        1080
+      ],
+      "sha256": "0ebae63605dcd9e77978131bed56aa6ef059aba19cf16dafde7c23d5116e7f41",
+      "title": "Crack-reinforcement interaction during Stage I refinement"
+    },
+    {
+      "cases": [
+        {
+          "accepted_states": 62,
+          "continuation_alias": "p2_c015/s005/v004",
+          "design_id": "guided_right_exit_hook_recenter_band_replay_plus_terminal_overlap_refinement_v004_tetris52",
+          "manuscript_label": "Stage II, Campaign 3, Cycle 6",
+          "panel": "A",
+          "record_id": "p2_c006/s005/v004",
+          "score": 0.6001852311850173
+        },
+        {
+          "accepted_states": 62,
+          "design_id": "guided_right_exit_hook_recenter_band_constructibility_repair_v007_tetris52",
+          "manuscript_label": "Stage II, Campaign 3, Cycle 7",
+          "panel": "B",
+          "record_id": "p2_c015/s006/v007",
+          "score": 0.47862793402033865
+        },
+        {
+          "accepted_states": 62,
+          "design_id": "guided_right_exit_hook_overlap_pair_translation_v017_tetris52",
+          "manuscript_label": "Stage II, Campaign 3, Cycle 8",
+          "panel": "C",
+          "record_id": "p2_c015/s007/v017",
+          "score": 0.6566019367837501
+        }
+      ],
+      "frames": 480,
+      "master_file_size_bytes": 17822362,
+      "master_resolution_px": [
+        3840,
+        2160
+      ],
+      "master_sha256": "577de98fd244f270850daf6485350e8a096fca6b4b7c8816fcc9e084a44a0c56",
+      "media": [
+        {
+          "bytes": 4980660,
+          "filename": "movie_s2_particles_submission_1080p.mp4",
+          "resolution_px": [
+            1920,
+            1080
+          ],
+          "role": "submission",
+          "sha256": "a4dfe179386bdf1797d1642520e23e612951865ea44fc3c637e2dabb89e78d7e"
+        },
+        {
+          "bytes": 17822362,
+          "filename": "movie_s2_particles_master_4k.mp4",
+          "resolution_px": [
+            3840,
+            2160
+          ],
+          "role": "master",
+          "sha256": "577de98fd244f270850daf6485350e8a096fca6b4b7c8816fcc9e084a44a0c56"
+        }
+      ],
+      "movie_id": "S2",
+      "paper_role": "Synchronized physical comparison of Cycle 6 strength, Cycle 7 degradation, and Cycle 8 recovery",
+      "submission_file_size_bytes": 4980660,
+      "submission_resolution_px": [
+        1920,
+        1080
+      ],
+      "submission_sha256": "a4dfe179386bdf1797d1642520e23e612951865ea44fc3c637e2dabb89e78d7e",
+      "title": "Failure and recovery during Stage II Campaign 3"
+    }
+  ],
+  "protocol": "fraclearn_supplementary_movie_manifest_v1",
+  "shared_rendering": {
+    "active_node_rule": "node belongs to at least one active CST element",
+    "coordinates": "current/deformed",
+    "displacement_magnification": 1.0,
+    "duration_s": 16.0,
+    "fps": 30,
+    "matrix_color": "#F3D0A2",
+    "particle_radius_angstrom": 4.1,
+    "reaction_formula_nN": "(|top_ry| + |bottom_ry|) * 1e-6",
+    "reaction_native_units": "bar Angstrom^2",
+    "reinforcement_color": "#21449B",
+    "renderer": "OVITO 3.15.4 OpenGLRenderer under Xvfb",
+    "representation": "phase-colored particles representing active FEM nodes",
+    "state_selection": "latest exact accepted FEM state at or before the traveling opening-field position",
+    "topology_interpolation": false
+  }
+}

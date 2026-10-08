@@ -1,0 +1,96 @@
+{
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "can_feed_agent": true,
+  "core_laws": [
+    {
+      "confidence": "low",
+      "corollaries": [
+        "A proposed geometry must be judged by FEM evidence, not by named mechanisms from previous campaigns.",
+        "A high score is not sufficient evidence unless validity and score-term tradeoffs are checked.",
+        "Within-campaign feedback may be used to revise the next design subspace."
+      ],
+      "design_rules": [
+        "Choose a small executable Tetris-52 design subspace.",
+        "Use at least one primary probe and at least one diagnostic or ablation-like comparison.",
+        "Avoid designs that rely on hard boundary/support/rule events.",
+        "Do not treat any single score term as the complete objective."
+      ],
+      "failure_modes": [
+        "hard boundary or support artifact",
+        "single-metric optimization that damages total score",
+        "unstable failure with poor target progress",
+        "uninterpretable geometry change without FEM-comparable hypothesis"
+      ],
+      "falsification_tests": [
+        "If a proposed feature is believed to help, include a nearby variant that weakens or removes that feature.",
+        "If a candidate appears high-scoring, check whether the score is explained by valid target progress, crack-surface, stability, residual-load, and artifact terms.",
+        "If the cycle regresses, change the next subspace rather than repeatedly sampling the same local move."
+      ],
+      "game_observable_signatures": [
+        "target_progress and projected_fracture_progress should be interpreted together",
+        "total_crack_surface, stable_crack_growth, residual_load_capacity, and work_to_target_extension may trade off",
+        "edge_artifact_score, off_path_penalty, daughter_crack_score, and instability_penalty should be checked before accepting a mechanism claim"
+      ],
+      "human_mechanics_name": "FEM evidence discipline and validity checking",
+      "law_id": "neutral_fem_evidence_and_validity_checking",
+      "mechanics_statement": "For this no-prior control, use only generic mechanics discipline: compare FEM-observable outcomes, avoid hard invalid events, and revise hypotheses from within-campaign evidence.",
+      "source_laws": [],
+      "standard_mechanics_terms": [
+        "instability",
+        "energy dissipation",
+        "boundary artifact",
+        "secondary cracking"
+      ],
+      "tetris52_interpretation": "No learned Phase-1 or Phase-2 design motif is supplied. The agent must choose and test its own low-dimensional Tetris-52 subspace from generic scoring and validity information only."
+    }
+  ],
+  "diagnostic_warnings": [
+    "This is a no-prior control artifact. It intentionally omits learned Phase-1 mechanisms, benchmark design details, and random-cluster example observations.",
+    "Off-path or high-score behavior must be checked through score terms and FEM validity evidence, not assumed to be success.",
+    "Do not import named motifs from structured Phase-2 campaigns."
+  ],
+  "max_core_laws": 1,
+  "phase2_campaign_contract": {
+    "active_phase2_standard": "No learned mechanics textbook is provided. Use only generic FEM validity and score-term evidence.",
+    "campaign_rules": [
+      "Use the same Tetris-52 geometry and FEM scoring protocol as the structured-knowledge campaigns.",
+      "Do not use Phase-1 benchmark design details or named Phase-2 mechanisms.",
+      "Allow within-campaign learning from completed cycles.",
+      "Report whether improvement is slower, weaker, or less coherent than the structured-knowledge campaigns."
+    ],
+    "minimum_evidence_for_mechanism_claim": [
+      "validity status under Phase-2 rules",
+      "objective-value comparison against evaluated variants",
+      "supporting score-term pattern",
+      "at least one diagnostic or ablation-like contrast"
+    ]
+  },
+  "protocol": "tetris52_phase2_core_mechanics_textbook_v1",
+  "secondary_fracture_classification_policy": {
+    "rule": "Treat secondary fracture patterns as evidence to interpret through score terms unless there is a hard boundary/support/rule event.",
+    "validity_terms": [
+      "edge_artifact_score",
+      "off_path_penalty",
+      "daughter_crack_score",
+      "instability_penalty"
+    ]
+  },
+  "source_laws": "none_no_prior_control",
+  "synthesis_mode": "neutral_control_manual",
+  "textbook_summary": {
+    "control_purpose": "matched Phase-2 no-prior ablation",
+    "knowledge_removed": [
+      "raw random FEM observation examples",
+      "learned Phase-1 mechanisms",
+      "structured Phase-2 core laws",
+      "Phase-1 benchmark design details",
+      "named motifs from successful campaigns"
+    ],
+    "knowledge_retained": [
+      "generic Tetris-52 task definition",
+      "FEM scoring and validity language",
+      "within-campaign feedback after each completed cycle"
+    ]
+  }
+}

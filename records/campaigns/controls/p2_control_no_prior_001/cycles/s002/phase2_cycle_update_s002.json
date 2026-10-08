@@ -1,0 +1,240 @@
+{
+  "accepted_best_design": {
+    "contamination_status": {
+      "daughter_crack_score": 0.0,
+      "failure_mode": "target_extension_reached",
+      "is_contaminated": false,
+      "off_path_penalty": 0.0,
+      "reasons": [],
+      "status": "accepted_clean"
+    },
+    "design_id": "band_guide_connectivity_recombination_v001_tetris52",
+    "failure_mode": "target_extension_reached",
+    "feedback_path": "archive://paper/paper_reruns/no_prior_phase2/experiments_tetris_paper_v2/no_knowledge/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_control_no_prior_001_s002_fem_b1/round_000/tetris_fem_feedback.json",
+    "objective_value": 0.49114837004741,
+    "score": 0.49114837004741,
+    "score_terms": {
+      "branch_reliability": 0.9837837837837837,
+      "contained_branching_score": 0.6790540540540541,
+      "crack_surface_creation": 0.8061002178649322,
+      "daughter_crack_score": 0.0,
+      "delayed_damage_onset": 0.0,
+      "designable_crack_surface_fraction": 1.0,
+      "edge_artifact_score": 0.2702702702702703,
+      "edge_failure_penalty": 0.06486486486486487,
+      "energy_balance_effective_75nm": 0.4764912437002435,
+      "energy_per_designable_deleted_element": 0.8216251524553394,
+      "growth_increment_score": 0.5,
+      "instability_penalty": 0.18571428571428572,
+      "interface_penalty": 0.18126888217522658,
+      "manufacturing_complexity": 0.10876132930513595,
+      "manufacturing_simplicity": 0.8912386706948641,
+      "off_path_penalty": 0.0,
+      "peak_force_reference": 3000000.0,
+      "peak_reaction_force": 0.5035673433519526,
+      "phase2_cluster_count": 1,
+      "phase2_cluster_norm": 0.0,
+      "projected_fracture_progress": 1.0,
+      "residual_final_force_curvature": 0.35,
+      "residual_final_force_reference_nN": 3000000.0,
+      "residual_final_force_score": 0.0797967779971131,
+      "residual_load_capacity": 0.07276591163615413,
+      "residual_load_capacity_raw": 0.016839411266671635,
+      "residual_ratio_curvature": 0.25,
+      "residual_ratio_score": 0.06635453246536033,
+      "stable_crack_growth": 0.6571428571428571,
+      "target_progress": 1.0,
+      "total_crack_surface": 0.8061002178649322,
+      "work_to_target_extension": 0.08520365145714337
+    },
+    "status": "ok",
+    "variant_id": "band_guide_connectivity_recombination_v001"
+  },
+  "accepted_improvement_over_previous_cycle": -0.009321127355495673,
+  "accepted_performance_status": "flat",
+  "artifact_role": "agent_memory",
+  "audience": "agent",
+  "best_design": {
+    "contamination_status": {
+      "daughter_crack_score": 0.0,
+      "failure_mode": "target_extension_reached",
+      "is_contaminated": false,
+      "off_path_penalty": 0.0,
+      "reasons": [],
+      "status": "accepted_clean"
+    },
+    "design_id": "band_guide_connectivity_recombination_v001_tetris52",
+    "failure_mode": "target_extension_reached",
+    "feedback_path": "archive://paper/paper_reruns/no_prior_phase2/experiments_tetris_paper_v2/no_knowledge/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_control_no_prior_001_s002_fem_b1/round_000/tetris_fem_feedback.json",
+    "objective_value": 0.49114837004741,
+    "score": 0.49114837004741,
+    "score_terms": {
+      "branch_reliability": 0.9837837837837837,
+      "contained_branching_score": 0.6790540540540541,
+      "crack_surface_creation": 0.8061002178649322,
+      "daughter_crack_score": 0.0,
+      "delayed_damage_onset": 0.0,
+      "designable_crack_surface_fraction": 1.0,
+      "edge_artifact_score": 0.2702702702702703,
+      "edge_failure_penalty": 0.06486486486486487,
+      "energy_balance_effective_75nm": 0.4764912437002435,
+      "energy_per_designable_deleted_element": 0.8216251524553394,
+      "growth_increment_score": 0.5,
+      "instability_penalty": 0.18571428571428572,
+      "interface_penalty": 0.18126888217522658,
+      "manufacturing_complexity": 0.10876132930513595,
+      "manufacturing_simplicity": 0.8912386706948641,
+      "off_path_penalty": 0.0,
+      "peak_force_reference": 3000000.0,
+      "peak_reaction_force": 0.5035673433519526,
+      "phase2_cluster_count": 1,
+      "phase2_cluster_norm": 0.0,
+      "projected_fracture_progress": 1.0,
+      "residual_final_force_curvature": 0.35,
+      "residual_final_force_reference_nN": 3000000.0,
+      "residual_final_force_score": 0.0797967779971131,
+      "residual_load_capacity": 0.07276591163615413,
+      "residual_load_capacity_raw": 0.016839411266671635,
+      "residual_ratio_curvature": 0.25,
+      "residual_ratio_score": 0.06635453246536033,
+      "stable_crack_growth": 0.6571428571428571,
+      "target_progress": 1.0,
+      "total_crack_surface": 0.8061002178649322,
+      "work_to_target_extension": 0.08520365145714337
+    },
+    "status": "ok",
+    "variant_id": "band_guide_connectivity_recombination_v001"
+  },
+  "campaign_id": "p2_control_no_prior_001",
+  "can_feed_agent": true,
+  "created_at_utc": "2026-07-03T19:26:15.299983+00:00",
+  "cycle_id": "s002",
+  "law_support_updates": [
+    {
+      "evidence": "cycle objective status=flat; accepted_status=flat; raw_status=flat; accepted_best=band_guide_connectivity_recombination_v001_tetris52; raw_best=band_guide_connectivity_recombination_v001_tetris52; raw_contamination=[]; expected_signature=Accept only status ok, target_progress=1.0, projected_fracture_progress=1.0, off_path_penalty=0.0, daughter_crack_score=0.0. Reject any apparent score gain that comes with clear edge_artifact_score inflation above the current champion regime (~0.275) or instability worsening without enough score benefit.",
+      "law_id": "neutral_fem_evidence_and_validity_checking",
+      "next_action": "run controlled perturbation or ablation",
+      "role": "validity",
+      "status": "inconclusive"
+    },
+    {
+      "evidence": "cycle objective status=flat; accepted_status=flat; raw_status=flat; accepted_best=band_guide_connectivity_recombination_v001_tetris52; raw_best=band_guide_connectivity_recombination_v001_tetris52; raw_contamination=[]; expected_signature=If controlled split-cluster tolerance is genuinely productive, then a phase2_cluster_count=2 branch should preserve v006-like low instability and high total_crack_surface while improving score and preferably work_to_target_extension over the current 0.5005 control. If split-cluster is only a side effect, score will remain flat/regressed or artifacts/work will worsen relative to a nearest single-cluster counterpart.",
+      "law_id": "new_candidate:cluster_connectivity_tradeoff_test",
+      "next_action": "run controlled perturbation or ablation",
+      "role": "diagnostic",
+      "status": "inconclusive"
+    },
+    {
+      "evidence": "cycle objective status=flat; accepted_status=flat; raw_status=flat; accepted_best=band_guide_connectivity_recombination_v001_tetris52; raw_best=band_guide_connectivity_recombination_v001_tetris52; raw_contamination=[]; expected_signature=A productive guide-coupling change should retain clean pathing and the high crack-surface regime while increasing work_to_target_extension and/or energy_balance relative to v006, without pushing edge_artifact_score upward. Failure would show lower score or reduced surface/work despite similar cleanliness.",
+      "law_id": "new_candidate:compact_guide_coupling_strength",
+      "next_action": "run controlled perturbation or ablation",
+      "role": "productive",
+      "status": "inconclusive"
+    },
+    {
+      "evidence": "cycle objective status=flat; accepted_status=flat; raw_status=flat; accepted_best=band_guide_connectivity_recombination_v001_tetris52; raw_best=band_guide_connectivity_recombination_v001_tetris52; raw_contamination=[]; expected_signature=A useful next-cycle design should beat v006 on score, and stronger support would come if it also narrows the earlier gap to v023 by improving work_to_target_extension and retaining high total_crack_surface with no artifact contamination.",
+      "law_id": "new_candidate:champion_dual_anchor_comparison",
+      "next_action": "run controlled perturbation or ablation",
+      "role": "realization",
+      "status": "inconclusive"
+    },
+    {
+      "evidence": "cycle objective status=flat; accepted_status=flat; raw_status=flat; accepted_best=band_guide_connectivity_recombination_v001_tetris52; raw_best=band_guide_connectivity_recombination_v001_tetris52; raw_contamination=[]; expected_signature=Promising variants should preserve total_crack_surface near the v006 regime (~0.858) while specifically lifting work_to_target_extension above 0.0839 or at least preserving it with lower edge_artifact_score. Variants that gain residual alone without surface/work support should be deprioritized.",
+      "law_id": "new_candidate:surface_work_balance_priority",
+      "next_action": "run controlled perturbation or ablation",
+      "role": "auxiliary",
+      "status": "inconclusive"
+    }
+  ],
+  "next_cycle_question": "Can the current best be improved by preserving its useful features and testing one controlled law-role change?",
+  "performance_status": "flat",
+  "protocol": "tetris52_paper_v2_phase2_cycle_update_v1",
+  "raw_best_design": {
+    "contamination_status": {
+      "daughter_crack_score": 0.0,
+      "failure_mode": "target_extension_reached",
+      "is_contaminated": false,
+      "off_path_penalty": 0.0,
+      "reasons": [],
+      "status": "accepted_clean"
+    },
+    "design_id": "band_guide_connectivity_recombination_v001_tetris52",
+    "failure_mode": "target_extension_reached",
+    "feedback_path": "archive://paper/paper_reruns/no_prior_phase2/experiments_tetris_paper_v2/no_knowledge/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_control_no_prior_001_s002_fem_b1/round_000/tetris_fem_feedback.json",
+    "objective_value": 0.49114837004741,
+    "score": 0.49114837004741,
+    "score_terms": {
+      "branch_reliability": 0.9837837837837837,
+      "contained_branching_score": 0.6790540540540541,
+      "crack_surface_creation": 0.8061002178649322,
+      "daughter_crack_score": 0.0,
+      "delayed_damage_onset": 0.0,
+      "designable_crack_surface_fraction": 1.0,
+      "edge_artifact_score": 0.2702702702702703,
+      "edge_failure_penalty": 0.06486486486486487,
+      "energy_balance_effective_75nm": 0.4764912437002435,
+      "energy_per_designable_deleted_element": 0.8216251524553394,
+      "growth_increment_score": 0.5,
+      "instability_penalty": 0.18571428571428572,
+      "interface_penalty": 0.18126888217522658,
+      "manufacturing_complexity": 0.10876132930513595,
+      "manufacturing_simplicity": 0.8912386706948641,
+      "off_path_penalty": 0.0,
+      "peak_force_reference": 3000000.0,
+      "peak_reaction_force": 0.5035673433519526,
+      "phase2_cluster_count": 1,
+      "phase2_cluster_norm": 0.0,
+      "projected_fracture_progress": 1.0,
+      "residual_final_force_curvature": 0.35,
+      "residual_final_force_reference_nN": 3000000.0,
+      "residual_final_force_score": 0.0797967779971131,
+      "residual_load_capacity": 0.07276591163615413,
+      "residual_load_capacity_raw": 0.016839411266671635,
+      "residual_ratio_curvature": 0.25,
+      "residual_ratio_score": 0.06635453246536033,
+      "stable_crack_growth": 0.6571428571428571,
+      "target_progress": 1.0,
+      "total_crack_surface": 0.8061002178649322,
+      "work_to_target_extension": 0.08520365145714337
+    },
+    "status": "ok",
+    "variant_id": "band_guide_connectivity_recombination_v001"
+  },
+  "raw_improvement_over_previous_cycle": -0.009321127355495673,
+  "raw_performance_status": "flat",
+  "source_paths": {
+    "cycle_summary": "archive://paper/paper_reruns/no_prior_phase2/experiments_tetris_paper_v2/no_knowledge/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/campaigns/p2_control_no_prior_001/cycles/s002/cycle_summary.json",
+    "feedback": [
+      "archive://paper/paper_reruns/no_prior_phase2/experiments_tetris_paper_v2/no_knowledge/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_control_no_prior_001_s002_fem_b0/round_000/tetris_fem_feedback.json",
+      "archive://paper/paper_reruns/no_prior_phase2/experiments_tetris_paper_v2/no_knowledge/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_control_no_prior_001_s002_fem_b1/round_000/tetris_fem_feedback.json",
+      "archive://paper/paper_reruns/no_prior_phase2/experiments_tetris_paper_v2/no_knowledge/tetris52_paper_v2_learning_contract_gpt54_v2/phase2_design/backend_runs/tetris52_paper_v2_learning_contract_gpt54_v2_p2_control_no_prior_001_s002_fem_b2/round_000/tetris_fem_feedback.json"
+    ]
+  },
+  "system_goal": {
+    "avoid_metrics": [
+      "edge_artifact_score",
+      "instability_penalty"
+    ],
+    "goal_id": "full_score",
+    "goal_text": "Improve the full Tetris-52 FEM score without exploiting edge artifacts.",
+    "maximize": true,
+    "primary_metric": "score",
+    "secondary_metrics": [
+      "total_crack_surface",
+      "residual_load_capacity",
+      "edge_artifact_score"
+    ]
+  },
+  "validity_screen": {
+    "accepted_best_design_id": "band_guide_connectivity_recombination_v001_tetris52",
+    "raw_best_design_id": "band_guide_connectivity_recombination_v001_tetris52",
+    "raw_best_is_contaminated": false,
+    "raw_best_reasons": [],
+    "rule": "raw score is not accepted as mechanism support unless off-path and daughter-crack contamination checks pass"
+  },
+  "working_hypothesis_update": {
+    "previous": "Within the preserved boundary-avoiding horizontal-band plus compact central-guide mechanism, the next improvement will not come from repeating x_shift tuning alone. Instead, score may increase only if the subspace explicitly tests how compact-guide coupling and phase-2 connectivity interact: the best next design should keep the clean v006 fracture-path signature and high crack surface, but recover additional work-to-target and full score through a better balance between guide-band coupling and cluster connectivity, while holding edge artifact and instability at or below the current champion-like regime.",
+    "reason": "Derived from cycle summary and FEM feedback; detailed human audit remains separate.",
+    "recommended_change_type": "law_role_change"
+  }
+}
