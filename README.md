@@ -5,7 +5,7 @@
 <p align="center">
   <strong>Bo Ni</strong><br>
   Carnegie Mellon University<br>
-  <a href="https://genmechlab.org/">GenMech Lab</a>, a personal research initiative
+  <a href="https://genmechlab.org/">GenMech Lab</a>, independent research initiative
 </p>
 
 <p align="center">
